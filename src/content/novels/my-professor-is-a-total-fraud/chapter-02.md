@@ -11,150 +11,176 @@ SUBSIDENCE BENEATH THE GRAND ASHCOMBE. A section of the Underground Works beneat
 
 ***
 
-"You mean to tell me all of this happened while our ball was still going on?"
+"Do you mean to tell me that all this happened while my ball was still going on?"
 
-Lord Ashcombe asked it without looking at the inspector. He was looking up, and there was a great deal to look up at.
+Lord Ashcombe did not look at the inspector as he asked it, because he was busy looking up, and there was a great deal to look up at.
 
-The vault was gone. Where a dozen pipes had met over a bridge and a drain, there was now a hole in the world, round, smooth and the size of a chapel. The lanterns of the constables could not find its far side.
+The vault was gone.
 
-The brick of the Works stopped at its rim in a clean edge. Nothing had broken it; it had been cut. The great iron pipes stopped too, sheared through, and water poured out of their open ends into the dark. Two engineers stood at the edge with a measuring chain and had not yet agreed how to start explaining it. It smelled of wet brick and cold rot and, under both, faintly, of rain.
+Where a dozen pipes had met over a bridge and a drain, there was now a hole in the world. It was as large as a chapel, perfectly round and perfectly smooth. The constables held their lanterns out over the edge, but the light could not find its far side.
+
+At the rim, the brick of the Works had been cut rather than broken. No mason could have made a cleaner edge. The great iron pipes were sheared clean through as well, so water poured out of their open ends into the dark. Two engineers stood at the edge with a measuring chain, but so far they had not agreed how to begin explaining it.
+
+The air smelled of wet brick and cold rot. And under both, faint and strange, it smelled of rain.
 
 The inspector's face was dark. "These spies are getting bolder every year, my lord."
 
-"Spies, you say?"
+"Are you quite sure that it was spies?"
 
-"Spies." The inspector turned and pointed with his chin at the boy sitting on an upturned bucket with a constable's blanket round his shoulders and a lamp, still lit, still in his hand. "From questioning that tunnel rat we have managed to piece the story together. Most of it. The rest we already had."
+"I am afraid so." The inspector turned and pointed with his chin. A boy sat on an upturned bucket with a constable's blanket round his shoulders and a lamp in his hand, still lit. "We have had the story out of that tunnel rat, or most of it, anyway. The rest we knew already."
 
-Lord Ashcombe waited.
+"Then please tell me all of it, inspector. It was my hotel."
 
-"It was the Veldran, my lord. The one our service calls the Locksmith. We knew he had got himself into the military. We did not know which department. Well. Now we do. He was after the cosmic worm, so he holed up in the Advanced Magical Research Department, and I will tell you, his plan was a brilliant one. He drew up a blueprint for a weapon that could not work without the worm. Then he arranged to discover that blueprint by accident, and he sold it to the department's vice chancellor."
+"It was a Veldran, my lord. Our service calls him the Locksmith. We knew that he had got himself into the military, but not into which department." The inspector's mouth twisted. "Well, now we know."
 
-"Dorrance?"
+He began to pace along the rim as he talked.
 
-"Dorrance. Who is a greedy man, as your lordship may know. The two of them cooked up the collapsing bombs together, and they sold them to Mr. Crane."
+"He was after the cosmic worm, so he dug himself into the Advanced Magical Research Department. And I will say this for him, the plan was a beauty. He drew up a blueprint for a weapon that could not work without the worm. After that, he arranged to find the blueprint by accident, and he sold it to the department's vice chancellor."
 
-"Crane. The gangster."
+"Do you mean Dorrance?"
 
-"The very same. Whom your lordship so graciously invited to the ball."
+"The very man, my lord. He is a greedy fellow, as your lordship may know. Between them, they cooked up the collapsing bombs and sold them to Mr. Crane."
 
-Lord Ashcombe lifted one hand and let it fall. "Now, now, inspector. I am the local lord. I must keep working relations with everybody."
+"Crane, the gangster?"
 
-The inspector let that pass and went on. "Then the Locksmith put on Crane's face and came down here to buy his own bombs, and to steal the worm out from under Dorrance's men with a little brass key of his own making. A spatial lock. He is brilliant, my lord, I will say it again. All those Veldrans are brilliant. They even have the disguise magic now. That will have to go to the Secret Service, and they will not thank me for it."
+"Yes, my lord. The same Mr. Crane whom your lordship so graciously invited to the ball."
 
-"And yet here we are, standing in the Underground Works."
+Lord Ashcombe was embarrassed, and he coughed into his glove. "Well, a local lord must keep on terms with everybody, inspector."
 
-"Here we are." The inspector looked at the hole. "He underestimated the worm, my lord. Everybody does. It does not care to be woken from its nap, and it does not care to be caught. We never learn from history."
+The inspector was a polite man, so he let that pass.
 
-"And the others?"
+"Then the Locksmith put on Crane's face and came down here to buy his own bombs. He meant to steal the worm out from under Dorrance's men, with a little brass key of his own making. It was a spatial lock." He shook his head, half in anger and half in admiration. "He was brilliant, my lord. They all are, those Veldrans. They even have the disguise magic now. I shall have to report that to the Secret Service, and they won't thank me for it."
 
-"The Alliance had got wind of the sale, so they sent men down the pipes to steal the bomb for themselves. Three sides on one bridge, and a thing in a case that none of them understood." He shook his head. "None escaped. All buried. Swallowed by the collapse."
+"And yet here we are, standing in a hole in the Underground Works."
 
-Lord Ashcombe was quiet for a moment. "Then who was the scholar?"
+"Here we are, my lord." The inspector looked down into the hole. "He underestimated the worm, as everybody does. It does not care to be woken from its nap, and it cares even less to be caught."
 
-"My lord?"
+"What became of the others?"
 
-"The boy said Crane, or the Locksmith, or whoever he was, brought a scholar with him. An expert. In spectacles. Who walked out of here alive with the boy under his arm."
+"The Alliance had got wind of the sale, so they sent men down the pipes to steal the bomb for themselves. That made three sides on one bridge, and a creature in a case that none of them understood." He shook his head slowly. "None of them got out, my lord. The collapse buried every one."
 
-The inspector's mouth tightened. "We have no record of any such scholar. No department, no college, no name. He must be another spy."
+Lord Ashcombe was a kind man at heart, and he was sorry to hear it. For a while he listened to the water dripping somewhere in the dark.
 
-"Whose?"
+"Then who was the scholar? You mentioned a scholar on the way down."
 
-"That, my lord, is the question I have been asking myself since four o'clock this morning."
+"That is the part I do not like, my lord. The boy says that Crane, or the Locksmith, or whoever he was, brought an expert with him, a man in spectacles. And that man walked out of here alive, with the boy under his arm."
 
-Boots came down the walkway at a run. "Inspector. Inspector!"
+"Surely he can be found, then? There cannot be so many scholars in the city."
 
-"What? Do not shout, man. The whole city is asleep above your head."
+"We have no record of him. There is no department, no college and no name. So he must be another spy."
 
-The young constable pulled up, breathing hard, and held out his find on a square of cloth. "We found this in the drain below the manhole on Tanner Street, sir. An envelope, sir. Small. The size of a playing card. It is too new to have been down there long, so I thought it might belong to last night."
+"Whose spy is he?"
 
-The inspector took it in his white-gloved hand and turned it to the lamp. His eyebrows climbed his forehead and stayed there, while the rest of his face went very still.
+"I have been asking myself that since four o'clock this morning, my lord."
 
-"It is addressed, sir," the constable said, "but there is no such street. Fourteen Mill Lane, Sarnholt. There is no Sarnholt. Not in Ashfox, not on any map we hold. And the stamp is blank, sir. Just a square of paper with nothing on it. Perhaps the sender never meant to post it at all. A dead letter."
+Boots came pounding down the walkway. "Inspector! Inspector, sir!"
 
-"No."
+"What is it? Don't shout, man. Half the city is asleep over your head."
 
-The inspector's voice had lost its steadiness. "No. This letter reached exactly the right person."
+The young constable skidded to a halt, breathing hard, and held out his find on a square of cloth. "I beg your pardon, sir. We found this in the drain below the manhole on Tanner Street. It is an envelope, sir, the size of a playing card. It's too new to have been down there long, so I thought it might belong to last night."
 
-"Inspector?" said Lord Ashcombe. His voice had gone grave too. "You mean to say..."
+The inspector took it in his white-gloved hand and turned it to the lamp. His eyebrows climbed his forehead and stayed there.
 
-"This is above my clearance, my lord. Well above it." The inspector did not take his eyes off the envelope. "Have you heard of the Dead Letters, Lord Ashcombe?"
+"It is addressed, sir," said the constable, "but I have looked, and there is no such street. It says Fourteen Mill Lane, Sarnholt. There is no Sarnholt in Ashfox, or on any map we hold. And the stamp is blank, sir. It is just a square of paper with nothing on it. Perhaps the sender never meant to post it at all. A dead letter."
 
-"Dead Letters?"
+"No, lad." The inspector was frightened, and it showed in his voice. "This letter reached exactly the right person."
 
-"The most dangerous spies on the continent. Nobody knows how many there are, or who pays them, or what they want. But wherever one of these turns up, it is a matter for the Secret Service, not for a city inspector."
+"What do you mean, inspector?" said Lord Ashcombe, who had begun to feel frightened too.
 
-"And the dead letter is their calling card?"
+"This is above my clearance, my lord. It is well above it." The inspector did not take his eyes off the envelope. "Have you heard of the Dead Letters, Lord Ashcombe?"
 
-"Their calling card, and their signature. Every one of them uses a different stamp, and every stamp is from somewhere that no longer exists. We have recovered thirty-one different stamps over the years. Thirty-one members, so far as anybody knows." He turned the envelope over, and the blank square caught the light. "This is the thirty-first. The newest of them. The service calls him Blank."
+"I am afraid I have not."
 
-The young constable swallowed. "But we know his face now, sir. We can have it sketched from the boy's memory."
+"They are the most dangerous spies on the continent, my lord. Nobody knows how many there are, who pays them or what they want. But wherever one of these turns up, it is a matter for the Secret Service, and not for a city inspector."
 
-"You are underestimating them, lad." The inspector folded the cloth back over the envelope, gently, with both hands. "Every one of the Dead Letters is a master of disguise magic. They can become anybody, so long as it is a man for a man and a woman for a woman. That face existed for one day. It was burned this morning with the rest of him."
+"So this envelope is a sort of calling card?"
 
-On his bucket, the rat looked at his lamp, and said nothing at all.
+"It is their calling card and their signature, my lord. Every one of them uses a different stamp, and every stamp comes from a place that no longer exists. Over the years, we have recovered thirty-one different stamps. That makes thirty-one of them, so far as anybody knows."
+
+He turned the envelope over, and the blank square caught the lamplight.
+
+"This is the thirty-first, and the newest of them. The service calls him Blank."
+
+The young constable swallowed. "But we know his face now, sir. We could have it sketched from the boy's memory."
+
+"That is a good thought, lad, but it won't help us." The inspector folded the cloth back over the envelope, using both hands. "Every one of the Dead Letters is a master of disguise. They can wear any face they please, so long as it's a man for a man and a woman for a woman. That face lived for one day. It was burned this morning, along with the rest of him."
+
+On his bucket, the rat looked down at his lamp. He had left one or two things out of his story, but it did not seem to be the moment to mention them.
 
 ***
 
-In the railway station early in the morning, under a roof of iron and dirty glass, a man walked towards his platform with a small suitcase in one hand. He wore a cream three-piece suit, cut close and perfectly to his body, and a top hat.
+Late that morning, under a great roof of iron and dirty glass, a man walked through the railway station towards his platform. He carried a small suitcase in one hand. He wore a top hat and a cream three-piece suit, which was cut close and fitted him perfectly.
 
-He was tall, about six foot, and mildly built, a man who walked a great deal and lifted very little. His face was young, not yet thirty to look at, angular, with a sharp jaw and blond hair combed neatly to the sides. On his nose sat a pair of round wire spectacles, and behind them his eyes were a deep and unremarkable blue.
+He was tall, about six foot, and lightly built, as he walked a great deal and lifted very little. His face was angular, with a sharp jaw, and not yet thirty to look at. His blond hair was combed neatly to the sides. Behind a pair of round wire spectacles, his eyes were a deep and unremarkable blue.
 
-Nobody looked at him twice. That was the point of him.
+Hardly anybody looked at him twice, as he had gone to some trouble over that.
 
-"Excuse me, young man."
+"Excuse me, young man. Would you care for a paper?"
 
-An elderly newspaper seller stood by a pillar with his papers under his arm and his cap pulled low. "Today's news has a very exciting story about yesterday's collapsing bomb."
+An elderly newspaper seller stood by a pillar, with his papers under his arm and his cap pulled low. "Today's has a very exciting story about last night's collapsing bomb."
 
-The man in the cream suit stopped. Newspapers did not write about collapsing bombs; newspapers wrote about gas mains. So he looked at the old man again. He found nothing in him that a careful person would call a threat. That, more than anything, told him who he was looking at.
+The man in the cream suit stopped.
 
-"Master Pigeon?" he thought.
+Newspapers did not write about collapsing bombs. They wrote about gas mains. So he looked at the old man again, more carefully this time, but he could find nothing in him that a careful person would call a threat. That told him exactly who he was looking at.
 
-Master Pigeon was the oldest of the Dead Letters, and the one who had made the disguise magic that every other Letter wore. He was Circle Eight, an Archmage in a world that had perhaps ten of them. It was said he had some teleportation magic of his own, and that he could appear anywhere, at any hour, wearing any face he pleased. He had given Lucian every mission he had ever received. Now here he stood on a railway platform, selling newspapers, looking exactly what he was pretending to be.
+*Master Pigeon?* he thought.
 
-"That does sound interesting," said Lucian, and took a paper, and paid for it with a one-mark coin.
+Master Pigeon was the oldest of the Dead Letters. He had made the disguise magic that every other Letter wore. He was Circle 8, an Archmage, in a world that had perhaps ten of them. It was said that he had teleportation magic of his own, so he could appear anywhere, at any hour, wearing any face he pleased. Every mission Lucian had ever received had come from him.
 
-He opened it while he walked. Some of the letters had been printed in bold, here and there, at random. A careless typesetter, anyone would have said. Lucian read the whole paper from the front page to the advertisements, and gathered the bold letters as he went, and turned them in his head through a cipher known to exactly thirty-one people. The message read:
+Yet here he stood on a railway platform, selling newspapers, and he was rather good at it.
 
-*The Royal College of Ashfox has a new headmistress. Lara Allard. Our reading puts her at the Seventh Circle. But whatever the Meridian's elite may say, she is more dangerous than she appears. Find out what she is planning. Your public identity, Lucian Grey, is enough to enter the College as an assistant professor. This is a long-term mission.*
+"I should hate to miss that," said Lucian. He took a paper and paid for it with a one-mark coin.
 
-He folded the paper and put it under his arm. "The Royal College of Ashfox," he said, and looked along the platforms for the one he wanted. "Meridian it is, then."
+"Thank you, young man. You have a kind face," said the old man, and put the coin away.
 
-He had not gone ten steps before a boy in the blue livery of the telegraph office caught him by the sleeve, out of breath, and held up a sealed brass tube with a wax seal the size of a crown piece. "Mr. Grey, sir? Paid delivery, sir. Very urgent, they said."
+*It ought to be,* said one of Lucian's minds. *He made it.*
 
-Lucian gave him a coin. The boy looked at it, then went away happy. Lucian broke the seal.
+He opened it as he walked. Here and there, at random, some of the letters had been printed in bold. Anybody else would have blamed a careless typesetter. But Lucian read the whole of it, gathering the bold letters from the front page to the advertisements. After that, he turned them in his head through a cipher known to exactly thirty-one people.
 
-The paper inside was thick and expensive and had been enchanted to warm in the hand. He read it once. Then it browned at the edges and curled and went to ash between his fingers, which was a great deal of money to spend on a message that said this:
+The message read:
+
+*The Royal College of Ashfox has a new headmistress. Lara Allard. Our reading puts her at Circle 7. But whatever the Meridian's elite may say, she is more dangerous than she appears. Find out what she is planning. Your public identity, Lucian Grey, is enough to enter the College as an assistant professor. This is a long-term mission.*
+
+He folded the paper and tucked it under his arm. "Meridian it is, then," he said, and looked along the platforms for the one he wanted.
+
+He had not gone ten steps before a boy in the blue livery of the telegraph office caught him by the sleeve. The boy was out of breath, and he held up a sealed brass tube with a wax seal the size of a sovereign. "Are you Mr. Grey, sir? It is a paid delivery, and they said it was very urgent. I ran all the way."
+
+"Then you have earned this," said Lucian, and gave him a coin. The boy looked at it, beamed, and went away happy. Lucian broke the seal.
+
+The paper inside was thick and expensive, and it had been enchanted to warm in the hand. He had only just read it when it browned at the edges, curled and crumbled to ash between his fingers. It was a great deal of money to spend on a message that said this:
 
 *The Royal College of Ashfox has opened its doors to students from every nation on the continent. Join the faculty. Discover what they are planning. Long-term posting. Funds to follow.*
 
 Lucian brushed the ash from his glove. The Alliance did everything this way: loudly, and with money.
 
-He had two masters, and he served them with the same pen. To the Alliance he was Lucian Grey, a promising young scholar they had found and trained, and who reported to them faithfully. To the Dead Letters he was Blank, and he had been theirs long before the Alliance ever heard his name.
+He had two masters, and he served them both with the same pen. To the Alliance, he was Lucian Grey, a promising young scholar they had found and trained, who reported to them faithfully. To the Dead Letters, he was Blank. And he had been theirs long before the Alliance ever heard the name Lucian Grey.
 
 The Letters had made the scholar. Then they had let the Alliance discover him, recruit him, build him a legend and defend it. It was the finest cover on the continent, because a real service believed in it.
 
-"The Letters are always ahead," he said to nobody. "They knew what the Alliance would ask before the Alliance did."
+*The Letters are always ahead,* he thought. *They knew what the Alliance would ask before the Alliance knew it.*
 
-He put the empty tube in a bin and walked on to the Meridian express.
+He dropped the empty tube in a bin and walked on to the Meridian express.
 
 ***
 
-The commoner carriage was long and open, with rows of wooden seats facing each other down its length. It smelled of coal smoke and oranges. Lucian took a seat at the far end, by the window, and set his suitcase on the rack over his head and his newspaper on his knee.
+The commoner carriage was long and open, with rows of wooden seats facing each other down its length. It smelled of coal smoke and oranges. Lucian took a seat at the far end, by the window. He set his suitcase on the rack above his head and his newspaper on his knee.
 
-The whistle blew. The door at the near end banged open and two girls came through it at a run. They were in the uniform of the Royal College: warm grey sweaters over white shirts and ties, with pleated skirts. One of them had her hat in her hand instead of on her head.
+Across the aisle, a clerk nudged his neighbour and looked the cream suit up and down. "He must have spent it all at the tailor's," he murmured, "and now he has to come third class." His neighbour sniggered into his collar.
 
-"Penny," said the taller one, catching her breath, "we could very well have taken the next train."
+The whistle blew. The door at the near end banged open, and two girls came through it at a run. They wore the uniform of the Royal College: warm grey sweaters over white shirts and ties, with pleated skirts. One of them had her hat in her hand instead of on her head.
 
-The other girl did not answer. She had stopped dead in the aisle, one hand on a seat-back, and she was staring down the length of the carriage. Her mouth had come a little open. She had the look of a person who had walked into a room and found the sun sitting in a chair.
+"Penny," said the taller one, catching her breath, "we could perfectly well have taken the next train."
 
-She was a long way off, and the carriage was full of people between them. So all Lucian saw, when he glanced up from his paper, was a schoolgirl standing in the aisle with her hat in her hand and her mind somewhere else. He went back to the paper.
+The other girl did not answer, because she had stopped in the aisle with one hand on a seat-back. She was staring down the length of the carriage with her mouth a little open. She had the look of a person who had walked into a room and found the sun sitting in a chair.
 
-The girl closed her mouth. Then she walked the whole length of the carriage without looking at anything else in it, and her friend followed her with the face of someone who had done this before. The two of them sat down in the seats directly across from him.
+But she was a long way off, and the carriage was full of people between them. So when Lucian glanced up from his paper, all he saw was a schoolgirl standing in the aisle with her hat in her hand. She seemed to be thinking of something else, so he went back to his paper.
 
-The train began to move. The girl folded her hands in her lap, and her friend opened a book. Lucian turned a page of his newspaper he had already read.
+The girl closed her mouth. Then she walked the whole length of the carriage without looking at anything else in it. Her friend followed her with a weary face, as she had clearly done this many times before. They wished him a good morning, and he wished them the same. After that, the two of them sat down in the seats directly across from him.
 
-"Sir," said the girl.
+The train began to move. The girl folded her hands in her lap, and her friend opened a book. Lucian turned a page of a newspaper he had already read.
 
-He looked up. She was looking straight at him, and she was smiling, a small, pleased, private smile.
+"Excuse me, sir," said the girl.
 
-"You do not have to worry," she said. "I will not tell anyone."
+He looked up. She was looking straight at him, with a small, pleased, private smile.
+
+"You needn't worry," she said. "I shan't tell anyone."

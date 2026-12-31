@@ -11,244 +11,252 @@ Sir, I am a bronze graduate of the College in the fourth year of my service, pos
 
 ***
 
-Croft would not let anybody call a cab. "It is no distance," he said.
+Croft would not let anybody call a cab. "It's no distance at all," he said, "and the air will do us good."
 
-It was a distance, as Leon discovered over the next half hour. They went down from Queen's District on foot, past the low walls, the lamps and the houses whose windows were still glowing through the fog, and the fog came with them the whole way.
+It was a distance, as Leon discovered over the next half hour. They went down from the Queen's District on foot, past low walls and lamps and lit windows, and the fog came with them the whole way.
 
-Leon carried the small canvas bag and the bundle. He had carried both further than this before breakfast, so that part did not trouble him, but Croft had gone strangely quiet. Leon had known him for five hours, and this was the longest he had gone without talking.
+A lamplighter passed them going the other way. He had no ladder and no pole, because he did not need them. He simply touched each lamp with two fingers as he went by, and one after another, they lit. "Good evening, gentlemen," he said, and Leon was so busy staring that he forgot to answer. Somewhere off in the fog, a whistle blew twice, and boots ran past the end of the street without coming into it.
 
-So Leon did the only sum he knew how to do. He had four marks and eleven coppers. That had to last until the entrance on Monday, and a good while after it if Monday went badly.
+Leon carried the small canvas bag and the bundle. He had carried both further than this before breakfast, so that part did not trouble him. But Croft had gone strangely quiet. Leon had known him for five hours, and this was the longest he had gone without talking.
 
-He had meant to sleep in the station; he had even found the bench and worked out which end of it was warmest before Mr. Croft had come out of the crowd and started being kind to him. He could not pay for a hotel, and he was fairly sure he could not pay for its front door.
+So Leon did the only sum he knew how to do. He had four marks and eleven coppers, which had to last until the entrance on Monday, and a good while after it if Monday went badly.
 
-"Sir," he said.
+He had meant to sleep in the station. He had even picked out the bench, and worked out which end of it was warmest, before Mr. Croft stopped on the station step and started being kind to him. He could not pay for a hotel. He was fairly sure he could not even pay for its front door.
 
-"Mm," said Croft.
+"Sir," he said, "I have got money. I should have said so at the station."
 
-"I have got money."
+Croft seemed to come back from somewhere far away. "Of course you have, lad."
 
-Croft seemed to come back from wherever his thoughts had taken him. "Of course you have."
+"I mean to say, I have got some. It is not a great deal. But I can work, sir, and I am strong, and I do not eat very much." Leon thought about that, and he had to be honest. "Well, that is not true. I eat a lot. But I could stop."
 
-"I mean to say I have got some. Not all of it."
+"You'll do nothing of the kind," said Croft, and he smiled for the first time since his uncle's door. "A lad your size ought to eat. And we haven't asked you for any money, have we?"
 
-Ahead of them, Mr. Grey walked at the same measured pace he had kept since Ostley, never looking back to see whether the other two were still there. Leon had the impression that he would know if they stopped anyway.
+That was the trouble. They had not asked him for anything all day, and by his own count, Leon was now three favours deep. He had no idea at all how a person climbed out from under that sort of debt.
 
-"Nobody is asking you for any," said Croft.
+Ahead of them, Mr. Grey walked at the same measured pace he had kept since the station. He never looked back to see whether the other two were still there, but Leon had the impression that he would know if they stopped.
 
-That was the trouble.
+The road bent, and a great building came slowly into view out of the fog. Every window in the front of the Cross Hotel was lit.
 
-Nobody had asked him for anything all day, and Leon was three favours deep by his own count, with no idea at all how a person got out from under that sort of debt. The road bent, and slowly a large building came into view through the fog.
+There were four black carriages in the yard, and Leon knew them. Two hours ago, he had put his head out of a cab window to watch them go by with a standard on a short pole. One of the men in grey had looked straight at him while he did it.
 
-Every window in the front of the Cross Hotel was lit. There were four black carriages in the yard. Leon knew them; two hours ago, he had put his head out of a cab window to watch them go by with a standard fixed to a short pole, and one of the men in grey had looked directly at him while he did it.
+"Oh dear," said Croft, who knew them too. "I don't think they'll have much room left."
 
-"Ah," said Croft.
+The doors were tall panes of glass with gleaming brass fittings, and the light behind them spilled out warm into the fog. A man in a coat finer than the curate's Sunday one opened them before they even reached the steps. He did not say anything about Leon's bundle, which Leon noticed, because people usually did.
 
-The doors were glass with brass fittings, and a man outside in a coat better than the curate's Sunday one opened them before they reached the steps. He did not say anything about Leon's bundle, which Leon noticed because people usually did.
+Inside, there was more light than Leon had ever stood in at once, and a great deal more movement. Luggage went past in both directions, and half of it bore labels written in scripts he could not read. Near the staircase, a young man in black was working down a list with a pencil while three porters waited beside him.
 
-Inside, there was more light than Leon had ever stood in at once, and a great deal more movement. Luggage went past in both directions, half of it bearing labels written in scripts he could not read, while near the staircase a young man in black worked down a list with a pencil and three porters waited beside him.
+Croft went to the desk. Leon followed, setting his boots down carefully, because they were leaving marks.
 
-Croft went to the desk. Leon followed and put his boots down carefully, because they were leaving marks.
+"Good evening. We should like some rooms, if you have them," said Croft. "The names are Croft, Grey and Grey."
 
-"Rooms, if you have them," said Croft. "Croft, Grey and Grey."
+The clerk did not write them down. He looked at Croft's satchel, then leaned over the edge of the desk to look down at Leon's boots. It took him about a second and a half, which Leon thought was a long time to spend on a pair of boots.
 
-The clerk wrote nothing. He looked at Croft's satchel, then down over the edge of the desk at Leon's boots. It took him about a second and a half, which Leon thought was a long time to spend looking at a pair of boots.
+Behind them, a lady in furs said to her companion, not quite quietly enough, "They let anybody up from the station now."
 
-"We are very full tonight, sir."
+"We are very full tonight, sir," said the clerk. "I could let you have the third floor back. It has two beds."
 
-"Ah."
+"There are three of us," said Croft unhappily.
 
-"I have the third floor back. Two beds."
+"I can see that, sir."
 
-Nobody in the lobby had said anything rude, but Leon still felt the heat rise into his face, and he could not have explained why. Then Mr. Grey arrived at the desk, and he did not seem to be in any hurry.
+He was perfectly polite about it. Even so, Leon felt the heat rise into his face, and he wished very much that he had wiped his boots.
 
-"Three, if you can manage it," he said. "Nothing at the front."
+By then Mr. Grey had arrived at the desk, in no hurry at all.
 
-"As I say, sir. We are very full."
+"Good evening," he said. "We should like three rooms, if you can manage it. Nothing at the front, please."
 
-Across the lobby, the manager stopped talking. He was a wide, tidy man in a good coat, and he had been halfway through a sentence to the young man with the list. He finished it, then crossed the floor without hurrying, and the crowd seemed to open for him as he came.
+"As I was telling this gentleman, sir, we are very full."
 
-"Mr. Carrow."
+Across the lobby, the manager stopped talking.
 
-He stopped in front of Mr. Grey. A look moved behind his face and was put away again so quickly that Leon was not sure he had seen it.
+He was a wide, tidy man in a good coat. He had been halfway through a sentence to the young man with the list, so he finished it. After that he crossed the floor without hurrying, and the crowd opened for him all the same.
 
-"Mr. Grey. Forgive me, sir."
+"Thank you, Mr. Carrow. I shall see to these gentlemen," he told the clerk.
 
-"Not at all."
+He stopped in front of Mr. Grey. He seemed to recognise him. But the look was put away again so quickly that Leon could not be sure he had seen it.
 
-"We have you in Nine."
+"Mr. Grey. Do forgive us, sir. You have been kept standing."
 
-The clerk looked up at once. "Nine is not let, sir. That room is..."
+"Not at all. We have only just come in."
 
-"Nine is not let," the manager agreed. "Nine, and the two either side of it. Take the gentlemen's things."
+"You are very good, sir. We have you in Nine."
 
-The young man with the pencil had come three steps closer. He had a narrow face, very good shoes, and spoke Ashfox with almost no accent.
+The clerk's head came up at once. "But Nine is not let, sir. That room is..."
 
-"Nine is ours," he said. "It was asked for this afternoon."
+"Nine is not let," the manager agreed. "These gentlemen will have it, and the two either side of it. Please have their things taken up."
 
-"Nine was never let, sir."
+The young man with the pencil had come three steps closer. He had a narrow face and very good shoes, and he spoke Ashfox with almost no accent at all.
 
-"Is that so?"
+"Excuse me," he said. "I asked for Nine this afternoon, on behalf of my master. I was told that it could not be had."
 
-"Yes, it is held," said the manager.
+"That is so, sir. It is held."
 
-That was all. The young man looked at Mr. Grey for a moment and got nothing back. Then he wrote a note on his list, returned to his porters, and did not raise his voice at anybody.
+"May I ask for whom?"
 
-After that, everything went very quickly. Somebody took Croft's satchel out of his hands; he had carried that satchel on and off a train four times since noon, and once it was gone he seemed uncertain what his arms were supposed to do.
+"It is held, sir," said the manager again, very pleasantly.
 
-A porter came past Leon and lifted the canvas bag from his shoulder before he had finished deciding whether to give it up. Another porter crouched down.
+The young man looked at Mr. Grey for a moment and got nothing back. So he bowed slightly, wrote a note on his list and returned to his porters. It was the politest quarrel Leon had ever seen.
 
-"Your boots, sir."
+After that, everything happened very quickly.
 
-"They are all right," said Leon.
+Somebody took Croft's satchel out of his hands. He had carried it all the way from the train. Once it was gone, he seemed unsure what his arms were for.
 
-"Yes, sir," said the porter, and took them anyway, saying nothing about their condition.
+A porter swept past Leon and lifted the canvas bag from his shoulder before he had decided whether to give it up. Another porter crouched down in front of him.
 
-Croft got his voice back at the stairs. "The register," he said. "Do we not sign?"
+"I'll take your boots, sir, if you please."
 
-"We shall not trouble you, sir."
+"They are all right, thank you," said Leon. "They are only muddy because of the lane, and I can clean them myself, if somebody shows me where."
 
-Leon looked back once from the third step. The young man with the list was watching the three of them go upstairs.
+"I'm sure you can, sir," said the porter, and took them anyway.
 
-***
+At the foot of the stairs, Croft found his voice again. "What about the register?" he said. "Don't we have to sign it?"
 
-Room Ten already had a fire in it. There was a bed with four pillows, a washstand with hot water standing ready in a brass can, and a carpet that made Leon feel as though he ought to apologise for standing on it. He remained in the doorway for a while with his stockinged feet on somebody else's floor before remembering that nobody had told him what to do next.
+"We shall not trouble you with that, sir," said the manager.
 
-He could not work the gas. He turned the little tap the other way twice, and the light went up instead of down, so he left it and got into bed with the lamp burning.
-
-Food arrived on a tray he had not ordered. He ate all of it, then put the tray outside the door because that seemed to be what you did, and because he could not think of anything else.
-
-He put the bundle under the bed. Then he got up, took it out again, and put it on the floor where he could reach it.
-
-He lay back and did his sum once more. Six sovereigns a night. It said so on the board in the hall, and that was for the smallest room they had. Twenty marks to the sovereign; Leon knew the number, although he had never had a sovereign in his hand.
-
-He tried the rest anyway. Three rooms, three nights, and he would not let himself think past Monday. He got a figure, then did the calculation again and got the same one. There was nothing at the end of that sum he could pay.
-
-Nobody had asked him for anything. That was the worst of it.
-
-He would ask Mr. Grey in the morning what it came to, and then he would find out what work was worth in Meridian and do it. There had to be work somewhere in a city this large.
+From the third step, Leon looked back once. The young man with the list was watching the three of them go upstairs.
 
 ***
 
-At midnight, Leon went down for water because he had drunk the whole can and had been too shy to ring. The lobby was empty now. The luggage was gone, the lamps had been turned down, and the night porter sat behind the desk with a ledger without asking Leon what he was doing there.
+Room Ten already had a fire in it.
 
-Mr. Grey was in a chair at the cold end of the room with a newspaper. There was a glass on the table beside him, full to the top. Leon looked at it twice as he passed, because it seemed strange to have a drink sitting untouched beside you at that hour.
+There was a bed piled with four pillows, and a washstand where hot water stood steaming in a brass can. The carpet made Leon feel as though he ought to apologise for standing on it. So for a while he stayed in the doorway, in his stockinged feet, because he had not been told what to do next.
 
-"Cannot sleep?"
+He could not work the gas. He turned the little tap the other way, twice, and the light went up instead of down. In the end he left it, and got into bed with the lamp still burning.
 
-"No, sir." Leon stopped. "It is too quiet."
+Food arrived on a tray he had not ordered, and he ate every bit of it. Afterwards he put the tray outside the door, because that seemed to be what you did.
 
-"It will be loud enough on Monday."
+He put the bundle under the bed. But he could not reach it there, so he took it out again and laid it on the floor beside him.
 
-Mr. Grey returned to his paper. He was at the back of it, on the advertisements, which Leon thought was a strange place for a man to spend his night, though rich men were entitled to be strange.
+He lay back and did his sum once more. According to the board in the hall, it was six sovereigns a night, and that was for the smallest room they had. There were twenty marks to the sovereign. Leon knew the number, though he had never held a sovereign in his hand.
 
-Leon got his water from the porter and went upstairs. Halfway to the landing, it struck him that Mr. Grey could not sleep either, and that made him feel a good deal better about everything.
+He worked out the rest anyway. It was three rooms and four nights until Monday, and he would not let himself think past it. He got a figure, did the calculation again and got the same one. He could never pay it, not if he worked for ten years, and the worst of it was that they had not even asked him to.
 
-***
-
-He woke late. He knew it before he opened his eyes because the light through the curtain was a different colour, and there was already a great deal of traffic passing in the road.
-
-There were clothes on the chair, and they were not his. A shirt, a collar, a dark suit with the jacket cut short in the fashion the young men on the platform wore, a coat and stockings. His boots stood underneath them, black again, with the worn heel built up level.
-
-He looked at the door. Nobody had knocked, and he had not heard a sound.
-
-He picked up the shirt and put it on. It fitted him across the shoulders, which no shirt had ever done because he was a big lad and shirts in his part of the country seemed to come in one size up or one size down. The sleeves ended where sleeves were supposed to end, and the collar sat properly around his neck. Nobody had measured him; he had been asleep.
-
-On the end of the bed, folded neatly, were his own clothes, and they had been washed. The coat that had been a good coat twenty years ago on somebody wider had been taken in at the shoulder, and the lining had been put back where it had come away. His shirt had a new button on it, and it matched the others, which meant somebody had gone out and found one.
-
-Leon sat down on the bed and looked at that for a while. They had not thrown any of it out. He had been certain, in the night, that they would.
-
-The bundle was on the floor where he had left it. The oilcloth was tied the way he tied it, with the knot underneath. Nobody had touched it, and nobody had asked.
-
-The last item on the chair was a pair of gloves: grey kid, thin, with two little buttons at the wrist. They were not for the cold.
-
-Leon picked them up, turned his right hand over and looked at the back of it, at the mark Ma Fenn had put there when he was twelve. Then he put the gloves on.
+So he would ask Mr. Grey in the morning what it came to. Then he would find out what work was worth in Meridian, and he would do it. There had to be work somewhere, in a city this large.
 
 ***
 
-Croft was in the dining room having his third breakfast. Leon did not recognise him for a moment. His hair had been taken off his collar and squared at the back, he had been shaved by somebody who did it for a living, and there was a new collar around his neck. Even his spectacles seemed to sit where they were meant to.
+At midnight, Leon went down for water. He had drunk the whole can, and he had not wanted to ring for a servant like a gentleman.
 
-"Leon!" Croft half stood. "Sit down. Have the kidneys. I have had them twice."
+The lobby was empty now. The luggage was gone, the lamps had been turned low, and the night porter sat behind the desk with a ledger. "Good evening, sir," he said, and did not ask Leon what he was doing there in his stockings.
 
-"Sir."
+Mr. Grey was sitting in a chair at the cold end of the room with a newspaper. On the table beside him stood a glass, full to the brim. Leon glanced at it twice as he passed, because it seemed strange to have a drink sitting untouched beside you at that hour.
 
-"They led me to a salon and did something to my hair. Though I fell asleep after the first minute."
+"Can you not sleep, Leon?" said Mr. Grey.
 
-"Was it bad, sir?"
+"No, sir. It is too quiet." Leon stopped beside his chair. "At home there is always the stream, and the dog next door, and my grandfather snores. I did not know I needed them."
 
-Croft looked at his plate. "No," he said. "That is the difficulty."
+"I see. I am afraid I cannot snore for you, but it will be loud enough on Monday."
 
-He pushed his spectacles up out of habit, then noticed that they had not been sliding and stopped with his finger on the bridge. "Hm."
+Leon laughed before he could stop himself. "Thank you, sir. Good night."
 
-Mr. Grey was two tables over with a cup of coffee he was not drinking. He had a newspaper again, and looked exactly as he had looked at Ostley, at Harrow Cross and on his uncle's step. By the look of him, he had slept eight hours in his own bed.
+"Good night, Leon."
 
-The manager came through the room, checking things as he went. "Mr. Grey."
+Mr. Grey went back to his paper. He was reading the advertisements in the back pages, which Leon thought was a strange way for a man to spend his night. But rich men were entitled to be strange.
 
-"The service is improved," said Mr. Grey, without looking up.
+Leon got his water from the porter and went back upstairs. Halfway to the landing, it struck him that Mr. Grey could not sleep either. Somehow, that made him feel a great deal better about everything.
 
-"Thank you, sir."
+***
 
-That was all. The manager continued down the room and stopped a waiter about a fish knife.
+He woke late. He knew it before he opened his eyes, because there was already a great deal of traffic in the road. The light through the curtain was a different colour too.
 
-Croft had gone very still with a piece of toast in his hand. He put it down and looked at Mr. Grey, then at Leon, who had nothing useful to tell him. So Croft did what Croft did when he was uncomfortable: he talked.
+There were clothes on the chair, and they were not his. He found a shirt, a collar, stockings and a coat. There was also a dark suit with the jacket cut short, in the fashion the young men on the platform had worn. His boots stood underneath, black again, with the worn heel built up level.
 
-"About the bill," he said.
+He looked at the door. If anybody had knocked, he had not heard it.
+
+He picked up the shirt and put it on. It fitted him across the shoulders, which no shirt had ever done. He was a big lad, and shirts in his part of the country seemed to come in one size up or one size down. But these sleeves ended where sleeves were supposed to end, and the collar sat properly round his neck. He did not remember being measured, so they must have done it while he was asleep.
+
+On the end of the bed, folded neatly, lay his own clothes, and they had been washed.
+
+The coat that had been a good coat twenty years ago, on somebody wider, had been taken in at the shoulder. The lining had been stitched back where it had come away. His shirt had a new button on it, and it matched the others, which meant somebody had gone out and found one.
+
+Leon sat down on the bed and looked at that button for a long while. In the night, he had been certain that they would throw it all out.
+
+The bundle lay on the floor where he had left it. The oilcloth was still tied the way he tied it, with the knot underneath, so they had not touched it. They had not asked about it either, and he was grateful for that most of all.
+
+Last of all, on the chair, lay a pair of gloves. They were grey kid, thin, with two little buttons at the wrist. They were not for the cold.
+
+Leon picked them up. He turned his right hand over and looked at the back of it, at the mark Goody Rowe had put there when he was twelve.
+
+Then, slowly, he put the gloves on.
+
+***
+
+Croft was in the dining room, having his third breakfast. For a moment, Leon did not recognise him. His hair had been taken off his collar and squared at the back. Somebody who did it for a living had shaved him, and he had a new collar. Even his spectacles seemed to sit where they were meant to.
+
+"Good morning, Leon!" Croft half rose to greet him. "Come and sit down, and have the kidneys. I've had them twice."
+
+"Good morning, sir. You look very smart."
+
+"Do I? They took me to a salon and did something to my hair. I'm afraid I fell asleep after the first minute." Croft touched the back of his neck. "I didn't want to like it, you know. But I do."
+
+He pushed his spectacles up out of habit, but they had not been sliding. He stopped with his finger on the bridge, puzzled.
+
+Two tables over sat Mr. Grey, with another newspaper and a cup of coffee he was not drinking. He wished Leon a good morning. He looked exactly as he had looked on the train, and on Uncle Croft's step. Anybody would have thought he had slept eight hours in his own bed, but Leon knew better.
+
+The manager came through the room, checking everything as he went. "Good morning, Mr. Grey. I trust you have everything you need?"
+
+"I have, thank you," said Mr. Grey, without looking up. "The service has improved."
+
+"You are very kind to say so, sir."
+
+The manager went on down the room and stopped a waiter about a fish knife.
+
+Croft had stopped eating, with a piece of toast in his hand. He put it down and looked at Mr. Grey, and then at Leon, who had nothing useful to tell him. So Croft did what he always did when he was uncomfortable, and talked.
+
+"I have been meaning to ask about the bill," he said.
 
 "There is no bill, sir," said a waiter from somewhere behind him.
 
-"There is always a bill."
+"But there is always a bill."
 
 "It is settled, sir."
 
-"Settled by whom?"
+"That's very good of somebody. May I ask who settled it?"
 
-The waiter filled his cup. "Shall I bring more toast, sir?"
+"Shall I bring more toast, sir?" said the waiter, and refilled his cup.
 
 Croft opened his mouth, thought better of it, and reached for his satchel instead. He swung it onto his shoulder.
 
 The strap held.
 
-He stopped and looked at it because the strap had not held in four years.
+He stopped and stared at it, because that strap had not held in four years.
 
 ***
 
-The car was waiting at the door. Leon had seen three motor cars in his life, and two of them had been yesterday. This one was long, quiet and the colour of good boots, with a chauffeur standing beside it in a grey coat and his cap tucked beneath one arm.
+The car was waiting at the door. Leon had seen four motor cars in his life, and three of them had been yesterday. This one was longer than any of them, and quieter. A chauffeur stood beside it in a grey coat, his cap tucked beneath one arm.
 
-"Whenever you are ready, sir."
+"Good morning, gentlemen. We can leave whenever you are ready."
 
-"It is the College," said Croft. "The Royal College. Do you know it? You go up along the park and then..."
+"Good morning! We are going to the Royal College," said Croft. "Do you know it? You go up along the park, and then..."
 
-"Yes, sir."
+"Yes, sir. I know it."
 
-"The west gate is the one you want. The other one goes round to..."
+"It's the west gate that you want. The other one goes round to..."
 
-"Yes, sir," said the chauffeur, opening the door for him.
+"The west gate. Thank you, sir," said the chauffeur, and opened the door for him.
 
-Croft stopped. "Nobody told you?"
+Croft was half inside when a thought struck him. "But you had the car ready. Did somebody tell you we were going out?"
 
-The chauffeur looked at him politely. "No, sir."
+The chauffeur considered this politely. "No, sir," he said.
 
-Leon looked at Mr. Grey. Mr. Grey said nothing.
+Leon looked at Mr. Grey, who did not offer to explain it.
 
-On the step, as they were leaving, the young man with the list was putting his gloves on. He looked at Mr. Grey, and Mr. Grey looked at him. It lasted no longer than passing a stranger in a doorway, but neither man looked surprised to see the other.
+On the step, as they were leaving, the young man with the list was putting on his gloves. He looked at Mr. Grey, and Mr. Grey looked at him, for no longer than it takes to pass a stranger in a doorway. But neither man looked surprised to see the other.
 
-Inside, the car smelled of leather and somebody else's cigarettes. They went up along the park. Croft watched the city go past with his hands on his knees, and Leon noticed that he had not said the word uncle once all morning.
+Leon glanced back from the car door. The young man had taken out his pencil and was writing on his list, with his eyes on their car.
 
-After a while, Croft looked at Mr. Grey. "Mr. Grey."
+Inside, the car smelled of leather and somebody else's cigarettes. They went up along the park. Croft sat watching the city go past, his hands on his knees. Leon noticed that he had not said the word uncle once all morning.
 
-"Mr. Croft."
+After a while, Croft turned round. "Forgive me for asking, Mr. Grey, but what does your family do?"
 
-"Forgive me. What does your family do?"
+Leon looked down at the floor of the car, because he could have told him.
 
-Leon looked down at the floor of the car.
+"I have no family, Mr. Croft."
 
-"I have no family," said Mr. Grey.
+Croft heard the answer about half a second after he had asked the question. He went scarlet. "Oh, I am a fool," he said. "It is your name. Of course it is. I do beg your pardon."
 
-Croft heard the answer about half a second after he had asked the question. He went a colour, began to speak, and then had the sense to stop.
+"There is no need. They give us the name at the registry, and it is a useful one," said Mr. Grey pleasantly. "People do not ask you a second question about it."
 
-"They give us the name at the registry," said Mr. Grey pleasantly. "It is a useful name. Nobody asks you a second question about it."
+That was not true, Leon thought, because Mr. Croft had just asked one. But he kept that to himself, and they drove on.
 
-Which was not true, Leon thought, because Mr. Croft had just asked one. Nobody said anything after that.
-
-The park came to an end. Away up the road, the wall began, and towers rose above it with the fog still sitting among them while the traffic streamed toward the same place. Leon put his hands in his lap, one glove over the other, the way Mr. Grey had held his in the lobby.
-
-He watched Meridian go by and thought about Monday.
+The park came to an end. Far up the road, the wall began, and towers rose above it with the fog still sitting among them. All the traffic was streaming towards the same place. Leon sat with his big gloved hands on his knees and watched Meridian go by.

@@ -19,224 +19,238 @@ I did not know about the professor yet. I only knew it was, perhaps, the beginni
 
 ***
 
-The orchestra fell silent as Lord Ashcombe stepped onto the dais, and the conversations died away one by one, from the front of the room to the back. He raised his glass.
+The orchestra stopped playing as Lord Ashcombe stepped onto the dais. The conversations died away one by one, from the front of the room to the very back, until three hundred people were waiting for him to speak. So he raised his glass.
 
-"My friends. I thank you all for joining us this evening."
+"My friends, I thank you all for joining us this evening. I had hoped to offer you a clear sky as well, but you know what our Octobers are like."
 
-His gaze swept the ballroom. Above him, the great glass ceiling of the Grand Ashcombe Hotel stood black with fog, as it had every night of October. Then, suddenly, the grey fog thinned and parted, and the moon came through. Weather magic, and expensive. Three hundred guests looked up at once as their faces went silver.
+A few people laughed politely and looked up. High above them, the great glass ceiling of the Grand Ashcombe Hotel was black with fog, as it had been every night that month. But now the fog began to thin. It drew slowly apart, and the moon came through. It was weather magic, and very expensive. Three hundred faces turned silver in the light.
 
 "Now," said Lord Ashcombe, "let the evening begin."
 
-He lowered his glass, and for a heartbeat, nothing happened. Then the conductor lifted his baton, the strings came alive, and a waltz moved out over the floor. Couples took their places on the polished marble without anyone seeming to decide to.
+He lowered his glass, and the conductor lifted his baton. A waltz swept out across the floor. Couples drifted onto the polished marble by twos and threes, until the whole room was turning.
 
-At the head of the room, in the chair reserved for the chief guest, sat a girl with her hands folded in her lap and her back very straight. She smiled at the right people, but she did not look at the stars for long. The chief guest is looked at, and she knew it.
+At the head of the room, in the chair reserved for the chief guest, sat a girl with a very straight back and her hands folded in her lap. She smiled at all the right people. But she did not look at the stars for long, because the chief guest is always being looked at, and she knew it.
 
-Beside her, in a chair that had been brought for the purpose, sat another girl who was not looking at the stars at all. She was eating a sugared almond while looking at the marble floor beneath the dancers, her head tilted slightly to one side. She sat very still, waiting for a shape underneath it to move again.
+Another girl sat beside her, in a chair that had been brought in for the purpose. She had no interest in the stars at all. She was eating a sugared almond and gazing down at the marble beneath the dancers, with her head tilted a little to one side. She sat very still, as though she were waiting for a shape under the floor to move again.
 
-"You are staring at the floor," said the chief guest, without moving her lips.
+"You are staring at the floor again," said the chief guest, without moving her lips. "Please look up a little. People will think that you are bored."
 
-"There's something under it."
+"But I am not bored. There is something underneath it."
 
-"There are kitchens under it."
+"There are kitchens underneath it," said the chief guest patiently. "And beneath the kitchens, I imagine, there are cellars."
 
-"Mm." The girl took another almond.
+"It is further down than those." The girl took another almond. "Would you like one?"
 
-Below the kitchens, below the cellars, below the last course of dressed stone that the hotel's masons had signed their names to, the night had only just begun.
+Far below them, below the kitchens and the cellars, below the last course of dressed stone that the hotel's masons had signed with their names, the night had only just begun.
 
 ***
 
-The Underground Works ran beneath the whole of the old city, a labyrinth of brick that carried its water, waste, gas and steam. Great iron pipes ran overhead and vanished into clouds of steam, while sewage rushed through channels below the narrow walkways. Brick arches disappeared into the dark on either side, their faces thick with glowing green moss and a century of cobwebs. The air smelled of hot iron and cold rot, and under both came, faintly, the waltz from the world above.
+The Underground Works ran beneath the whole of the old city. It was a vast labyrinth of brick that carried the city's water, waste, gas and steam, so it never slept. Great iron pipes ran overhead and vanished into clouds of steam, while sewage rushed through the channels below the narrow walkways. Brick arches fell away into darkness on either side, their faces furred with glowing green moss and a century of cobwebs. The air smelled of hot iron and cold rot. Yet even down here, faint and far away, one could hear the waltz from the world above.
 
-A group of men came out of a side tunnel with a lamp. They were dressed for the ball: black tailcoats, white waistcoats, throats bound in silk. Their boots were already smeared with the darkness of the world below.
+A lamp came bobbing out of a side tunnel, with a group of men behind it. They were dressed for the ball, in black tailcoats and white waistcoats, with silk at their throats. But their boots were already smeared with the dirt of the world below.
 
-"You are sure we were not followed?" asked the heavy man in the centre of the group without turning his head.
+"Are you certain that nobody followed us?" asked the heavy man in the centre of the group. He did not turn his head.
 
-The one holding the lamp laughed. He was young and thin, and he walked the slick bricks without once looking at his feet.
+The one holding the lamp laughed. He was young and thin, and he walked over the slick bricks without once looking at his feet.
 
-"We were born down here, sir. If anyone could tail us in the Works, it would be one of my brothers. My brothers all made it big and went to Meridian." He said the name softly, and his face changed when he said it.
+"I was born down here, sir. Nobody could follow us through the Works, unless it was one of my brothers, and they have all gone up to Meridian." His whole face changed as he said the name.
 
-"You know how it is there. My pa went there once. He never came back, but they say it is a city that never sleeps. You can find anything you want in Meridian."
+"You know how it is there, sir. My pa went up once to look for work, and he never came back. They say the city never sleeps. They say you can find anything you want in Meridian."
 
-His voice went dreamy. "Some say it is like a great beast. Once you go into its belly, you never come out again."
+His voice went dreamy. "Some say it's like a great beast. Once you're in its belly, you never come out again."
 
-The heavy man's guards watched the tunnels and followed the rat. They did not bury him then and there, though two of them wanted to.
+The heavy man's guards kept their eyes on the tunnels and followed the young tunnel rat, although two of them plainly wished he would stop talking.
 
-Behind the heavy man walked a scholarly-looking man in wire spectacles, who carried nothing and had not spoken since they came down. He might have been taking the evening air in the central park of Meridian.
+Behind the heavy man walked a scholarly-looking man in wire spectacles. He carried nothing, and he had been silent since they came down. He might have been taking the evening air in the central park of Meridian.
 
-He did not look at the tunnels, nor at the pipes overhead, where a man could lie along the iron and breathe through his mouth, nor down at the black water beside the walkway, where a trained man could hold his air for a long time. He looked at nothing at all. Then he adjusted his spectacles, which needed no adjusting.
+He paid no attention to the tunnels. Overhead ran pipes so wide that a man could lie along the iron, breathing through his mouth. Beside the walkway ran black water, where a trained man could hold his breath for a very long time. The scholar looked at neither of them. He only adjusted his spectacles, which needed no adjusting.
 
 "They are here," he said softly.
 
 ***
 
-The tunnel opened into a tall vault where a dozen pipes met overhead and the steam made the October air almost warm. A wide drain ran through the middle of it, black water moving fast, and a narrow iron bridge crossed the drain without a rail.
+The tunnel opened into a tall vault where a dozen pipes met overhead. Steam hung beneath them, so the October air was almost warm. A wide drain ran through the middle of the vault, its black water moving fast, and across it stretched a narrow iron bridge with no rail.
 
-On the far side, in the moss-light, stood the others: six men in long cloaks. Under the cloaks, when they moved, the lamp found the shine of army boots. In front of them, smiling, stood a tall man with beautiful teeth and a leather case. The two groups met in the middle of the bridge.
+On the far side, in the moss-light, the others were already waiting. There were six men in long cloaks. When they moved, the lamp caught the shine of army boots beneath. In front of them, smiling, stood a tall man with beautiful teeth and a leather case.
 
-"Do you have it?" said the heavy man.
+The two groups met in the middle of the bridge.
 
-The tall man lifted the case and let the latches go with two small, sharp clicks. "Behold," he said. "The Collapsing Bomb."
+"Have you brought it with you?" said the heavy man.
 
-Inside, held in a nest of brass fittings, sat a globe of glass the size of a melon. A disturbance moved inside it that was neither liquid nor light. Around it, in a ring of velvet sockets, sat a dozen smaller globes the size of marbles.
+"I have indeed, sir, and I think you will be pleased with it." The tall man lifted the case and let the latches go, one after the other, with two small, sharp clicks. "Behold," he said. "The Collapsing Bomb."
 
-The scholar's eyes flicked once behind his spectacles, not at the melon but at the corner of the case. A third object sat there that the salesman had not named, in a socket lined with lead: a creature the length of a finger, curled, grey, and asleep. The scholar looked at it for exactly as long as a man looks at what he expected to find, and then he looked away.
+Inside, held in a nest of brass fittings, sat a globe of glass the size of a melon. A disturbance was moving inside it, turning slowly in on itself, and it was hard to say whether it was liquid or light. Around the globe, in a ring of velvet sockets, sat a dozen smaller ones the size of marbles.
 
-"How do we know it is the real article?" said the heavy man. His face had gone shiny.
+The scholar's eyes flicked once behind his spectacles, past the melon to the corner of the case. A third object sat there in a socket lined with lead, and the salesman had not named it. It was a grey creature no longer than a finger, curled up tight and fast asleep. The scholar looked at it for exactly as long as a man looks at what he expected to find. Then he looked away.
 
-"Perhaps," said the salesman, "a demonstration is in order."
+"And how do I know that it is the real thing?" said the heavy man. His face had gone shiny.
+
+"That is a very fair question," said the salesman. "Perhaps a demonstration is in order."
 
 The water beside the bridge exploded.
 
-A figure dressed all in black oilskin came out of the drain in one movement, one hand reaching for the case. A double shield snapped into being around her as she came, honeycomb over honeycomb, cast so fast and so clean that even the men in boots stepped back. The salesman did not.
+A figure in black oilskin burst out of the drain in one movement, one hand already reaching for the case. As she came, a double shield snapped into being around her, honeycomb over honeycomb. It was cast so fast and so clean that even the men in boots stepped back. But the salesman did not.
 
-He plucked one marble from the velvet, pressed it with his thumb, and tossed it underhand without looking. The marble touched the shield.
+He plucked one marble from the velvet, pressed it with his thumb and tossed it underhand, without even looking. The marble touched the shield.
 
-Suddenly, the air around the running figure folded. The moss-light bent, the pipes behind her bent, and the woman herself bent, all of it pulled towards a point the size of a pinhead and held there, quivering, for the length of one heartbeat. Then the world let go and snapped straight.
+And the air around the running figure folded.
 
-The shield came apart into a thousand pieces all at once, and the woman inside it came apart the same way. She dropped into the drain, and the black water took her and moved on.
+The moss-light bent, along with the pipes behind her and the woman herself. All of it was dragged towards a point no bigger than a pinhead and held there, quivering. Then the world let go and snapped straight.
 
-Nobody spoke, and on both sides of the bridge, hard men stood very still. Only the salesman looked pleased.
+The shield burst into a thousand pieces, and the woman inside it came apart the same way. What was left of her dropped into the drain, and the black water carried it off.
 
-"Gentlemen," he said, "it seems we shall have to cut our meeting short. But surely that is demonstration enough of the capabilities of our latest creation."
+On both sides of the bridge, hard men stood and stared at the water. Only the salesman looked pleased.
 
-The heavy man's voice came out heavier than before. "That is enough. But we have brought our own expert. He may have a few questions."
+"Well, gentlemen," he said. "I believe that answers your question."
 
-The scholar stepped forward onto the bridge. The salesman's smile widened by one tooth.
+"It does," said the heavy man, once he had found his voice. "But I have brought an expert of my own, and he may have a question or two before I pay for it."
 
-"As a good salesman, I always try to satisfy every doubt of my customers, however trivial."
+The scholar stepped forward onto the bridge. The salesman's smile widened by exactly one tooth.
 
-The scholar pushed his spectacles up his nose with one finger. "I see that you have contained a spatial disturbance by isolating it in a small pocket of low-density space," he said, in the flat voice of a man reading from a page. "A disturbance in low-density space can be stored for a long time. That is a good way to keep it until it is used on your opponent. When it is released into our own space, which is dense, the disturbance cannot hold."
+"But of course, sir. A good salesman never leaves a customer in doubt, however trivial the question."
 
-He glanced at the drain, where the water was carrying away the demonstration. "The collapsed space heals. Almost at once. The snapping is very hard on flesh."
+The scholar pushed his spectacles up his nose with one finger. "You have taken a spatial disturbance and shut it away in a pocket of thin space," he said, in the flat voice of a man reading from a page. "It is very neat work. In thin space it will keep for a long time, which is exactly what one wants from a weapon."
 
-"I know how a spatial collapse works, scholar." The salesman's smile stayed where it was.
+He glanced at the drain, where the water was carrying the demonstration away.
 
-"Good," said the scholar. "Then you would have no trouble explaining how you keep a pocket of low-density space open, with a live disturbance inside it, anchored on..."
+"When you release it into our own space, which is dense, the disturbance cannot hold. The space heals itself almost at once. Unfortunately, the healing is very hard on flesh."
 
-He tilted his head. "Let me see. A jumping amber?"
+"I know how a spatial collapse works, scholar." The salesman's smile did not move.
 
-"Hmph. What do you mean, how? We are not selling the blueprints."
+"Then you will have no trouble in telling me how you keep the pocket open," said the scholar. "You have a live disturbance here, held steady in thin space for weeks. It must be anchored on something."
 
-"That makes sense," said the scholar. "You cannot sell something you do not have."
+He tilted his head. "Let me guess. Is it an amber?"
 
-The tall man's eye twitched. The scholar looked at him for a moment longer. Then his expression changed, very slightly, into what might have been pity.
+"How we do it is our own affair. We are selling the bomb, not the blueprints."
 
-"Ah. I see. You were not told."
+"That is just as well," said the scholar, "because a man cannot sell what he does not have."
 
-"Told what?"
+The tall man's eye twitched. The scholar watched him a moment longer, and then he looked almost sorry for him.
 
-"Have you heard," said the scholar, "of the X-series anomaly? The cosmic worm?"
+"Ah, I see now. They did not tell you."
 
-The salesman's eyebrows went up. Behind him, the six men in boots did not move at all, and not one of them looked surprised. That was the answer: soldiers who already knew.
+"What did they not tell me?"
 
-The scholar's eyes went over them once, and over the heavy man's shiny face, and came back to the salesman. His expression closed.
+"Have you ever heard," said the scholar, "of the cosmic worm?"
 
-Somewhere above them, in the pipes concealed by the fog, somebody laughed. A voice drifted down.
+The salesman's eyebrows rose, as he had clearly never heard of it. But not one of the six men in boots behind him looked surprised. So the soldiers already knew.
 
-"So. It was a trap after all."
+The scholar's eyes passed over them once, then over the heavy man's shiny face, and came back to the salesman. The pity had gone out of them.
+
+High above them, somebody laughed among the pipes hidden in the steam, and a voice drifted down.
+
+"So it was a trap after all."
 
 ***
 
-The men in boots moved before the voice had finished. Shapes dropped from the pipes on every side, cloaked and fast, and the vault went white with spellfire.
+The men in boots moved before the voice had finished. Shapes dropped from the pipes on every side, cloaked and fast, and in an instant the vault went white with spellfire.
 
-The moss burned. A pipe burst and threw a fan of steam across the bridge. Somebody screamed, and was abruptly cut off.
+The moss burned. A pipe burst and flung a fan of scalding steam across the bridge. Somebody screamed, and the scream was abruptly cut off.
 
-The heavy man did not run. He put up a barrier with his left hand, a plain grey wall of force that took two fire bullets and held. With his right hand, he drew a key from his waistcoat. It was a small brass key on a chain, with nothing at all remarkable about it.
+The heavy man stood his ground. With his left hand he threw up a barrier, a plain grey wall of force that took two fire bullets and held. With his right, he drew a key from his waistcoat. It was a small brass key on a chain, of the kind that locks a desk drawer.
 
-He held it up into the empty air above the bridge. "You took me for a fool?" he said, to nobody, to the salesman, to the men falling out of the ceiling. "This time the cosmic worm will fall into our hands. Spatial lock!"
+He held it up into the empty air above the bridge. "Did you take me for a fool?" he roared at the salesman and the men falling out of the ceiling. "This time, the worm is mine. Spatial lock!"
 
-He turned the key. There was no keyhole, but the key turned anyway.
+He turned the key. There was no keyhole, but it turned anyway.
 
 And the space closed.
 
-The sound of the drain went far away. The waltz from above stopped. The spellfire went on, but it went on more slowly, thick and dragging.
+All at once, the roar of the drain went far away, and the waltz from above stopped dead. The spellfire went on, but slowly now, thick and dragging, every bolt crawling through the air.
 
-The straight pipes overhead were not straight any more. They bent towards the middle of the room, all of them, gently. The room was a bowl now, and the bridge was the bottom of it.
+The straight pipes overhead were no longer straight, because all of them were bending in towards the middle of the room. The vault had become a bowl, and the bridge lay at the bottom of it.
 
-The scholar stood on the walkway with his hands at his sides. For the first time that night, his face changed, though not much. It was the face of a man who has heard a door lock behind him and has already begun counting the windows.
+The scholar stood on the bridge with his hands in his pockets. For the first time that night, his face changed a little. It was the face of a man who has heard a door lock behind him, and has already begun counting the windows.
 
-Across the bridge, the salesman had understood at last. His beautiful teeth were showing, but there was no smile behind them.
+Across the bridge, the salesman had understood at last. His beautiful teeth were still showing, but he was no longer smiling.
 
-"The blueprints," he said. "It was you."
+"The blueprints," he said. "They came from you in the first place."
 
-"It was me," said the heavy man.
+"Every line of them," said the heavy man.
 
-A bolt from the ceiling took his barrier and burned his shoulder. He went down on one knee with the key still up in the air, still turned.
+A bolt from the ceiling smashed into his barrier and burned through his shoulder. He went down on one knee, but the key stayed up in the air, still turned.
 
-A body fell across the case. The bomb rang once, a clear, high note, and then it lit. There were perhaps three seconds left before the collapsing space snapped back.
+A body fell across the open case. The bomb rang once, a clear, high note, and then it lit. There were perhaps three seconds left before the collapsing space snapped back.
 
-What the scholar noticed first was the smell. It was the smell of rain on a hot road, filling the vault from nowhere, so strong it hurt. Every rat in the Works was running the same way.
+The first thing the scholar noticed was the smell. It was the smell of rain on a hot road, flooding the vault from nowhere, so strong it hurt. Every rat in the Works was running the same way.
 
-Then the moss went bright, brighter than the lamp, and the light in the vault began to distort. A pressure came down on the room from that same nameless direction, patient and enormous. It was the world itself, leaning its weight on the roof of the sealed space, pressing in, trying to bury the collapse.
+Then the moss blazed brighter than the lamp, and the light in the vault began to warp. A pressure came down on the room from that same nameless direction, patient and enormous. It was the world itself, leaning its whole weight on the roof of the sealed space to bury the collapse.
 
-The seal cracked under it, and one hairline split appeared in the air above the drain, where the pressure was worst. The worm, somehow awake now from its sealed sleep, went for it. It came up out of the case in one motion, a grey blur that was there and not there. The heavy man's key caught it in the air.
+Under that weight, the seal cracked. A single hairline split appeared in the air above the drain, right where the pressure was worst. The worm was somehow awake now, and it went for the split.
 
-The bowl of the room drew tight around the bridge, and the worm hung over the case in the closing space, pinned and thrashing. The heavy man, on one knee with his ruined shoulder, began to laugh. The key in his fist was shaking.
+It came up out of the case in one motion, a grey blur that was there and not there. The heavy man's key caught it in mid-air.
 
-The scholar was not looking at the worm. He was looking at the edges of the space around it, where the crack was.
+The bowl of the room drew tight around the bridge. Over the case, the worm hung pinned in the closing space, thrashing. The heavy man was on one knee with a ruined shoulder, and the key was shaking in his fist. But he began to laugh.
 
-The worm stopped thrashing. It gathered itself and pushed with all its might towards the crack, and the hairline split tore wide open.
+The scholar was more interested in the space around the worm, where the crack was.
 
-A wound gaped in the air above the drain, taller than a man, and the worm was through it and gone.
+The worm stopped thrashing. It gathered itself, then pushed with all its might towards the crack, and the hairline split tore wide open.
 
-The heavy man stared. All his efforts had been for nothing.
+A wound gaped in the air above the drain, taller than a man. The worm was through it at once and gone.
 
-Along the edges of the wound, even as it opened, frost was forming. The space was healing itself, and the seam was closing. Two seconds, perhaps three, before the collapsing space snapped back.
+The heavy man stared after it. He had planned all this for the sake of that worm, and now it was gone.
 
-It was the only door in the room. Every man still standing saw it and made a swift dash for it. The scholar moved in the opposite direction first.
+But frost was already forming along the edges of the wound. The space was healing itself, and the seam was closing. Two seconds left, perhaps three.
 
-A bolt went through the place his head had been a split second before. A cloaked man lunged towards him and missed. Around him, spells that should have found him lost their way, and the men who cast them were too busy dying to wonder why. He reached the second stanchion and took the rat by the back of the collar.
+It was the only door in the room. Every man still standing saw it and threw himself towards it. But the scholar went the other way first.
 
-"Sir," said the boy, "what?"
+A bolt seared through the place where his head had been a split second before. A cloaked man lunged at him and missed. All around him, spells that should have found him somehow lost their way, and the men who cast them were too busy dying to wonder why. He reached the tunnel rat and took him by the back of the collar.
 
-"Hold your breath."
+"Sir," said the boy, "what are you..."
 
-The scholar stepped into another crack in the space and reached the seam in an instant. It had closed to a slit the width of a hand. He put his palm flat against the frost, and the frost stopped.
+"Hold your breath, please."
 
-The wound shuddered as the whole world's pressure leaned on it, and it stayed open exactly the width of a man and a boy until they leaped through. Then it snapped shut behind them. The bomb on the bridge went white, and the space began to snap back.
+The scholar stepped into another crack in the space, and in an instant he was at the seam. It had closed to a slit the width of a hand. He laid his palm flat against the frost.
 
-The bowl of the room drew in on itself, all at once, every bent pipe and burning cloak and screaming man pulled towards the centre as the disturbance was erased by the space of this world.
+The frost stopped.
 
-***
+The wound shuddered as the whole world's weight leaned on it. Yet it stayed open, exactly the width of a man and a boy, until they leapt through. It snapped shut behind them. On the bridge, the bomb went white, and the space began to snap back.
 
-A cold, foggy October street opened around them, and the faint waltz from the hotel still reached them. The rat retched at the mouth of a drain nearby, while the scholar took an empty envelope from his coat and dropped it through an open manhole. Then he put his spectacles back on his nose and let out a sigh.
-
-"Getting too old for this."
-
-He went back to the boy. The rat was sitting with his back to the wall, his lamp somehow still in his hand, still lit. He looked up at the man in spectacles and did not know what he was looking at.
-
-"Who..." said the boy.
-
-"Your brothers are wrong. You can leave Meridian whenever you like. Most people just do not want to."
-
-He turned and walked away into the dark as the fog swallowed him.
+The bowl of the room drew in on itself all at once. Every bent pipe, every burning cloak and every screaming man was dragged towards the centre, as the disturbance was erased by the space of this world.
 
 ***
 
-Three floors up, the chandeliers shivered. A champagne glass on a tray touched its neighbour and sang, but the conductor did not lose the beat. The waltz went on, and the couples turned.
+Cold October air rushed in around them, and a foggy street opened out in front of them. Somewhere nearby, faint and sweet, the waltz from the hotel was still playing.
 
-Somebody laughed, and somebody else said, "The trains, my dear. I hear they run them in tunnels underground now, so the poor can get to work."
+While the rat retched at the mouth of a drain, the scholar took an empty envelope from his coat and dropped it through an open manhole. After that, he settled his spectacles back on his nose and let out a long sigh.
 
-Out on the long terrace, the girl who had been staring at the floor stood at the balustrade with her gloves off. Unlike the nobles under the chandeliers, she had been down to the underground train tunnels, and the sewers, and had seen the web of steam pipes haunting them.
+"I am getting too old for this."
 
-The worm was swimming up through the ground beneath her now. It was fast, hurt, and very frightened. She had seen the whole ordeal it had been through below.
+He went back to the boy, who was sitting with his back against the wall. Somehow his lamp was still in his hand, and still lit. He was shaking badly, but he looked up at the man in spectacles.
 
-Then she put her hand into the air beside the balustrade, into nowhere at all, and when it came back out, the escaping little creature was in it. The worm thrashed once. Then it stopped, because it had felt what was holding it.
+"Who are you, sir?" said the boy.
 
-"Oh," she said softly. "You poor thing."
+"You will be all right once you have got your breath back," said the scholar. "And your brothers are wrong, you know. A man can leave Meridian whenever he likes. Most of them simply do not want to."
 
-She held it in her palm and blew on it. The air around it thickened and went still, forming a little bubble of four-dimensional space. Inside the bubble, the worm turned over once and settled.
+He turned and walked away into the dark, and the fog swallowed him.
 
-In her other hand, a slim translucent book appeared out of nowhere: her grimoire. She opened it and put the bubble between the pages.
+***
 
-"You can stay here safely, little friend."
+Three floors up, the chandeliers shivered. A champagne glass on a tray touched its neighbour and rang, but the conductor kept the beat. So the waltz went on, and the couples went on turning.
 
-"There you are." The chief guest had come out onto the terrace with a shawl over her arm.
+"What was that?" somebody asked.
 
-"You'll freeze. What are you doing out here?"
+"Only the trains, my dear. I hear they run them in tunnels underground now, so that the poor can get to work."
 
-"Nothing," said the girl. "Just found a new pet."
+Out on the long terrace, the girl who had been staring at the floor stood alone at the balustrade with her gloves off. She was looking down at the paving with her head tilted, the way she had looked at the ballroom floor.
 
-The chief guest looked at the book. She looked at her friend, and then she put the shawl around her shoulders. Honestly, she had stopped trying to understand her best friend a long time ago.
+Deep beneath her, the worm was swimming up through the ground. It was fast, hurt and very frightened, and it was coming straight towards her.
 
-"Come inside," she said with a smile. "They want to see you dance."
+She reached out beside the balustrade, into the empty air, and her hand went somewhere that could not be seen. When it came back, the little creature was in it.
+
+The worm thrashed once. Then it went still, because it had felt what was holding it.
+
+"Oh, you poor little thing," she said softly. "You are hurt."
+
+She cupped it in her palm and blew on it. The air around it thickened and folded into a tiny bubble of four-dimensional space. Inside the bubble, the worm turned over once, and settled.
+
+A slim and translucent grimoire appeared out of nowhere in her other hand. She opened it and laid the bubble between its pages.
+
+"You will be safe in here. Nobody will think to look."
+
+"So there you are." The chief guest had come out onto the terrace with a shawl over her arm. "I have been looking for you everywhere. You will catch your death out here. Whatever are you doing?"
+
+"Nothing at all," said the girl. "I have found a new pet."
+
+The chief guest looked at the grimoire, and then at her friend. With a small sigh, she put the shawl around her shoulders. She had stopped trying to understand her best friend a long time ago.
+
+"Then you can show it to me tomorrow. Come inside," she said, and smiled. "They are waiting to see you dance."

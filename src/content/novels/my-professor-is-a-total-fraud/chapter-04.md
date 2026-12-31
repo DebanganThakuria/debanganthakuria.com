@@ -11,269 +11,255 @@ A party from the Veldran Empire arrived at Central Cross on Tuesday evening by t
 
 ***
 
-At Harrow Cross, which was a major junction, the carriage filled: market people with baskets, a family of six, two clerks arguing about a horse. Then, last of all, at the far door, a large man in an overcoat with his hat already in his hand and a satchel of papers under his arm, looking hopefully down a carriage in which there was exactly one seat left.
+Harrow Cross was a major junction, and there the carriage filled to bursting. Market people pushed in with their baskets, then a family of six, then two clerks arguing about a horse. Last of all came a large man in an overcoat, with his hat already in his hand and a satchel of papers under his arm. He looked hopefully down the carriage, in which there was exactly one seat left.
 
 It was beside Lucian.
 
-"May I?" the man said, and had already begun the business of sitting before anyone could work out an objection. He was stout, and entirely comfortable about it. He put his satchel on his knees, because there was no room for it anywhere else. "Barnaby Croft. Forgive me, I am not usually so forward. That is the last seat between here and the capital, and I have a job interview on Monday."
+"Good afternoon, sir. May I?" the man said, and began the business of sitting before Lucian could answer. He was stout, and entirely comfortable about it. He put his satchel on his knees, because there was no room for it anywhere else. "My name is Barnaby Croft. Do forgive me, I'm not usually so forward, but this is the last seat between here and the capital, and I have an interview on Monday."
 
-"Lucian Grey."
+"Lucian Grey. Please, it is yours. I am glad to have the company."
 
-"Grey." Croft shook his hand with both of his own. "Bound for Meridian?"
+"Mr. Grey!" Croft gave his hand a shake that rattled his bones. "Are you bound for Meridian as well?"
 
-"Meridian."
+"I am, yes."
 
-"Everyone is bound for Meridian." Croft laughed, and several people looked round, and he did not notice. "That is rather the trouble with it."
+"Everyone's bound for Meridian. That is rather the trouble with it." Croft laughed so loudly that several people looked round, although he did not notice.
 
-"And the interview?"
+"And what is the interview for, if I may ask?"
 
-"The Royal College."
+"For a post at the Royal College," Croft said proudly. "I sat my Highers in the spring, you see, and I did rather well. I came second."
 
-He said the two words, and then he stopped and added nothing to them. Then he did, unsurprisingly.
+The Highers was what everybody called the Royal Ashfox Standard Examination in the Higher Circles. Nobody used the whole name except the man who printed the certificates.
 
-"I sat my Highers in the spring. Did rather well, as it happens."
+"Second in your district? That is very good, Mr. Croft."
 
-The Highers was what everybody called the Royal Ashfox Standard Examination in the Higher Circles. Nobody used the whole of it except the man who printed the certificate.
+"Thank you, but it was second in the kingdom." Croft went red, as he did not like to correct a man he had just met.
 
-"How well?"
+Lucian was surprised, so he put his newspaper down. "Then I must congratulate you properly. That is no small thing."
 
-"Oh." Croft looked up at the luggage rack. "Second."
+"There were nine papers, theory and practical both. And it's the only remarkable thing about me, so I've been living high on it since April," said Croft cheerfully.
 
-"In your district?"
+"I should think you have earned it."
 
-"In the kingdom."
+"That's kind of you. You see, a Circle 4 gets you a licence, Mr. Grey, and a licence gets you a shop. I could have had a very nice shop." Croft sighed at the thought of it. "But everybody says that Ashfox is the frontier of magic, and I wanted to see it for myself. The frontier doesn't care what Circle you are. It cares what you have done."
 
-Lucian put his newspaper down. "That is not a small thing, Mr. Croft."
+As nobody was looking at Penny, she broke the corner off a biscuit and opened a thin grimoire that had not been in her hands a moment before. The crumb went between the pages. Then the grimoire closed, and disappeared.
 
-"No. No, it is not." Croft said it to his satchel rather than to Lucian. "Nine papers. Theory and practical both. And it is the only remarkable thing about me." He looked up at Lucian. "I have been living high on it since April."
+"And what have you done, Mr. Croft?"
 
-"You deserve it."
+"Nothing exciting, I'm afraid. I study the history of magic. A good many of my friends like to remind me that history is boring." Croft said it lightly, as though he had heard it a great many times and had decided not to mind.
 
-"I appreciate it." He was still cheerful, which was the odd part. "You see, being a fourth Circle gets you a licence, Mr. Grey. And a licence gets you a shop." He laughed. "Everybody says Ashfox is the frontier of magic. Nobody ever says why."
+"I have never found it so," said Lucian, and he meant it. "How does one go about getting a post there?"
 
-"Why, then?"
+Croft was delighted to be asked. He leaned in. "Well, the College does not advertise. It never has. But there are two doors, if you know where to look."
 
-"The frontier does not care what Circle you are. It cares what you have done."
+He held up two fingers. "The first is the Highers and an interview. I've placed all my hopes on that one."
 
-Nobody was looking at Penny. She broke the corner off a biscuit and opened a thin book that had not been in her hands a moment before. The crumb went between the pages; then the book closed, and disappeared.
+"And what is the other door?"
 
-"And you have no achievements?"
-
-"Nothing exciting. You see, I study the history of magic. And as a good many of my friends like to remind me, history is boring." Croft said it without any particular weight; he had said it to himself a great many times.
-
-Then he went on. "The College does not advertise its posts, you understand. Never has. There are two doors."
-
-He held up two fingers. "The Highers, along with an interview. I have placed my hopes on that one."
-
-"And the other door?"
-
-"The Hall. You stand up in front of the whole faculty and do something they have not seen before." Croft snorted. "Which is for the very brave or the very rich, and I am neither. So I am going up for the history of magic. The department nobody funds."
+"That is the Hall. You stand up in front of the whole faculty and show them something they have not seen before." Croft shuddered. "It is for the very brave or the very rich, and I'm neither. So I'm going up for the Occult. It is all old rites, and older books. Nobody has funded that department in years."
 
 Two of Lucian's minds went to work on the man.
 
-*Has read everything about a department he has never been inside.*
+*He has read everything there is about a department he has never been inside,* said one.
 
-"And what takes you up, Mr. Grey?"
+*He is also after a post at our College,* said the other. *We should congratulate him a little less.*
 
-"The same thing."
+"And what takes you up to the city, Mr. Grey?"
 
-Croft's face turned warm and complicated. It lost about half its cheer and then, remarkably, got all of it back. "Then we are rivals, and I have still got the best seat on the train. Which door?"
+"Much the same thing, I am afraid. I am hoping for a post at the College myself."
+
+Croft's face lost about half its cheer, and then, remarkably, it got all of it back. "Then we're rivals, and I've still got the best seat on the train! Which door are you trying?"
 
 "The second, I think."
 
-"The hall."
+"The Hall?" Croft was astonished. He looked at the cream suit, then at the top hat on the rack, and did the arithmetic that everybody did. "Well, you are braver than I am, Mr. Grey. I hope I shall be in the room to see it."
 
-Croft looked at the cream suit, then at the top hat on the rack. He made the arithmetic that everybody makes.
+Lucian was carrying his licence in his inside pocket, along with four loose ambers wrapped in paper. His right glove was there as well, set with two more ambers, and it doubled as his wand.
 
-"Well," said Croft. "Well. Then I hope I am in the room."
+A mage's body could not hold mana. He drew it from the spirit world through his grimoire, and whatever he did not spend he could pour into amber for later. But it had to be amber from one particular family of trees, as no other kind would store it.
 
-In Lucian's inside pocket were his licence, his right glove set with two ambers that doubled as his wand, and four loose ambers wrapped in paper. Amber could store mana in this world, but only amber from one particular family of trees. A mage's body cannot store mana. He draws it from the spirit world through his grimoire, and whatever he does not spend can be stored in amber.
+Some mages kept tamed spirits instead, but a spirit was always dangerous, so most sensible mages used amber. Even amber was imperfect, because it leaked mana slowly, whether you touched it or not. So a mage spent his whole life filling stones and emptying them again. Fortunately, Lucian's Atomic Spirit had saved him the trouble.
 
-Some mages use tamed spirits instead, but a spirit is always dangerous, so most sensible mages use amber. Even then, the storage is imperfect; amber leaks mana slowly, whether you touch it or not, so a mage spends his life filling stones and emptying them again. Fortunately, Lucian's Atomic Spirit made storage almost irrelevant.
+"And what will you show them, if it isn't a secret?" said Croft, who could not help himself.
 
-Croft waited. Lucian let him wait.
+"I have not decided yet."
 
-"And what will you show them?"
+"You haven't decided?" Croft turned in his seat, as far as a stout man can turn in a third-class seat. "Forgive me, Mr. Grey, but it is on Monday. My mother used to say that a man who takes his time deciding never leaves his hometown."
 
-"I have not decided."
+"And yet here I am," said Lucian. "Perhaps I am simply very bad at it."
 
-"You have not decided." Croft turned in his seat as far as a stout man can turn in a third class seat. "Mr. Grey. Forgive me. Men who spend time deciding have never left their hometown."
+Croft laughed. Then he stopped and looked at Lucian a moment longer than was comfortable, because it had occurred to him that this might not be a joke. But he was too polite to ask, so he laughed again.
 
-"And here I am," said Lucian. "Maybe I am just terrible at it."
-
-Croft laughed, then stopped, rather abruptly, and looked at him a moment longer than was comfortable. Then he laughed again, because there was nothing else to do with it.
-
-"And these young ladies," he went on, turning, "are going back a day early for the winter term, which is a thing I have never once seen a student do."
+"And you young ladies," he went on, turning to the girls, "are going back before term has even begun. I have never once seen a student do that."
 
 "There was a ball," said Penny.
 
-"There was," said Clara, "and we were not going to be on the last train with the whole city trying to get on it."
+"There was indeed," said the taller girl, "and we did not wish to be on the last train, with the whole city trying to board it."
 
-"Very sensible. Very sensible indeed." Croft beamed at them both. "And what are we called?"
+"That is very sensible of you." Croft beamed at them both. "And may I ask your names?"
 
-"Penelope Holloway."
+"I am Penelope Holloway."
 
-Croft's eyebrows went up. "Holloway. Not the Minister's...?"
+Croft's eyebrows shot up. "Holloway? You are not related to the Minister, by any chance?"
 
-"Yes."
+"He is my father."
 
-"Well," said Croft again. He said it exactly the same way he had said it to Lucian. "Your father has cut the budget of the department I am hoping for four years running, Miss Holloway. Do give him my regards."
+"I see." Croft tried hard to be fair about it. "Your father has cut the budget of the department I'm hoping for, four years running, Miss Holloway. But do give him my regards."
 
-"He does not read the ones from the College," said Penny. "He reads the ones from the Navy. They put a ship on the top of the letter."
+"I will, but it won't help," said Penny kindly. "He doesn't read the letters from the College. He reads the ones from the Navy, because they put a ship on the top of the paper."
 
 Croft laughed until he had to take his spectacles off. "And you, my dear?"
 
-"Clara," said the tall girl.
+"My name is Clara, sir. It is a pleasure to meet you."
 
-She said it pleasantly and said nothing after it. Then she looked at Croft with the calm of a person who has given a complete answer.
+She said it very pleasantly, and then she smiled at Croft as though she had given a complete answer.
 
-"Ah," said Croft, and left it.
+"The pleasure is mine, Miss Clara," said Croft, who had noticed, and he left it there.
 
-*There it is,* thought Lucian. A girl who hands a stranger her first name and stops there.
+*A girl who gives a stranger her first name and stops there,* thought Lucian. *She would rather not be asked for the other one.*
 
-He had seen her picture that morning, in the paper he was still holding. The chief guest at Lord Ashcombe's ball.
+He had seen her picture that very morning, in the paper he was still holding. She had been the chief guest at Lord Ashcombe's ball.
 
-*Two of the most connected girls in the kingdom, travelling in a third class carriage. What are the odds!*
+*Two of the most connected girls in the kingdom, travelling third class. What are the odds?*
 
-He looked at Penny, who had gone back to her window and her almonds. Then at Clara, who was reading her book upside down and had not yet noticed.
+He glanced at Penny, who had gone back to her window and her almonds. Then he glanced at Clara, who had opened her book again. She was so anxious to look busy that she was holding it upside down.
 
-"You have picked an interesting year to try us, Mr. Grey," Croft was saying. "I mean them. You will have heard about the headmistress."
+"You've picked an interesting year to try the College, Mr. Grey," Croft was saying. "I expect you will have heard about the Headmistress."
 
-"Only what everyone has heard."
+"Only what everyone has heard, I am afraid."
 
-"Lara Allard." Croft took off his spectacles and polished them on his sleeve. "Youngest in the history of the College. And the history of the College is longer than the history of the kingdom."
+"Lara Allard." Croft lowered his voice and polished his spectacles on his sleeve. "She is the youngest in the history of the College, and the history of the College is longer than the history of the kingdom. There's a great deal of talk about her. Half the Senate thinks she is a scandal, and the other half is frightened of her."
 
-"So I gather."
+"And what do you make of her yourself?"
 
-"There is a great deal of talk. Half the Senate thinks she is a scandal and the other half is frightened of her, and not one of them will tell you which he is." He put the spectacles back on.
+"I've never been in a room with the woman. But I have read every paper she ever published, and there aren't many." He put his spectacles back on. "They are brilliant, Mr. Grey. I had to read the last one four times. So I'll give you a piece of advice for nothing, since we're rivals. Do not try to be interesting in front of her."
 
-"And what do you make of her?"
-
-"Me? I have never been in a room with the woman." Croft shrugged, and the shrug took a while. "But I have read every paper she published in the years when she was nobody. And I will give you this for nothing, since we are rivals. Do not try to be interesting in front of her."
-
-"No?"
+"Why not?"
 
 "She notices interesting."
 
-"I shall be as dull as a Tuesday."
+"Then I shall be as dull as a Tuesday."
 
-"Good man."
+"Good man," said Croft, and patted him on the arm.
 
-Penny turned round from the window. "She is very nice," she said.
+Penny turned round from the window. "But she's very nice," she said.
 
-"You know her?" said Croft, delighted.
+"Do you know her, Miss Holloway?" said Croft in surprise.
 
-"Everyone knows her. She is the headmistress." Penny put another almond in her mouth. "You should not fight her, though."
+"Everyone knows her. She is the headmistress." Penny put another almond in her mouth. "You shouldn't fight her, though."
 
-There was a small pause in the carriage. "Penny," said Clara.
+The two men looked at her.
 
-"I only said she is nice," said Penny.
+"Penny," said Clara, "nobody is going to fight the Headmistress."
 
-The train stopped again at Ostley, and the milestone beside it said ninety-one. One person got on. He came down the aisle sideways, because he was carrying more than a man could comfortably carry facing forward: a canvas bag on his back, a smaller bag under one arm, and a long bundle wrapped in oilcloth, held across his chest with both hands. He did not put it on the rack and did not put it on the floor.
+"I only said that he shouldn't," said Penny.
 
-He was sixteen or thereabouts, and large for it. His coat had been a good coat about twenty years ago, on somebody wider. His boots had walked. He got to the end of the carriage and stopped, because there was nowhere left.
+The train stopped again at Ostley, where the milestone beside the track said ninety-one. Only one person got on.
 
-"Here," said Clara, and moved along.
+He came down the aisle sideways, because he was carrying too much to come down it any other way. There was a canvas bag on his back and a smaller bag under one arm. Across his chest, he held a long bundle wrapped in oilcloth with both hands. He did not put it on the rack or on the floor, although he was plainly tired.
 
-She did it without any fuss at all, and Croft beamed at her. The boy looked at the space, then at her collar, then at the space again. Finally he sat down on the very edge of it, with the bundle on his knees.
+He was sixteen or thereabouts, and large for it. His coat had been a good coat about twenty years ago, on somebody wider, and his boots had walked a long way. He stopped at the end of the carriage, because there was nowhere left to sit.
 
-"Thank you, miss."
+"Please, come and sit here," said Clara, and moved along. "There is plenty of room for one more."
 
-"You are very welcome."
+There was not, but she said it so kindly that Croft moved along as well. The boy looked at the space, then at her fine collar, then at the space again. Finally, he sat down on the very edge of it with the bundle on his knees.
 
-"And what are we called?" said Croft, who had been waiting about four seconds.
+"Thank you, miss. I shall try not to take up too much of it. I know I am rather large for a seat."
 
-"Leon, sir. Leon Grey."
+"You are very welcome. It is only until Meridian."
 
-Croft's eyebrows went up, and he turned round in his seat, delighted. "Grey! So is he."
+"And what is your name, young man?" said Croft, who had waited about four seconds.
 
-Lucian inclined his head. Nine minds went on with what they had been doing. One of them stopped. After the kingdom made last names compulsory, Grey became the name given to those who had none.
+"It is Leon, sir. Leon Grey."
 
-"Are you for the College?" said Croft.
+"Another Mr. Grey!" Croft twisted round in his seat, grinning. "This gentleman here is one too."
 
-"Yes, sir. The entrance."
+"How do you do, Leon?" said Lucian.
 
-"Ah! Then you are the only one of us who is not begging." Croft laughed at his own remark. "Students they must take. Faculty they may refuse."
+When the kingdom made last names compulsory, Grey was the name given to those who had none. So the three of them knew something about each other already, and Croft had the kindness not to remark on it.
+
+"Are you going up to the College?" said Croft.
+
+"Yes, sir, for the entrance. I am to sit the paper on Monday, if they will have me, and I walked down this morning to be sure of the train."
+
+"Then you're the lucky one. Students they must take, you see, but faculty they may refuse." Croft laughed at himself. "Mr. Grey and I will have to beg."
+
+"I hope they take you, sir," said Leon earnestly.
 
 "Where are you from?" said Penny.
 
-"Up past Ostley, miss. Two hours' walk."
+"From up past Ostley, miss. It is two hours' walk, or a little less when the ford is low."
 
-"Is there a school?"
+"Is there a school there?"
 
-"No, miss."
+"No, miss, not a proper one. My grandfather taught me, mostly. He was a schoolmaster's son, so he knew his letters. And the parish curate taught me the rest, on Sundays, after the service."
 
-"Then who taught you?"
+"That sounds much nicer than a school," said Penny, after considering it. "What is in the bundle?"
 
-"My grandfather, mostly. And the parish curate did letters."
+"Penny, you must not ask him that," said Clara.
 
-Penny considered this and appeared to find it satisfactory. "What is in the bundle?"
+"But it's a perfectly reasonable question. He is holding it like a baby."
 
-"Penny," said Clara.
-
-"It is a reasonable question. He is holding it like a baby."
-
-"It is fishing tackle, I expect," said Croft comfortably.
+"I expect it is fishing tackle," said Croft comfortably.
 
 "No, sir," said Leon.
 
-He did not say what it was. He also did not put it down.
+He went rather red and held on to it a little tighter. Croft saw that he did not want to talk about it, so he asked him about the ford instead.
 
-The train went on, and fields went by, then a brickworks, then more fields. The milestone said seventy-four.
+The train went on past fields, then a brickworks, then more fields, until the milestone said seventy-four.
 
 "You have a mark on your hand," said Penny.
 
-The carriage did not go quiet, but the four of them did. Leon turned his right hand over slowly and put it flat on the oilcloth, back downwards, which was where it had been in the first place.
+The rest of the carriage went on talking, but the four around her stopped.
+
+Leon turned his right hand over and laid it flat on the oilcloth, back downwards, which was how he had been careful to keep it until now.
 
 "Yes, miss."
 
-"Penny," said Clara, and this time there was no lightness in it at all.
+"Penny," said Clara, and this time she was not merely embarrassed.
 
-Croft had not spoken. He had taken his spectacles off and was holding them, but he had not begun polishing them.
+Croft had taken his spectacles off again, but he had forgotten to polish them.
 
-"Forgive me," he said, and his voice had gone careful. "I have no right at all to ask, and you may tell me to go to the devil. Who bound you?"
+"Forgive me," he said carefully. "I have no right at all to ask, and you may tell me to go to the devil. But who bound you?"
 
-"Ma Fenn, sir. Up our way. She is dead now."
+"Goody Rowe, sir, up our way. She is dead now."
 
-"How long?"
+"I am sorry to hear it. How long ago was this?"
 
-"Four years."
+"It was four years ago, sir. I was twelve."
 
 "And did she hold a licence for it?"
 
-Leon looked at him. "A what, sir?"
+"I don't think so, sir," said Leon, puzzled. "She kept hens."
 
-Croft put his spectacles back on, slowly. He took a very long time over the second ear.
+Croft put his spectacles back on. He was thrilled and frightened at the same time, and it took him a moment to get the wires over his ears.
 
-"I have written to nine parishes in four years," he said, to nobody in particular. "Asking if anybody still knew the old way. Every one of them wrote back and said no. Died out before their grandfathers, they said." He almost laughed. "Of course they did. Who would put that in a letter?"
+"I have written to nine parishes in four years," he said at last. "I asked whether anybody still knew the old way, and every one of them wrote back and said no. They told me it had died out before their grandfathers were born." He almost laughed. "But of course they did. Who would put that in a letter?"
 
-"Sir?"
+"Did I say something wrong, sir?"
 
-"Listen to me."
+"No, my boy, not at all. But listen to me, please, because this is important."
 
-Croft put his satchel down on the floor between his boots, which he had not done all afternoon. Then he leaned in.
+Croft had not let go of his satchel all afternoon, but now he put it down on the floor between his boots and leaned in close.
 
-"They will find it. At the entrance they look at everybody's hands."
+"They will find it. At the entrance, they look at everybody's hands."
 
 "Yes, sir."
 
-"So when they ask who marked you, you say a wise woman of your parish, when you were small. You were a child. You did not know what it was for."
+"So when they ask who marked you, you must say that it was a wise woman of your parish, when you were small. You were only a child, and you did not know what it was for." Croft looked at him to be sure that he was listening. "Do not give them her name, and do not say the word rite. Can you remember that?"
 
-Leon had gone very still.
+"Yes, sir. I can remember it." Leon had gone pale. "Is it against the law, sir?"
 
-"Do not give them her name. Do not say the word rite." Croft held his eye.
+"I'm afraid it is. It has been against the law since before you were born."
 
-"Is it against the law, sir?"
+"But nobody ever told us."
 
-"It has been against the law since before you were born."
+"No," said Croft sadly. "They never do."
 
-"Nobody ever told us."
+He took his notebook out of his satchel, as there were at least a hundred questions he wanted to ask. But he looked at the boy's face, and put it back without writing anything.
 
-"No," said Croft. "They never do."
-
-He took his notebook out of his satchel then and looked at it for a moment. Then he put it back.
-
-Lucian looked at the hand flat on the oilcloth, then at the coat that had belonged to somebody wider, then at the two bags that held everything the boy owned. A binding costs more than that coat, more than the bags, more than the boots and the fare together.
+Lucian thought that this was decent of him. He looked at the hand lying flat on the oilcloth, then at the coat that had belonged to somebody wider, and at the two bags that held everything the boy owned. A binding cost more than the coat, the bags, the boots and the fare together.
 
 *Somebody paid for him,* said one of his minds.
 
@@ -281,53 +267,61 @@ Lucian looked at the hand flat on the oilcloth, then at the coat that had belong
 
 *And he does not know what he is,* said a third. *Which is probably why he is still alive.*
 
-Lucian turned a page of a newspaper he had now read four times.
+Lucian agreed with them, and turned a page of a newspaper he had now read four times.
 
 ***
 
-The milestones came faster after that, and they got smaller, too. Somewhere past thirty the country began to turn into town. It went from brick and smoke to long black canals with barges on them, and streets running away on both sides with washing strung across them. Leon had turned to the window and forgotten the four people beside him.
+After that, the milestones came faster, and they grew smaller too. Somewhere past thirty, the country began to turn into town. Fields gave way to brick and smoke, then to long black canals with barges on them. Streets ran away on both sides, with washing strung across them. Leon had turned to the window and seemed to have forgotten the four people beside him.
 
 Then the air changed.
 
-Leon sat up. He put a hand out and touched the glass, then took it back and looked at his own fingers.
+Leon sat up. He put a hand out and touched the glass, then drew it back and stared at his own fingers.
 
-Nobody else in the compartment moved. Clara went on reading, Croft went on looking out of his own window, and Penny ate an almond.
+The others were used to it. Clara went on reading, Croft went on gazing out of his own window, and Penny ate an almond.
 
-Lucian did not touch the glass; he had felt it a hundred yards back. Meridian was built over a Well. Wells connected this world to the spirit world, and here the ambient mana density was high enough to feel in the air.
+"That is the mana you can feel," said Lucian. "There is a great deal of it here."
 
-He put the newspaper in his pocket as the train whistled and slowed towards the platform. The great central station came into view, iron and dirty glass, four hundred feet of it. The daylight went out of the windows, and in its place came lamps, hundreds of them, hanging in rows that went further than a man could see. The train slowed, then slowed again, and came to a stop under the great roof of Central Cross.
+"Thank you, sir," said Leon, who had been wondering whether he was ill.
 
-"Well," said Croft, standing up and putting his hat on and getting his satchel down and dropping it. "Here we are, then. Meridian."
+Lucian himself had felt it a hundred yards back. Meridian was built over a Well, where this world touched the spirit world, so the mana in the air was dense enough to feel on the skin.
 
-Leon did not move for a moment. He was looking down the platform, where the lamps went on and on. A man was selling wares off a barrow, and at the far side the fog came in under the roof and sat there.
+He put the newspaper in his pocket. The whistle blew, and the train began to slow.
 
-"They say it is like a great beast," he said. "Where I am from. They say once you are in its belly you do not come out."
+The great central station came into view. It was four hundred feet of iron and dirty glass, the largest roof in the kingdom. As they slid in beneath it, the daylight went out of the windows. In its place came hundreds of lamps, hanging in rows that went on further than a man could see. The train slowed, and slowed again, until it came to a stop with a long sigh of steam under the great roof of Central Cross.
 
-"Who says that?" said Croft.
+"Well, here we are, then." Croft stood up, put his hat on, picked up his satchel and dropped it. "This is Meridian!"
 
-"Everybody, sir."
+Leon stayed where he was. He was looking down the platform, where the lamps went on and on. A man was selling wares off a barrow, and at the far end the fog had crept in under the roof and settled there.
 
-"Well." Croft got his satchel up on the second attempt. "They are not wrong."
+Up in the ironwork of the roof, small spirits flitted in and out of the lamplight, no bigger than moths. They scattered when the engine let off its steam, but they came straight back. Leon was the only one who looked up at them.
 
-They came down onto the platform in a body. The crowd took them and moved them along.
+"They say it is like a great beast," he said. "Where I am from, I mean, sir. They say once you are in its belly, you do not come out again."
 
-A ward went over them.
+"Who told you that?" said Croft.
 
-It came down the platform at the pace of a man walking and passed across the five of them without slowing. It was not looking for anybody. It was counting.
+"Everybody did, sir."
 
-Leon looked round, though he did not know why he had. Then he went on walking. Lucian did not turn his head.
+"Well, they are not altogether wrong." Croft got his satchel up on the second attempt. "But there are some very good pie shops in the belly."
+
+They came down onto the platform together, and the crowd took them at once and carried them along.
+
+Then a ward passed over them.
+
+It came down the platform at the pace of a man walking, and it washed across the five of them without slowing. It was not looking for anybody in particular, as its only job was to count.
+
+Leon looked round before he walked on. Lucian did not turn his head.
 
 *Once a minute,* he thought. *All day and all night, counting people.*
 
-"Three," said Penny suddenly.
+"Three!" said Penny suddenly.
 
-Clara sighed. "Three what?"
+Clara sighed. "What about three?"
 
-"Three. On the train. I had three things and I lost the third one." Penny put her hat on. "I have got it back."
+"On the train, I had three things to tell Mr. Lucian, and I lost the third one." Penny put her hat on, very pleased with herself. "I've got it back."
 
-"Well?"
+"Then you had better tell him before you lose it again."
 
-Penny looked up at Leon, who was a head and a half taller than she was and still watching the roof.
+But Penny did not turn to Lucian. She looked up at Leon, who was a head and a half taller than she was, and still watching the roof.
 
 "Do not tell anybody in Meridian what you are best at."
 
