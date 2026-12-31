@@ -5,81 +5,63 @@ chapterTitle: "Dawn Preparation"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The mechanical chime of Amber's pocket watch shattered the pre-dawn silence: a delicate bell sound that the Academy artificers called an "alarm clock," though the term felt awkward on the tongue.
+It was still dark when Amber's pocket watch began to ring like a tiny bell. The artificers of the Academy called it an "alarm clock". She thought it was an awkward name, but it did what it was supposed to do.
 
-She channeled a trickle of mana into the glowing orb mounted on her wall. Warm candlelight flooded her bedroom, chasing shadows into corners. Outside her window, rain drummed against glass in an insistent rhythm.
+She sent some mana into the orb on the wall, which filled the room with a warm light. Rain was drumming against the window. Getting up, she opened it, and the cold air woke her up completely.
 
-Amber crossed to the window and opened it, letting cold air wash over her face.
+It was raining very heavily. The whole campus had disappeared behind gray water and mist. Far away, lightning flashed over the forest, and a few seconds later, the thunder rolled in.
 
-The downpour came heavy and relentless, turning the Academy grounds into a grey wash of mist and water. Distant lightning split the sky, followed seconds later by thunder that rolled across the forest like a warning.
+"Damn the heavens," muttered Amber. "Today, of all days?"
 
-"Damn the heavens," she muttered, glaring at the storm clouds.
+She stayed at the window for a while, although the rain was splashing on her nightgown. At this hour, there was nobody she had to be polite to. She leaned her forehead against the cool wood of the frame and closed her eyes.
 
-She stood there, letting rain spatter against her nightgown, watching the misty forest blur and sharpen with each lightning flash. The world felt vast and empty at this hour: just her and the storm and the silent weight of everything she carried.
+"Mother," she whispered.
 
-Resting her forehead against the cool window frame, she whispered into the darkness. "Mother..."
+Amber Lumis was the fifteenth princess of the Radiant Empire. Her father was Prince Gallian of the Southern Territories, the seventh son of the Emperor. That was high enough for people to bow to her, and low enough for them to forget about her right after. The Emperor had dozens of grandchildren, and since she was little, she had watched the older ones fight for the throne. Having seen what they did to each other, she had always been glad that she was so far down the list.
 
-Amber Lumis, fifteenth Princess of the Radiant Empire.
+But she was not stupid. Even a princess whom nobody needed could be useful to somebody. She could be married off to seal an alliance, sent away as a diplomat, or used as a pawn in another person's game. And unfortunately, she was talented. Among all the royals of her age, Prince Alex, the son of the crown prince, was a monster, but she could at least stand in front of him without being laughed at. So people had begun to watch her, waiting to see what she would be good for.
 
-Born to the Emperor's seventh son (Prince Gallian of the Southern Territories), her bloodline was high enough to command respect but distant enough to be irrelevant. She'd grown up watching the vicious succession battles from the safety of the periphery, shielded from the worst backstabbing that consumed her elder cousins.
+*I never asked for any of this,* she thought.
 
-With dozens of siblings and cousins competing for favor, Amber had never been close to the throne. Her title carried ceremonial weight, nothing more.
+She remembered a summer at Lake Silvermere, when she was still small. She used to run around the lake barefoot with a fishing rod, together with the children from the village, who did not know that she was a princess and would not have cared. The stones were warm from the sun. One day, she had caught a fish all by herself, and they had roasted it over a fire and eaten it with their fingers.
 
-Yet she understood the game well enough. Even "extra" princesses could become pivotal: not as rulers, but as pawns, diplomats, marriage alliances. Tools for others to wield.
+She wondered if she would ever feel like that again.
 
-And she was strong enough to matter. She could stand before Prince Alex (the monster of her generation, son of the crown prince) and not be completely dismissed. That counted for something.
+Then, for no reason at all, she had to think of Valentine Ashford and that lazy smile of his, as though nothing in the world was any of his business.
 
-But I never wanted any of this. All these expectations. All these eyes watching, waiting for me to be useful, or disappear.
+Amber sighed and pushed herself away from the window. "I should leave."
 
-Unbidden, a memory surfaced: running barefoot around Lake Silvermere, fishing pole in hand, laughing with the village children who didn't know or care about her title. Sun-warmed stones beneath her feet. The simple joy of catching a fish with her own hands and cooking it over an open fire.
+She put on a thick woolen shirt, a leather jacket with a few protective enchantments, and waterproof boots that came up to her knees. Over that went a heavy oiled cloak. Her bag had been standing next to the door since last night, packed with food, bandages, spare clothes, protective artifacts, and some Core Crystals for emergencies. She had checked the list three times.
 
-Will I ever feel that free again?
+*If I am strong enough, nobody can use me,* she thought as she swung the bag over her shoulder. *Then I can decide for myself where I want to go.*
 
-Without warning, Valentine Ashford's face flashed through her mind: that infuriating, lazy and indifferent smile he wore like armor against the world. 
+Walking away from the mansion, she had the feeling that she was being watched from one of the windows. It was most likely Cassian, but she did not look back.
 
-Amber exhaled sharply, pushing away from the window. "I should leave."
+---
 
-She dressed quickly: thick woolen undershirt, leather jacket reinforced with subtle protective enchantments, waterproof leather boots that came to her knees, and a heavy oiled cloak that would shed rain. The bag she'd packed last night sat waiting by the door: provisions, first aid supplies, spare clothes, protective artifacts, Core Crystals for emergencies.
+By the time Amber reached the eastern gate, the sun had come up. Because of the clouds, however, it was still as dark as in the evening.
 
-Everything a competent mage needed for wilderness survival.
+The real Dawn Forest began behind this gate. The entrance examination had only been held at the very edge of it, and compared to the rest, that part was a garden. Out there, no instructors were watching, and no rescue team would come if somebody shouted their name. *At least there are no known Rank 4 monsters where we are allowed to go,* she thought.
 
-Only by becoming strong can I be free, she thought, slinging the bag over her shoulder. Strong enough that nobody can use me. Strong enough to choose my own path.
+It was more like a small town than a gate. Around a large square, there were stables, shops, a healer's station and an office of the Mission Board. On the other side stood the gate itself, set in a wall that went on in both directions as far as she could see.
 
-From a distant window in the mansion, Cassian watched her leave. She didn't look back.
+In spite of the rain and the early hour, the square was full of people. From under their tents, the merchants were selling protective charms, weapons and dried meat, as well as some healing potions that Amber would not have given to a dog. Students were checking their equipment and arguing about which way to go. A few local guides were offering their services, at prices that went up whenever they saw a clean cloak.
 
-The sun had risen by the time Amber reached the Eastern Gate, though the storm clouds made morning feel like twilight.
+Amber searched the crowd for a certain Ashford, but she could not find him. He was probably still in bed.
 
-Beyond the gate lay unpatrolled wilderness: the true Dawn Forest, not the carefully maintained garden where entrance examinations were held. No instructors supervised out there. No safety measures. Just monsters, Blight corruption, and students who thought themselves ready.
+At that moment, she heard some shouting from the northern side of the square, where a crowd had gathered in front of one of the stalls. Out of curiosity, she pushed her way through a group of students who smelled of wet leather, until she could see what was going on.
 
-The gate complex sprawled like a small town: a central plaza surrounded by clustered buildings of varying sizes. Stables, supply shops, medical stations, the Mission Board outpost. On one side, the entrance archway from campus. On the other, massive gates set into walls that stretched in both directions, separating civilization from wild.
+It was a small auction. A woman with a sharp face was standing on a platform with all kinds of things on the table beside her.
 
-At least there are no known Rank 4 monsters in the permitted zones, Amber thought, studying the gate's defensive runework. Small mercies.
+"Come closer, mages and warriors! We have treasures for beginners and treasures for experienced hunters!"
 
-Unlike the quiet residential districts, the plaza buzzed with activity despite the early hour. Merchants hawked goods from tent-shops: protective charms, enchanted weapons, preserved food, healing potions of dubious quality. Students in groups checked equipment, argued over route plans, or negotiated with local guides offering their services.
+*Half of it has been found in the forest,* thought Amber, *and the other half has been stolen.*
 
-The whole space carried the atmosphere of a frontier market: opportunistic, slightly dangerous, thriving on the desperation and ambition of young mages seeking to prove themselves.
+"Our next item!" The woman lifted a bluish sword over her head. "An ancient blade of Azure Iron, found right here in Dawn Forest! The iron comes from the shores of the Narrow Sea, and it has been polished to perfection!"
 
-Amber navigated through the crowd, scanning faces for a particular lazy Ashford who was probably still asleep.
+Amber narrowed her eyes. She had been to the eastern coast twice with her mother, whose guards had carried swords of Azure Iron. It did not rust, even after years in salt water, and it never had to be polished. This sword was ordinary steel, with perhaps a tenth of Azure Iron in it. Somebody had simply added the color.
 
-A commotion drew her attention to the northern section of the plaza.
-
-A relatively large crowd had gathered around one stall, voices raised in excitement. Curiosity piqued, Amber made her way over, shouldering through rough-looking students who smelled of wet leather and old sweat.
-
-At the center: a small-scale auction.
-
-A woman with sharp features and sharper eyes stood on a raised platform, gesturing dramatically at the items displayed before her. "Come, mages and warriors! We have treasures for both first-time adventurers and experienced hunters!"
-
-Street auction, Amber recognized. Scavenged goods, probably. Half legitimate salvage, half stolen property.
-
-"Our next item!" the auctioneer proclaimed, lifting a sword that caught the weak sunlight. "An ancient Azure-Iron blade, recovered from the Dawn Forest itself! Forged from Azure Iron found near the Narrow Sea, polished to perfection!"
-
-Amber's eyes narrowed, focusing on the weapon.
-
-She'd traveled to the eastern coast with her mother twice. True Azure Iron didn't tarnish. It held enchantments better than steel, resisted corrosion even when submerged in saltwater for years. The blades her mother's guard carried gleamed blue-grey and never needed polishing.
-
-This sword? Maybe ten percent Azure Iron, if that. The rest was common steel with blue coloring added.
-
-"Bidding starts at five Low Rank Core Crystals!"
+"We start at five Low Rank Core Crystals!"
 
 "Six!"
 
@@ -87,104 +69,84 @@ This sword? Maybe ten percent Azure Iron, if that. The rest was common steel wit
 
 "Nine!"
 
-Amber watched the proceedings with mild contempt. Fools bidding against each other for glorified scrap metal.
+It was finally sold for twelve, which was about twice as much as it was worth. The new owner was very happy with it. Amber checked her watch. That lazy Ashford was still not here.
 
-And that lazy Ashford isn't even here yet, she thought, checking the sun's position. Probably still asleep.
+Ten minutes later, the woman began again. "Come, mages and warriors! And now, a Ghost Catcher!" She held up a thing that looked like a pocket watch on a chain. "Dawn Forest has a cheerful name, but it is full of the undead, and ghosts are the worst of them. With this Ghost Catcher, you can catch an evil spirit of Rank 1! It is slightly damaged, so you can have it for a very good price."
 
-After the sword sold for twelve Crystals (twice its actual value), the auctioneer paused, letting the crowd shift. Some winners left to claim their purchases. New faces pushed forward, drawn by the excitement.
+"Only Rank 1?" shouted somebody.
 
-Ten minutes later, she began again.
+"That depends on you, sir," said the woman without blinking. "If you have the skill and the mana for it, you can catch much stronger ones."
 
-"Come, mages and warriors! Next item: a Ghost Catcher!" She held up a pocket watch-sized artifact, chains dangling from its clasp. "The Dawn Forest, despite its cheerful name, harbors many undead. Ghosts are particularly difficult opponents. With this Ghost Catcher, you can successfully capture a Rank 1 evil spirit!"
+*That's clever,* thought Amber. *Now it will be his own fault if it doesn't work.*
 
-"Only Rank 1?" someone shouted skeptically.
+She closed her eyes for a moment. When she opened them again, they were shining golden. This was the Lumis Eye, the bloodline ability of the imperial family, which let her see how the mana flowed through the things around her.
 
-The auctioneer barely faltered. "With sufficient skill and mana reserves, higher Rank captures are possible. The tool is only as limited as its wielder."
+The Ghost Catcher was a rather ordinary artifact. Besides the runes that were supposed to hold the spirit, there was a power core with a crack in it, which would eat up a whole Core Crystal in no time. But then she noticed something else and had another look.
 
-Clever deflection, Amber noted. Blame the user, not the defective product.
+There was already a ghost inside.
 
-She closed her eyes, then reopened them. Her irises blazed amber-gold, the Lumis Eye bloodline ability activating.
+It was very faint and curled up like a spring. What it was doing in there, Amber could not tell. Maybe it had been caught once and then forgotten. Or maybe it was a trap, and the ghost would jump at the first person who opened it.
 
-Mana flows became visible: faint threads of energy tracing through objects like veins of light. She focused on the Ghost Catcher.
+Thinking of ghosts, she remembered that Valentine had talked about spirits a while ago. He had said that he wanted to learn a spell against them, and that it would help to have a real one to study.
 
-The artifact's enchantment structure appeared in her enhanced vision: containment runes arranged in a standard spirit-binding pattern, a fractured power core that explained the "slight damage" the auctioneer mentioned, activation channels that would drain a Core Crystal rapidly...
+*No,* she told herself. *Why should I buy it for him? He is lazy and he drives me crazy. He can get his own ghost.*
 
-And something else.
+"We start at three Low Rank Core Crystals!"
 
-Wait.
+This time, there was little interest. A Ghost Catcher only worked at close range, when the ghost was already trying to possess its victim. Most mages would rather learn Spirit Ward, which protected them from all sides and could be used more than once.
 
-There was already a ghost sealed inside the artifact: a faint, compressed spiritual presence coiled like a spring.
+"Four," said somebody.
 
-What's it doing there? Storage? Bait? Or is this a trap artifact that releases the ghost to possess whoever activates it?
+Amber knew that voice. Turning her head, she saw Raylan, with Marcus and Elara next to him.
 
-Without thinking, Valentine's face flashed through her mind again. He'd mentioned wanting to study spirits for spell research. Something about understanding possession mechanics.
+*Those three again!* They were always there when there was something to be found, and somehow, they always ended up with it. She was still a little sore about the greatsword.
 
-No, Amber told herself firmly. Why should I buy this for him? He's lazy, mysterious, and infuriating. Let him acquire his own research materials.
+*I have more crystals than he does,* she thought. *And it might really be useful for Valen. Not as a present! It would just be a pity to waste it.*
 
-"Bidding starts at three Low Rank Core Crystals!"
+"Five," she said.
 
-The crowd's enthusiasm had cooled. Ghost Catchers had limited utility: only effective at close range when a spirit was actively attempting possession. Spirit Ward spells provided broader protection and weren't single-use. Most competent mages preferred the spell.
+Several people turned around. Raylan was surprised to see who it was. After some hesitation, he raised his hand.
 
-"Four," a voice called from the crowd.
+"Six."
 
-Amber's head snapped toward the speaker.
+Amber clenched her teeth. Just as she was about to raise her hand again, somebody tapped her on the shoulder.
 
-Raylan stood with his party (Marcus and Elara flanking him), examining the Ghost Catcher with obvious interest.
+"Good morning," said Valentine Ashford. He was smiling his half smile and looked very well rested. "You seem to be having a lively start to the day."
 
-These three again!
+"Look who has finally gotten out of bed," said Amber, before turning back to the platform and lifting her hand.
 
-Something competitive flared in Amber's chest. The protagonist trio, always appearing where opportunities presented themselves. Always succeeding through some combination of luck and instinct.
+"We don't need a Ghost Catcher," said Valen. "I already know Spirit Ward."
 
-I can outbid a commoner easily, she thought. And... maybe Valen would find it useful. Not as a gift! Just... practical resource allocation.
-
-"Five," Amber called, voice low but clear.
-
-Heads turned. Raylan's expression cycled through surprise, confusion, and calculation. He met her eyes across the crowd, hesitant.
-
-Then he raised his hand. "Six."
-
-Amber's jaw tightened. How dare he.
-
-She started to raise her hand again, competitive instinct overriding reason.
-
-A hand settled on her shoulder.
-
-She spun, finding Valentine's calm face regarding her with that infuriating half-smile.
-
-"Seems like you're having a heated morning," he said mildly.
-
-"Look who managed to appear," Amber retorted, turning away with an audible huff.
-
-She lifted her hand to bid again.
-
-"We don't need a Ghost Catcher," Valen interrupted. "I already know the Spirit Ward spell."
-
-Amber froze, hand half-raised. "What? I thought you needed an actual ghost to learn that spell. Study one to understand the mechanics. How did you manage without—"
+Her hand stopped in midair. "What? But you said that you needed a real ghost to learn it! How did you do it without one?"
 
 "I have my methods."
 
-"Stop being mysterious," Amber snapped. "You don't even leave your room most days. How would you—"
+"Stop being so mysterious! You hardly ever leave your room! How could you possibly..."
 
-"Sold!" The auctioneer's voice rang out. "To the bidder for six Low Rank Core Crystals!"
+"Sold!" shouted the auctioneer. "To the young man over there, for six Low Rank Core Crystals!"
 
-"Oh no—"
+Amber spun around, but it was too late. Raylan was already on his way to the platform.
 
-"This is your fault!" Amber glared at Valen. "I would have won if you hadn't—"
+"This is your fault! I would have won if you hadn't distracted me!"
 
-Valen gave her that innocent smile that somehow made everything worse. "Why did you need it anyway?"
+"I'm sorry," said Valen, with such an innocent face that it only made things worse. "What did you need it for, anyway?"
 
-"Nothing," Amber said shortly, turning away. "Let's just go."
+Amber opened her mouth and closed it again.
 
-Behind Valen's calm expression, Iris's voice whispered through their mental link: "Excellent work, Master. I was monitoring her since she entered the gate complex."
+"Nothing," she said, turning around to hide her face from him. "Let's just go."
 
-"Good work. If she'd actually bought that artifact, she'd have taken the main protagonist's opportunity. And, likely become his enemy again."
+---
 
-"Hehehe. Always two steps ahead!"
+Valen watched her march off towards the gate. She was obviously angry, but he was relieved.
 
-Amber was already walking toward the gate, shoulders stiff with irritation.
+"Excellent work, Master!" whispered Iris in his mind. "I have been watching her since she came to the square. That was very close."
 
-"Are you coming or not?" she called without looking back.
+"Thank you for waking me up in time," Valen answered. If Raylan wanted that Ghost Catcher so much, it had to be one of the opportunities that the protagonist was supposed to find. If Amber had bought it, the two of them would most likely have become enemies again.
 
-"Yes, yes," Valen replied, following at his usual unhurried pace.
+"Hehehe. We are always two steps ahead, Master!"
 
-The Eastern Gate loomed ahead, and beyond it, the true wilderness waited.
+"Are you coming or not?" Amber called over her shoulder.
+
+"Yes, yes," said Valen. Pulling up his hood, he followed her at his usual pace.
+
+It was still raining. In front of them, the guards were opening the gate, and behind it, he could see the first trees of the real forest.

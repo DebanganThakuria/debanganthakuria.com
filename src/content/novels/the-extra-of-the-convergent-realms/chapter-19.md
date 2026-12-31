@@ -5,246 +5,152 @@ chapterTitle: "Into the wild"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-Amber unfurled a pocket-sized map, spreading it across her palm. "After walking northeast on this marked path for about two hours, we should reach the New Castle Outpost. From there, we move southeast, cross the Stinking River, and arrive at the Worm Outpost near the edge of Worm Cave."
+Amber unfolded a small map and held it flat on her palm. "If we follow this marked path to the northeast for about two hours, we will reach the New Castle Outpost. From there, we have to go southeast and cross the Stinking River. Then we will come to the Worm Outpost, near the Worm Cave."
 
-Opposite her, Valen raised his hand. Mana gathered and coalesced into two small orbs crackling with electrical energy. Like hurling stones, he launched them at the Giant Wasps circling overhead: oversized insects the length of his forearm, waiting for an opening to strike and carry chunks of flesh back to their hives.
+"That sounds good," said Valen, but his eyes were on the sky. Several Giant Wasps were circling above them. They were as long as his forearm, and they liked to bite off a piece of any careless traveler and carry it back to their nest.
 
-The first shot missed by a hand's width.
+Valen raised his hand. Two small orbs of crackling lightning appeared above his palm, and he threw them like stones. The first one missed by a hand's width. The second one hit a wasp in the middle. It burst with a wet pop and fell into the bushes.
 
-The second struck true. The wasp burst open, its green internal fluids boiling from the electrical discharge. The creature dropped from the air like a broken kite.
+"Yes!" said Valen.
 
-"Yes!" Valen allowed himself a small smile.
+Amber spun around. "Stop zapping the insects! If you are not careful, the entire nest will come after us."
 
-Amber whirled on him. "Stop zapping the insects. If you're not careful, their entire nest will descend on us."
+"But they have been following us since we entered the forest."
 
-"They've been following since we entered the forest."
+"They will stop as soon as we leave their territory." After comparing the map with the small compass in her pocket watch, she walked on. "Come on. I want to reach the Worm Outpost before dark."
 
-"They won't pursue once we leave their territory." She turned and resumed walking, consulting her pocket watch (which included a small compass) and cross-referencing with the map. "Let's move. We need to reach the Worm Outpost before dark."
+Valen followed her. She seemed to know exactly what she was doing, so this could not be her first time in the wilderness.
 
-Confident, Valen observed, falling into step beside her. She's navigated wilderness before. This isn't her first expedition.
+"Iris," he murmured, "we have to improve this spell. If we could put the lightning into an Air Bullet, it would be like..."
 
-"Iris," he murmured under his breath, "we need to refine this spell. If we could combine the lightning properties with Air Bullet mechanics, it would function like—"
+"Like a grenade launcher," said Iris in his mind. "I agree, Master. You missed half of the time. I will work on it and let you know."
 
-"A grenade launcher," Iris finished through their mental link. "I agree. The accuracy and shot efficiency need improvement. I'll develop the theoretical framework and share it when ready."
+"Did you have to say that? But you are right. I would never have noticed it if we had stayed at home."
 
-"Good. Actually, this outing was a sound idea. I'm identifying flaws in my combat spellcasting I wouldn't have noticed through practice alone."
+"There is a saying in our old world, Master. It is better to travel ten thousand miles than to read ten thousand books."
 
-"There's a saying from our old world: 'It is better to travel ten thousand miles than to read ten thousand books.'"
+"Then we are only nine thousand nine hundred and ninety-eight miles behind," said Valen.
 
-"Precisely. Let's explore the Dawn Forest properly and eliminate Blight while we're at it."
+Since the lectures had ended two days ago, a few dozen new students had left for their missions that morning. From now on, everybody had to study on their own until the examination. If they had any questions, they could find the instructors in the Tower.
 
-When they'd departed that morning, dozens of other new students had been preparing for missions as well. The regular lecture series had concluded two days prior; instructors had finished their courses, leaving students to self-study until the Fundamentals Examination. Faculty remained available at the Tower for questions, but formal teaching had ended.
+Valen was calm about it, as he had known the entire curriculum for weeks. As far as he could tell, Amber had learned about nine tenths of it, all with her own head and her own notes. She could easily go through the rest in the coming days. *But I don't know if she has practiced her spells enough,* he thought. *I could help her with that while we are here.*
 
-Valen had memorized the entire curriculum weeks ago through dream-learning. With an AI processing information in his consciousness, written examinations held little challenge.
+For him, it was almost a holiday. With all the spells he had learned and as much mana as he wanted, he had nothing to fear from anything below Rank 4.
 
-Amber had studied with dedication these past weeks. From their conversations, Valen estimated she'd mastered perhaps ninety percent of the material. The remaining ten percent she could review over the coming days before the exam.
+There was some good news about his spirit as well. The mana never stopped flowing through the soul channels, which apparently had the same effect as a Breathing Technique. His spirit was growing stronger every day, even when he was only drinking tea. If it continued like this, he would break through to Rank 2 before the examination. *And if we find some more Chaos Crystals and Iris can absorb them, it could be even faster.*
 
-But has she practiced the spells properly? Valen wondered, watching her navigate the forest path with practiced ease.
+Meanwhile, the rain had stopped and the clouds were breaking up. Beams of sunlight fell through the mist and between the enormous trees. The birds were singing again, and everything smelled of wet leaves. Valen took a sip from his flask, which was full of hot tea, and held it out to Amber. She drank from it without a word and gave it back to him nearly empty.
 
-"I can guide her during this mission," he decided. For him, this expedition was manageable, almost leisurely. With his spell collection and limitless mana reserves, nothing below Rank 4 posed genuine threat.
+---
 
-Through Iris, he'd also discovered an unexpected benefit: the continuous mana circulation through their Soul Channel functioned as a passive Mana Breathing exercise. Even without deliberate practice, his spirit was evolving, growing stronger daily.
+The New Castle Outpost was anything but new. It was an old castle in the middle of the forest, overgrown with moss and vines, whose builders had long been forgotten. The Academy had repaired the walls and used it as a safe place for its students.
 
-At this rate, I'll breakthrough to Rank 2 before the Fundamentals Exam, Valen calculated. Faster than expected. If we manage to acquire more Chaos Crystals and absorb their essence, I can progress even faster.
+They walked over a creaking drawbridge and through a heavy iron gate. In the courtyard, merchants were selling dried meat, healing salve, rope and torches from their carts, while the students counted their crystals and thought twice about each of them. It was rather quiet for a market. Some of the students had just come out of the forest, and one could see it on their faces.
 
-The misty morning forest cleared his mind, inviting reflection on recent progress.
+"We still have plenty of supplies, and I'm not tired," said Amber. "Let's go on."
 
-Massive trees with majestic canopies shrouded the entire forest in green shadow. Animal calls and birdsong reverberated through the undergrowth: alive, primal, untamed. Sun broke through storm clouds in scattered beams, god-rays illuminating both travelers as they walked side by side along the cleared path.
+Valen looked up at the sun, which was right above them. "Let's at least have those steamed buns over there. Then we can save our own food for later."
 
-Wet wind caressed their hoods and cooled their faces. Valen took a sip from his flask (warm tea, still steaming) and passed it to Amber.
+The buns were filled with spiced pork and so hot that Amber burned her tongue. After that, they left through the southern gate and turned southeast.
 
-She accepted without comment, drinking deeply.
+From here on, there was no path anymore, only the wilderness.
 
-The New Castle Outpost rose from the forest like a castle growing from the earth itself.
+They climbed over roots that were as high as a wall and jumped from one mossy stone to the next. Amber was as sure-footed as a goat, although Valen was clever enough not to put it like that. The trees stood closer and closer together, until it was as dark as in the evening. Now and then, a shadow moved somewhere in the mist, but he could not tell if it was a person or an animal.
 
-Ancient stone walls emerged through morning mist, covered in climbing vines and moss. The structure felt old: remnant of some forgotten civilization, repurposed by the Academy for modern use. Other adventurers stood in small groups near the entrance, speaking in low voices that carried the weight of cautious experience.
+To keep any ghosts from sneaking up on them, he held a Spirit Ward around both of them. The three spirits were flying ahead in different directions, drawing a map and looking out for trouble. So far, they had led Amber around a snake pit, a very angry boar and something with too many legs, all without her noticing.
 
-Amber and Valen crossed the drawbridge (thick wooden planks that groaned beneath their boots) and passed through the iron-reinforced gate into the keep.
+An hour later, they came to a wide creek and decided to take a break.
 
-The courtyard bustled with merchants and adventurers, though the atmosphere remained subdued. Vendors offered supplies from wheeled carts: dried meat, healing salves, rope, torches, basic weapons. Students examined goods with the careful consideration of limited budgets.
+The water was clear and ran over smooth stones. Taking off her cloak and her boots, Amber waded in to wash the dust off her face and arms. Valen gathered some dry wood and lit a fire. Following that, he went further up the creek and caught two fish with a water spell, which stunned them long enough for him to pick them up. He cleaned them, put them on sticks and hung them over the flames.
 
-These Outposts function as safe zones, Valen observed. Resupply points with basic medical facilities. Strategic positioning throughout the permitted zones.
+By now, the sun had come out completely. Amber had opened her braid, and her wet hair shone golden in the light. Valen had wanted to ask her for the salt, but for a moment, he forgot about it.
 
-"We have sufficient supplies and stamina," Amber said quietly. "We can keep moving."
+"What are you daydreaming about?" she called. "Come and wash yourself."
 
-The sun had climbed overhead, marking midday. "Right. Let's eat those steamed buns in that stall for lunch. We can preserve our proper provisions for later."
+"Somebody has to watch the fish, or they will burn."
 
-After a quick meal purchased from a vendor (still warm, filled with spiced pork), they departed through the southern gate and turned southeast.
+"Then I will watch them. You smell like you have been on the road for days."
 
-No cleared paths existed beyond the New Castle Outpost. Only raw, untamed wilderness.
+"We have been on the road for five hours."
 
-This is where it becomes interesting, Valen thought.
+"Exactly. Go!"
 
-They navigated through dense undergrowth, hopping from massive exposed tree roots to moss-covered stones. The forest grew wilder with each step: less maintained, more primeval. Amber moved with practiced agility, never hesitating on foot placement.
+So Valen went and washed himself. The water was freezing, but it felt good. By the time he came back, she had turned the fish at just the right moment, without burning the skin at all.
 
-She's done this before, Valen confirmed. Wilderness training, likely during childhood. Probably with her father's retainers.
+Half an hour later, they were sitting on a fallen log and eating. The skin was crisp and the meat was white and tender, seasoned with some salt and herbs. The creek was gurgling, and the light danced on the ground whenever the wind moved the leaves.
 
-The forest canopy thickened, blocking sunlight and plunging the path into perpetual twilight. Valen caught movement in the distant mist: shadows flitting between trees.
+Amber, who had been eating rather quickly at first, had slowed down. She was looking into the fire.
 
-Other adventurers, most likely. Or forest creatures observing from safe distance.
+"Maybe I was worrying too much," she said quietly, almost to herself. She took another bite. "When I was little, I used to roast fish at a lake, with some children from the village. I have not done it since then." She wiped her fingers on the grass. "Nobody is watching me here. Nobody wants me to say the right thing. This isn't bad at all. Even the company is all right."
 
-He maintained Spirit Ward around both himself and Amber like invisible cloaks, preventing ghost-type entities from approaching undetected. The three Iris constructs roamed ahead, mapping terrain and scanning for threats with mechanical efficiency and preternatural awareness.
+Valen did not know what to say to that, so he gave her the larger half of his fish.
 
-An hour later, they rested in a small enclave beside a wide creek.
+Suddenly, he lifted his head. In his mind, Iris had just shown him a picture of something very large. "There are some big bears around here. I think we should leave."
 
-Clear water burbled over smooth stones, the sound peaceful after hours of rustling leaves and snapping twigs. Amber removed her cloak and boots, kneeling at the centre of the creek to wash dust and sweat from her face and arms.
+Amber blinked. "How do you do that? We have been in this forest for hours, and we have hardly met anything. You always know where they are before they know about us."
 
-Valen gathered dry wood and kindled a small fire. While it grew, he waded into the creek and caught two fish with simple water manipulation: stunning them momentarily, then scooping them into his hands. He gutted and cleaned them efficiently, skewering them on green branches to roast over the flames.
+"I have good ears," said Valen, who was already putting his spices back into his bag. "Don't worry, there will be enough fighting for both of us."
 
-The storm clouds had dispersed. Afternoon sun broke through the canopy, illuminating the creek in golden light. It caught Amber's unbraided hair: golden blonde flowing in the gentle breeze, damp from washing, catching light like spun metal.
+While she was putting on her boots, Amber caught a glimpse of the inside of his bag. "Valen, please don't tell me that you have only brought food."
 
-She noticed his gaze. "What are you daydreaming about? Come wash up."
+Valen laughed. "Let's go. The bears will be here any moment."
 
-"Someone needs to watch the fish or they'll burn."
+---
 
-She rolled her eyes. "Then I'll watch them. You smell like you've been traveling for days."
+They followed the creek downstream as fast as they could, jumping from stone to stone and splashing through the shallow parts.
 
-"We've been traveling for five hours."
+But it was not fast enough. First, they heard something rustling in the forest behind them. Then the ground began to tremble. It was a heavy, steady beat, and it was coming closer.
 
-"Exactly." She stood, water dripping from her hands. "Go."
+"There is more than one," said Valen. "I think it's a pair, and we are in their territory."
 
-Valen washed quickly in the cold creek water, grateful for its refreshing bite. When he returned, Amber had rotated the fish properly, preventing the skin from charring.
+Without any warning, five spikes of rock came flying out of the trees on their right, each of them as long as a forearm.
 
-Half an hour later, they sat on a fallen log near the fire, eating roasted fish seasoned with salt and herbs from Valen's supplies.
+Both of them jumped. The spikes hit the bank where they had just been standing and sank deep into the mud.
 
-The meal was simple but satisfying: crisp skin, tender white flesh, faint smoke flavor. Around them, the forest hummed with afternoon life. Light dappled through leaves. The creek sang its endless song.
+Behind the spikes came an Ironback Bear, pushing its way through the bushes. On its hind legs, it would have been three meters tall. The fur on its back was gray and shone like polished steel. With its small red eyes, it searched the place where they had been. When it could not find them, it roared so loudly that the leaves fell from the trees.
 
-Amber slowed her eating, staring into the fire with distant eyes.
+But they were already up in the trees, and Amber was right above it. With her saber drawn and lightning crackling along the blade, she let herself fall and aimed for the neck.
 
-She's relaxing, Valen observed. Guard dropping. The wilderness puts her at ease more than Academy politics ever could.
+However, the bear had noticed her. It used Ironhide, the ability that its kind was named for, and all the hairs in its fur locked together like the plates of an armor. Her saber hit the neck and slid off with a screech. The bear turned around with surprising speed, swinging a paw as large as a shield at her.
 
-"Maybe I was overthinking things," Amber murmured, almost to herself. She took another bite of fish, chewing slowly. "This isn't bad."
+Valen had been waiting for that. He fired three lightning orbs one after another, and this time, all of them hit the bear in the face. Its muscles cramped, and the paw stopped halfway.
 
-Not bad at all, she thought, watching flames dance. When was the last time...? Without expectations, without watching every word, without calculating who's an ally and who's waiting for me to fail?
+Amber rolled under it and slashed at the knee. The bear had to be able to bend its legs, so the armor was thin there. The blade went in deep, making the bear bellow with pain. She pulled back at once, but it slammed its good front paw on the ground. The earth jumped like a carpet that was being shaken out, throwing Amber into the air.
 
-Out here, there were no royal cousins to compete against. No marriage arrangements to dodge. No royals evaluating her worthiness.
+The bear opened its mouth, and new spikes of rock formed in front of it. Amber, who was still in the air, had no way to dodge.
 
-Just forest, and fire, and surprisingly decent company.
+Valen cast Mage Hand. A huge translucent hand grabbed the bear by the hind leg and pulled as hard as it could. The bear fell flat on its face, and the spikes crumbled to dust.
 
-Valen suddenly tensed, head tilting slightly. "Large bears in this area. We should leave."
+Next, he used the Force Rune. The first blow hit the bear on the head with a loud boom. The second one hit the same place, and so did the third. Since the armor covered even its skull, Valen was planning to continue until something gave way.
 
-Amber blinked, pulled from her reverie. "How do you detect monsters so quickly? Throughout our entire journey, we've barely encountered anything."
+But the bear lifted its head and roared again. This time, it was more than noise. Valen felt it inside his head, as if a bell had been struck in there, and his spell fell apart.
 
-Either he's extraordinarily perceptive, or he has detection magic I haven't seen.
+*That was a spirit attack,* he thought dizzily. *So that's what Aldric meant.*
 
-She stood, brushing off her trousers and reaching for her boots. "Don't worry. We'll have our share of battles." Valen smiled mysteriously, already packing salt and spice containers back into his pack.
+The bear got back on its feet, swaying, with blood running down its leg and its nose. It was looking at Valen and had forgotten about Amber.
 
-Amber glanced at his bag. "Don't tell me you only brought food."
+That was a mistake. While it was busy with him, she had run around it. Her saber flashed and cut through the tendon of the other hind leg. The bear collapsed.
 
-"Hahaha." Valen's soft laugh held genuine amusement. He started walking. "Let's go. The bears will arrive any moment."
+By now, Valen could think clearly again. Putting as much mana into one last Force Rune as he could, he hit the bear right between the eyes. It shuddered once and lay still.
 
-They followed the creek downstream with swift, purposeful steps. Waterproof boots kept them dry as they splashed through shallows and leaped across stones.
+Valen climbed down from his branch. After Amber had kicked the bear in the side to make sure that it was dead, the two of them rolled it onto its belly.
 
-Amber heard rustling in the forest behind them.
+"An Ironback Bear," she said, out of breath. "It must have been at the peak of Rank 2, if I look at the size of it."
 
-The ground trembled: subtle at first, then pronounced. Heavy footfalls. Multiple creatures.
+"You did very well," said Valen. "We did not say a single word to each other, and you were always in the right place."
 
-More than one bear, Valen noted through Iris's expanded sensory network. A mated pair, probably. We're near their territory.
+Amber gave him a suspicious look. "Where is the sarcasm?"
 
-Without warning, rock spikes erupted from the forest to their right.
+"There isn't any. I mean it." Kneeling down beside the bear, Valen took out the Core Crystal with his mana. It was gray like metal, as large as a walnut, and still warm. "But we should not stay here. The blood will attract others, and the second bear is on its way."
 
-Five jagged stone projectiles (each the size of a forearm) hurtled toward them with lethal speed.
+Amber had already cut off one of the paws. She wrapped it in oiled cloth and put it in her bag. "This is for dinner," she explained.
 
-Amber's eyes widened.
+"So I am not the only one who has only brought food."
 
-Both figures vanished.
+"Be quiet," said Amber, but she was smiling. She checked her compass. "We still have to cross the Stinking River. If we hurry, we can reach the Worm Outpost before it gets dark."
 
-The spikes struck empty air where they'd stood a heartbeat before, embedding in creek bank mud with dull thuds.
+So they left the bear where it was and disappeared between the trees.
 
-The Ironback Bear emerged from undergrowth like a mountain deciding to walk.
+---
 
-Massive. Easily three meters tall on hind legs. Metallic-grey fur along its spine caught filtered sunlight like burnished steel. Its eyes, red and disturbingly intelligent, fixed on the space where its prey had disappeared.
-
-It roared. Trees seemed to lean away from the sound.
-
-From above, Amber descended like a striking hawk.
-
-She'd used the moment of displacement to leap into tree branches. Now she dropped, saber drawn, lightning crackling along the blade's length in pale blue-white fury.
-
-The strike aimed for the bear's neck, exposed and vulnerable.
-
-The bear's metallic fur rippled.
-
-Individual hairs locked together, forming seamless armor across its entire body. The racial ability Ironhide activated in the span of a breath.
-
-Amber's lightning-enhanced saber struck the reinforced neck and skidded, deflected by muscle and magical defense working in concert.
-
-The bear twisted with shocking speed for its size, massive paw sweeping toward her in a backhand that could shatter bones.
-
-On cue, Valen thought.
-
-Compressed lightning spheres (smaller than before, denser, faster) struck the bear's face in rapid succession.
-
-Crack. Crack. Crack.
-
-Electricity discharged across its muzzle and eyes. The bear's muscles convulsed involuntarily, the attack disrupting its counter-swing.
-
-Amber didn't waste the opening.
-
-She rolled beneath the stalled paw and slashed at the bear's knee joint, one of the few areas the Ironhide armor couldn't fully cover due to mobility requirements.
-
-Her blade bit deep. Blood sprayed. The bear stumbled, roaring in pain and fury.
-
-As Amber retreated beyond counter-attack range, the bear slammed its uninjured forepaw into the earth.
-
-The ground erupted.
-
-A shockwave tore through the forest floor like a miniature earthquake, earth rippling in concentric circles. Amber was flung backward, losing her footing mid-retreat.
-
-The bear's eyes tracked her airborne form.
-
-Its maw opened. Rock spikes began forming in the air before it.
-
-A translucent hand materialized and grabbed the bear's hind leg.
-
-The construct yanked hard. The bear crashed face-first into the dirt, its Rock Spike spell disrupted mid-formation.
-
-It tried to rise, shaking its massive head.
-
-A concentrated Force Rune slammed into its skull like an invisible sledgehammer.
-
-BOOM.
-
-The bear's head snapped to the side. Dazed, it tried to orient.
-
-Another strike. And another. Methodical. Precise. Targeting the same point on its skull repeatedly.
-
-The skull will fracture likely after the fifth hit, Valen calculated coldly, maintaining the barrage. But the Ironhide is reinforcing even its cranium. Need sustained pressure.
-
-The bear roared, not in pain, but defiance.
-
-The sound wave blast rippled outward with physical force, disrupting Valen's concentration and forcing him to halt the assault. A spirit attack!
-
-The bear struggled to its feet, unsteady, blood streaming from its injured leg and muzzle.
-
-Then Amber struck from behind.
-
-She'd circled during the distraction. Her saber, still crackling with lightning, slashed through the tendon of its other hind leg.
-
-The bear collapsed.
-
-A final Force Rune, compressed to maximum density, struck between its eyes.
-
-The Ironback Bear shuddered once and went still.
-
-Valen jumped down from a branch, breathing normally despite the sustained spell use.
-
-Amber kicked the bear's flank, confirming death, then rolled it onto its belly. "Ironback Bear. Peak Rank 2, from the size and mana density."
-
-"You did well," Valen said honestly. "The timing was impeccable. Coordinated attacks without verbal communication."
-
-Amber turned to him with mock confusion. "Where did your usual sarcasm disappear to?"
-
-Valen knelt beside the bear's carcass, channeling mana to quickly extract the Core Crystal: a metallic-grey sphere the size of a walnut, still warm. "You deserve genuine praise."
-
-He stood, scanning the forest with eyes that saw more than they should. "Let's leave quickly. The blood will attract scavengers. And its mate is nearby; I can sense another similar mana signature approaching."
-
-Amber had already severed one of the bear's paws at the joint, wrapping it in oiled cloth and storing it in her pack. "We will have it for dinner."
-
-"We still have to cross the Stinky River," she said, consulting her compass. "We can reach the Worm Outpost before nightfall."
-
-They left the bear's corpse behind and plunged deeper into the forest.
-
-Behind them, something massive moved through the undergrowth, following the scent of blood and death.
-
-But by then, they were gone.
+Not long after that, something very large came out of the forest and stopped beside the body. It sniffed at it for a while. Then it lifted its head and looked in the direction in which they had gone.

@@ -5,232 +5,188 @@ chapterTitle: "Threads of Trust"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-Raylan collapsed against a tree trunk once they were sure no pursuit followed. His lungs burned with every breath. Marcus slid down beside him, still pale from blood loss despite the potion working through his system. Elara remained standing, bow drawn, eyes scanning the fog‑choked forest.
+Once they were sure that they had lost their pursuers, Raylan sat down against a tree. His lungs were burning. Marcus slid down next to him, still pale, although the potion was doing its work. Elara stayed on her feet with an arrow on her bow and kept watching the fog.
 
-"Who was that?" Marcus rasped. "That shot… was it someone from the Academy?"
+"Who was that?" asked Marcus hoarsely. "That shot... Was it somebody from the Academy?"
 
-"No." The ghost emerged from the pocket watch in Raylan’s hand, half‑formed and flickering in the dim light. Its tone held rare thoughtfulness. "That was likely someone else. Someone who did not appreciate being attacked."
+"No, I don't think so," said the ghost, coming halfway out of the pocket watch in Raylan's hand. Its shape flickered in the dim light. For once, it sounded thoughtful. "I would say that it was somebody else, and that they did not like being attacked."
 
-"Can you tell who?" Raylan asked.
+"Can you tell who it was?" asked Raylan.
 
-"Not precisely. The distance was too great, and the fog interfered." The ghost’s form rippled. "But… I detected multiple ghosts around us at that moment. Peculiar things. Unfeeling, uncaring… merely watching. And the spell itself felt strange. The mana signature was… compressed beyond what a Rank 1 should be capable of sustaining."
+"Not exactly. It was too far away, and the fog was in the way as well. But there were several other ghosts around us at that moment, and they were peculiar. They did not feel anything, and they did not want anything. They were only watching."
 
-"Ghosts? Necromancers?" Raylan frowned.
+"Ghosts?" Raylan frowned. "So it was a necromancer?"
 
-"Rank 1?" Elara added. "That shot—"
+"I can't say. The spell was strange, too. The mana was compressed far more than a Rank 1 should be able to manage."
 
-"Was Rank 1 mana," the ghost insisted. "Undoubtedly. But the control was something else. Someone very clever, and very dangerous."
+"Rank 1?" said Elara, turning around. "But that mage was at Rank 3..."
 
-"Should we try to find them?" Raylan asked. "At least offer thanks."
+"It was Rank 1 mana," the ghost insisted. "I am sure about that. But whoever used it is very clever, and very dangerous."
 
-The ghost laughed: a dry, bitter sound. "Boy, whoever cast that spell had no desire to be found. They ended the threat and vanished. If they wanted gratitude, they would have stepped forward. Leave them be."
+Raylan thought about it. "Should we try to find them? We should at least say thank you."
 
-Raylan looked toward the distant swamp, now swallowed completely by mist and gathering darkness.
+The ghost laughed. It was a dry laugh, and not a very happy one.
 
-Whoever you are, all three of them thought, we owe you our lives.
+"Boy, whoever cast that spell did not want to be found. They removed the danger, and then they left. If they wanted to be thanked, they would have come over. So leave them alone."
 
-"Let us keep moving," Elara said at last. She pointed through the trees, where a dull glow broke the horizon. "I can see the Worm Outpost."
+Raylan looked back towards the swamp, where there was only mist and the growing dark. Whoever it had been, the three of them owed that person their lives. Judging by their faces, Marcus and Elara were thinking the same thing.
 
-Amber and Valen reached the Worm Outpost as night’s first shadows crept across the marsh.
+"Let's keep moving," said Elara at last. She pointed through the trees at a dull glow in the distance. "I can see Worm Outpost from here."
 
-The Outpost stood on slightly higher ground, a low plateau rising out of the swamp like an island. Wooden palisades and stone walls ringed a cramped collection of buildings that looked as though they had grown there haphazardly over decades. Smoke from dozens of chimneys drifted upward, mingling with the mist.
+---
 
-Unlike New Castle Outpost, which belonged wholly to the Radiant Academy, Worm Outpost was public ground, maintained by local guilds and frontier merchants who made their living on the edge of Dawn Forest. Its ownership changed hands through coin and influence, but its function remained the same: last safe rest before entering the deeper labyrinth beneath.
+It was already getting dark when Valen and Amber reached Worm Outpost.
 
-Because of that, it never truly slept.
+It stood on a low plateau that rose out of the swamp like an island. Behind the wooden palisades and the stone walls, the buildings were packed closely together, as if a new one had been added every few years without asking the neighbors. Smoke was rising from dozens of chimneys.
 
-Parties emerged from the swamps in staggered groups: five or six grimy adventurers here, a twenty‑strong mercenary company there. Some laughed loudly, waving skins of alcohol. Others limped through the gate in silence, armor caked with blood and mud. Porters pushed carts loaded with monster carcasses, bone bundles, and sacks of mana‑rich soil toward the central market.
+Unlike New Castle Outpost, which belonged to the Academy, this one was public ground. It was kept up by the local guilds and by merchants who made their living on the edge of Dawn Forest. Some part of it was always being sold to somebody else. For the adventurers, it was simply the last safe place to rest before the labyrinth. Because of that, it was never really quiet here. One party after another was coming out of the swamp, among them even a mercenary company with twenty men. Some were laughing and passing a wineskin around, while others limped through the gate in silence. Porters pushed carts to the market, loaded with dead monsters, bundles of bones and sacks of earth that was rich in mana.
 
-Amber and Valen approached the gate, where two guards in mismatched leather sat beneath a lantern. One flipped through a ledger while the other inspected tokens.
+At the gate, two guards were sitting under a lantern, one with a ledger and the other one checking the tokens.
 
-"Academy," Valen said, presenting his Radiant insignia.
+"Good evening. We are from the Academy," said Valen, showing them his insignia.
 
-The guard barely glanced at the token before waving them through. Students were a familiar sight (and lucrative customers) here.
+The guard hardly glanced at it before he waved them through. They saw a lot of students here, and students were good customers.
 
-Inside, the Outpost felt like a compressed city.
+The lanes behind the gate were narrow and crooked. The houses were built of stone and timber, and some of them had four floors, although they were hardly wider than a cart. Signs for inns, healers, weaponsmiths, alchemists and pawnshops creaked above their heads. At one stall, a woman with scars on her face was buying monster claws by weight and sorting them into marked crates.
 
-Narrow lanes wound between crooked buildings of stone and timber, some three or four stories high but so thin they looked ready to topple. Signboards creaked overhead: inns, healing halls, weapon‑smiths, alchemists, pawnshops. Voices overlapped in a constant low roar: haggling, orders shouted, arguments flaring and dying.
+At the far end of the plateau, a stone arch rose above the roofs. The ground sloped down behind it into the darkness. Even from here, Valen could feel the cold mana coming out of it.
 
-Closer by, Valen noted a stall where a scarred woman in muted colors bought monster claws by weight, tossing them into crates marked with various sigils. Further away, standing above the rooftops, a stone archway jutted from the plateau’s far edge and plunged down into darkness.
+*That must be the entrance to the Worm Cave,* he thought. It was the local labyrinth, which was full of undead. But there was something else in that mana, too, something that made him think of things burrowing in the earth. The name was probably well deserved.
 
-Even at this distance, he could feel the cold mana leaking from that arch.
+Small shrines stood all around the arch, with candles, coins and carved wooden charms in front of them. The people here wanted to stay on good terms with whatever was watching down there.
 
-The Worm Cave entrance, he thought. Local labyrinth. High undead concentration. That chill: death‑aligned mana mixed with something burrowing and wrong. Fitting name.
+Valen had read about this place before they left. The northern part and the market belonged to the merchant guilds. The adventurers' guilds had the south side, and the tax office of the local lord stood in the east. The entrance to the cave, however, had been left unclaimed. Too many people had died in there, and nobody wanted to be responsible on the day when the worms came out.
 
-Small shrines were built around the arch, offerings piled at their bases: candles, coins, carved wooden charms. Frontier folk paying respect to whatever spirits watched the depths.
+Turning into a side lane, they found a tall, narrow house with four floors, squeezed in between a smithy and an apothecary. The plaster was cracked, but freshly painted. The small sigil of Radiant Academy above the door meant that this was where the students could stay.
 
-North walls and market belong to the Merchant Guilds, Valen recalled. South side is the Guild State’s territory. East is the local lord’s tax office. No one claims the Cave entrance itself. Too many have died trying.
+Amber was walking more and more slowly. She had hardly said a word since the explosion in the swamp, and she kept pulling at the edge of her cloak.
 
-Efficient division of profit and responsibility, Valen noted. No one wants to be blamed when the worms crawl out.
+"You have been very quiet," said Valen.
 
-They turned down a side lane and stopped before a narrow, four‑story building wedged between a smithy and an apothecary. The mansion was oddly tall and thin, its plaster cracked but recently painted. A small sigil of the Radiant Academy hung discreetly above the door.
+She hesitated. "I keep thinking about that spell," she admitted. "If you had not been there, I would have died, and I would not even have known what happened."
 
-The Academy’s reserved lodging.
+Valen did not know what to say to that, because it was true. So he just listened.
 
-Amber, who had been mostly silent since the swamp explosion, slowed her steps.
+"It was easy to believe that I was strong at the Academy," Amber continued in a low voice. "We had duels with rules, and written tests, and the instructors praised my technique. But out here..." She looked towards the arch at the end of the plateau. "There was one mage in the fog, and he nearly burned us alive. And we have not even met a Blight yet." She took a deep breath. "A part of me wants to turn around and go home. The real heirs and heroes can take care of this."
 
-Valen glanced at her. Her face was composed, but tension showed in the set of her shoulders and the way her fingers worried at the edge of her cloak.
+*It's not easy to say that out loud,* thought Valen. He knew very few nobles who would have done it.
 
-"You have been quiet," he said.
+"But you are still walking in the other direction," he said.
 
-She hesitated, then met his eyes. "I keep thinking about that spell," she admitted. "If you had not been there… I would have died without even understanding what happened."
+Amber gave a small smile, but not because it was funny. She put her hand on her saber. "If I run away now, I don't know if I will ever pick this up again and feel sure about it."
 
-Valen said nothing. The truth needed no embellishment.
+As they stood there in the middle of the noise, Valen thought it over. They were going to hunt Blight tomorrow, and he could not always stand next to her.
 
-Amber continued, voice low. "At the Academy, it was easy to believe I was strong. Sparring on even ground, written exams, instructors praising technique. But out here…" She looked toward the Worm Cave archway looming in the distance. "A single mage hidden in the mist nearly burned us alive. And we have not even faced Blight yet."
+"I know a way to make you stronger," he said finally. "You would not be helpless anymore if something like that happened again."
 
-She exhaled slowly. "Part of me wants to turn back. Go home. Let the true heirs and heroes handle this."
+Amber turned to him at once, full of hope. But she was also a princess, who had learned not to trust gifts. "What does it cost?" she asked.
 
-Honest self‑assessment, Valen noted. Rare in nobles. Or anyone, really.
+"Nothing that you are not paying already. And you would not have to give up any part of yourself for it."
 
-"Yet you are still walking forward," he said.
+*And I don't have to tell her about Iris,* he added in his mind. A Spirit Channel would be enough for now.
 
-Amber gave a humorless smile. Her hand brushed the hilt of her saber. "If I run now, I do not know if I will ever be able to pick this up with the same confidence again."
+"What is it?"
 
-They stood for a moment in the noise‑filled street: market shouts, clanging hammers, muttered prayers near the cavern gate.
+"Let's talk about it inside."
 
-"I have a way to increase your strength," Valen said at last. "Enough that even such ambushes will not catch you helpless."
+When he pushed the door open, a cloud of warm air came out. It smelled of stew, and faintly of swamp, as that smell came even through the stone. The ground floor was a simple dining hall with wooden tables and benches. A tired woman was filling bowls for some students in Academy cloaks, who ate without talking much. After getting two brass tokens for their rooms from the steward, they climbed up the narrow stairs.
 
-Amber’s head snapped toward him. Her eyes searched his face, wary and hopeful at once. "At what price?"
+Valen's room had bare stone walls, a narrow bed, a stool and a wash basin. It reminded him of a prison cell. But it was dry and fairly clean, and after that swamp he was not going to complain. Since there was no hot water, he made it himself. He put his dirty clothes in a ball of water, heated it, let it spin for a few minutes and dried everything with warm air. On the way here, he had shown Amber how to do it, as nobody should catch an infection from a dirty shirt. Following that, he washed himself in more or less the same way, only without the spinning.
 
-"Nothing you are not already paying," Valen replied. "And nothing that demands you give up yourself."
+After that, he lay down on the lumpy mattress to rest. The Spirit Channel itself was no problem, as he had already made dozens of them with the spirits that Iris controlled. But he had never tried it with somebody who could change her mind in the middle of it.
 
-More specifically, nothing that requires exposing Iris, he thought. A Spirit Channel will suffice for now.
+Before long, there was a soft knock on the door.
 
-"What is it?" she asked.
+---
 
-"We will speak inside."
+"You wanted to teach me something," said Amber through the door.
 
-He pushed open the mansion door. A wave of heavy, stew‑laden air rolled out, mixed with faint swamp stench that seeped even through stone. The ground floor was a simple dining hall: wooden tables, benches, a tired woman ladling soup into bowls. A few Academy cloaks dotted the room, their wearers eating in weary silence.
+"Come in, please."
 
-Valen doubted anything here tasted entirely pleasant with the swamp’s odor in the background, but food was food.
+She waited for a second before she opened it and walked in with her back very straight. She closed the door behind her and sat down on the stool. Valen was already on the bed, and there was nothing else to sit on.
 
-They checked in with the steward, received brass room tokens, and climbed the cramped staircase. Their rooms were small and nearly identical: bare stone walls, a narrow bed, a stool, and a wash basin. Like cells more than chambers, but they were dry and relatively clean.
+"Do you remember that my first spell was Mana Sharing?" asked Valen.
 
-Valen set down his backpack and removed his cloak, hanging it from a peg. He changed clothes, then used a combination of water, rotation, tempered heat, and air spells to wash and dry the used garments. He had shown Amber the same technique during their travels.
+"Of course. Everybody said that it was a strange choice."
 
-Efficient. No reliance on inn laundry. Minimizes infection risk, he thought, watching moisture steam away in thin curls.
+"We will need it for this." He looked at her, and she looked straight back at him. "If you agree, we can form a Spirit Channel between us. Then I can send you mana all the time, as long as you stay within range."
 
-He did the same for himself, ridding his skin of swamp residue with controlled jets of warm water and air.
+"What is the range?"
 
-After a brief rest on the slightly lumpy mattress, a soft knock came at his door.
+"About half a kilometer, if we trust each other completely and nothing disturbs it."
 
-"You wished to teach me something," Amber called from outside.
+Amber thought about it. "You would share your mana with me? All the time?"
 
-"Come in," he said.
+"Yes. It will be enough to cast whatever you want," said Valen. "You have seen how fast I recover. A normal Rank 1 could not have kept up those barriers in the swamp."
 
-She opened the door slowly, hesitating only a heartbeat before stepping inside with squared shoulders. Determination sat strangely alongside uncertainty in her expression. She closed the door behind her and took the single stool. Valen remained seated on the low bed.
+She had wondered about that.
 
-"Do you remember," Valen began, "when others mentioned my first chosen spell was Mana Sharing?"
+"Why would you do that?" she asked. "What do you get out of it?"
 
-Amber nodded. "They said it was a strange choice."
+Valen rubbed his chin and pretended to think very hard. "A reliable vanguard," he said.
 
-"It is the foundation for what comes next."
+Although she was not really in the mood for it, Amber had to laugh. "You are practical, as always."
 
-He studied her for a moment. She met his gaze directly. Trust level adequate, he decided.
+"There is one more thing," he added. "It only works over such a distance if we trust each other. If one of us holds back, it will be short and unstable."
 
-"If you agree," he continued, "we will form a Spirit Channel between us. With it, I can supply you with mana continuously as long as you remain within range."
-
-"Range?" Amber asked.
-
-"Assuming full mutual trust and no interference, approximately half a kilometer," Valen said.
-
-Amber considered. "You would share your mana with me, all the time?"
-
-"Enough for you to cast as you wish," Valen said. "You have seen my recovery. The barriers in the swamp were not something an ordinary Rank 1 could sustain."
-
-Her brows drew together. "Why? What do you gain?"
-
-Valen acted as if thinking deeply. "A reliable vanguard."
-
-That made her huff a faint, humorless breath. "Practical as always."
-
-She fell silent again, weighing the offer.
-
-"Such a long-distance channel requires trust," Valen added. "If either side holds back, the range and stability suffer."
-
-Amber looked down at her hands, then back at him. "You are asking me to let your mana flow directly into my core through a Spirit Channel."
+Amber looked down at her hands. "So you are asking me to let your mana flow directly into my core."
 
 "Yes."
 
-She studied him a long moment. Memories flickered behind her eyes: their first meeting, his calm in the face of chaos, the absolute focus in his eyes when he stood between her and an incoming inferno.
+Nobody at court would ever have agreed to such a thing. But she remembered how he had walked into the ring between two angry groups and invited them to lunch. She also remembered him in the swamp a few hours ago, with the fire coming down on them. Instead of running, he had pulled her close and done his work.
 
-Amber snorted softly despite herself. "Very well. Let us try."
+She snorted softly. "All right," she said. "Let's try it."
 
-Valen extended his right hand.
+Valen held out his right hand, and she took it. Her own hand was rather cold.
 
-She reached out and clasped it. Her grip was firm, faintly cold.
+"Lower your mental barriers," he said. "Not completely. The channel only needs a little room to form."
 
-"Relax your mental barriers," he said. "Not entirely. Just enough to let the channel form."
+Amber nodded and closed her eyes. At first, nothing happened. He was so calm about it that he might have been doing this every day. For her, it felt like standing at the edge of a cliff with one foot already in the air.
 
-She nodded, closing her eyes.
+Then something touched her core. It was neither cold nor hot. It simply was not hers. Her spirit shrank back and put up its walls again before she could even think about it. She breathed slowly and reminded herself that she had agreed to this.
 
-Valen did the same, drawing his awareness inward. He followed the familiar pathways of mana through his spirit, then extended a thin, precise tendril outward through their joined hands. It brushed against Amber’s presence: bright, taut with tightly coiled will.
+*Either I trust him, or I go home,* she told herself, and she let the walls down.
 
-For him, the sensation was almost routine. He had practiced similar links dozens of times with the spirits under Iris’s control. Mapping pathways. Testing limits.
+The channel snapped into place, and the mana came through it like a flood through a broken dam. Her chest became hot, and the heat ran along all of her channels at once. It burned and prickled everywhere. Without meaning to, she squeezed Valen's hand.
 
-For Amber, it felt like standing at the edge of a cliff and stepping forward.
+"Concentrate," she heard him say. His voice was calm and very close. "Guide it. Don't let it collect in one place."
 
-A foreign current touched her core, not cold or hot at first, simply other. Her spirit flinched by instinct, throwing up reflexive walls. She forced herself to breathe, to remember that she had agreed to this.
+Amber took a breath and cast her Self-Restoration spell. She had practiced those healing runes countless times, but never with this much mana to put into them. To her surprise, the foreign mana did what she wanted. It mixed with her own and flowed along the runes.
 
-Trust him. Or turn back now, she thought.
+The pain turned into a pleasant warmth. Her legs stopped aching from the long walk. The bruises from the Ironback Bear disappeared, and so did the headache that she had been carrying around since the swamp. She felt light, as if she had slept for a whole night in her own bed.
 
-She let the walls lower, just enough.
+All her life, she had been counting her mana. Now there were spells in her head that she had never dared to use more than once a day, and suddenly they seemed cheap.
 
-The channel snapped into place.
+*So this is why he is always so calm in a fight,* she realized. *He never has to count.*
 
-Mana poured into her like floodwater breaking through a dam.
+But there was something else that she noticed. A channel had two ends. He had just opened a path into his own core for her, trusting her not to use it against him. Of course, he had not said a word about it.
 
-Heat bloomed in her chest, racing along her channels. For an instant, it burned: sharp, prickling, as though every nerve were being scoured from the inside. Her fingers tightened around Valen’s hand.
+Her chest felt warm again, and this time, it was not the mana.
 
-"Focus," Valen’s voice came, calm and close. "Guide it. Do not let it pool."
+"Good," said Valen quietly. The flood grew smaller, until only a thin and steady stream was left. "You got used to it very quickly. Most people would still be clenching their teeth."
 
-Amber dragged in a breath and casted the internal Self‑Restoration spell. Healing runes she had repeated countless times flared to life, now supercharged. The foreign mana obeyed her intent, merging with her own and flowing along prescribed routes.
+"Most people are not royal," said Amber. It was meant to be a joke, but her voice came out softer than she wanted. "Before they teach us how to hold a fork, they teach us not to show it when something hurts."
 
-Pain shifted into something else: warmth, relief.
+She opened her eyes. The colors in the room seemed brighter. Her thoughts were faster than before, yet calm at the same time. It was like putting down a heavy bag that she had forgotten she was carrying.
 
-The constant ache in her limbs from trekking faded. The lingering bruises from the Ironback Bear fight dissolved, muscles unknotting as if smoothed by unseen hands. The faint headache from swamp fumes cleared.
+"How do you feel?" asked Valen.
 
-She felt… light. Clear. Like she had woken from deep, unbroken sleep rather than trudged through mud and flame.
+"Like I never knew what stamina was until now," she said. "If I don't make good use of this, I will have to apologize to every teacher I ever had."
 
-Her spirit, always cautiously rationing power, now swelled with abundance. Spell forms she had considered too costly for extended use suddenly seemed trivial.
+"Then it works," said Valen with a smile. He let go of her hand and stood up. "Let's go down and have dinner."
 
-So this is how he moves so calmly through battle, she realized. To him, mana scarcity simply does not exist.
+Amber stood up as well, but not as quickly. She would have liked to sit there longer and just feel it. But she followed him out of the room. On the stairs, she asked his back a question.
 
-Beneath the power, though, was something else.
+"Are you ever going to tell me the secret of your endless mana?"
 
-He is sharing this with me, Amber thought. Opening a path directly into his core. Showing me, without words, that he trusts me not to reach back along it with a blade.
+"Of course," said Valen cheerfully, without turning around. He did not say when.
 
-Warmth bloomed in her chest again, unrelated to mana this time.
+The common hall was fuller than before, and it still smelled of stew and burned bread, with swamp underneath. At the table in the corner, Amber saw Raylan, Marcus and Elara. All of them were tired and covered in bandages.
 
-"Good," Valen said quietly. He withdrew some of the pressure, stabilizing the flow to a steady, manageable stream rather than a torrent. "Your adaptation speed is excellent. Most people would still be clenching their teeth."
+An old mage was sitting with them. He was very tall, with a long white beard, and wore the flowing dark robe of an instructor of Radiant Academy.
 
-"Most people are not royal," Amber replied lightly, though her voice came out softer than she intended. "Etiquette lessons begin with learning how not to show discomfort."
+Valen stopped on the last step.
 
-She opened her eyes.
+"So the Academy did send a Watcher here," he said under his breath.
 
-Colors seemed a bit sharper. Her thoughts moved more quickly, yet with an underlying calm, as though a weight she had not known she carried every day had quietly been lifted.
-
-"How do you feel?" Valen asked.
-
-"Like I have been lying to myself about what true stamina is," Amber said. "And that if I do not make proper use of this, I will shame every teacher who ever invested in me."
-
-"Then the channel is functioning as intended," Valen said. He released her hand and rose. "Let us go down for dinner."
-
-Amber stood more reluctantly. Part of her wanted to sit and simply feel the new steadiness inside her, to trace its edges, to memorize this sense of potential.
-
-But she followed, while asking a question from behind his back. "Are you going to tell me your endless mana secret someday?" 
-
-"Of course" Valen answered with a positive and light tone without turning back.
-
-They descended the narrow staircase back to the common hall.
-
-The smell of stew and burned bread hit first. Then the ever‑present hint of swamp. Voices overlapped in weary conversation.
-
-Amber spotted three familiar figures at a corner table: Raylan, Marcus, and Elara. They were bandaged, tired, but alive. Seated with them was an old, tall mage with a long white beard, and a flowing dark robe that marked him unmistakably as an instructor of the Radiant Academy.
-
-Valen paused on the last step, eyes narrowing slightly.
-
-Interesting. The Academy sent a Watcher to this Outpost after all.
-
-Amber straightened unconsciously, shoulders pulling back, as the old mage’s gaze lifted toward them.
+As the old mage looked up and turned his head towards them, Amber quickly pulled her shoulders back.

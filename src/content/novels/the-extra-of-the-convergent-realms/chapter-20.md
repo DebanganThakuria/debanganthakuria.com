@@ -5,332 +5,274 @@ chapterTitle: "Flames on the Marsh"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-Valen stood in knee‑deep, foul water.
+Valen was standing in foul water up to his knees.
 
-"So this is the river?" he muttered. "Feels more like a swamp."
+"So this is the Stinking River?" he asked. "It looks more like a swamp to me."
 
-Murky water hid everything beneath its surface. Anything could be lurking there, from scaled river crocodiles and venomous snakes to the oversized catfish beasts mentioned in the Academy bestiary. Each slow step stirred up dark silt that curled around his boots like grasping fingers.
+"It is a river on the map," said Amber.
 
-Half‑dead trees jutted from the water at twisted angles, their bark blackened and peeling. Moss and pale fungi clung to their trunks like infections. The air was thick, warm, and wet; every breath dragged the stench of rot and stagnant mud into his lungs. It smelled like a graveyard left to ferment: sour, damp, and faintly metallic.
+The water was so murky that he couldn't see his own boots, or anything else that might be down there. The Academy's bestiary had a whole chapter about the things that lived in places like this. It listed scaled river crocodiles, several kinds of venomous snakes, and a catfish large enough to swallow a dog. Every step stirred up more black mud, so he walked slowly and tried to keep his mind off the catfish.
 
-Amber studied her pocket‑sized map as they slogged forward. "Be grateful I managed to secure this from my seniors," she said. She glanced up, gauging distance through the grey mist. "Without it, crossing this marsh would have taken an entire day."
+Half-dead trees stuck out of the water at odd angles, their black bark peeling and covered in moss and pale fungus. The warm, wet air smelled of rot and old mud. Whoever had named the river had been an honest person.
 
-"But this shortcut is dangerous." Valen shifted, feeling something slick slide past his boot before darting away. Spirits moved poorly through water; the interference disrupted their cohesion. Iris and the three auxiliary constructs could not scout effectively here.
+Amber was studying her pocket map as they waded on. "Be grateful that I got this from my seniors," she said. Looking up, she tried to guess the distance through the gray mist. "Without it, we would need an entire day to cross this marsh."
 
-"According to the map, there should be a dry path that way." Amber pointed ahead, doubt flickering in her eyes. "Though with the recent rains, I doubt it will be truly dry."
+"I am grateful. But it is a rather dangerous shortcut," said Valen. Something slick had just slid past his boot, so he waited until it was gone. Spirits had trouble in water, as it disturbed the mana that held them together. Hence, Iris and her three relay spirits could hardly scout anything here, which left him with his own two eyes.
 
-"At least we can rely on sight," Valen said. "Assuming the fog will be charitable."
+"According to the map, there should be a dry path over there," said Amber, pointing ahead of them. She sounded rather doubtful. "But it has rained a lot lately. I doubt that it will be really dry."
 
-After several minutes of trudging, they reached marginally higher ground where the water only covered their ankles. The change in depth was barely noticeable, but it felt like a blessing.
+After several more minutes, the ground rose and the water only reached their ankles. Unfortunately, the smell became even worse. Bubbles of gas kept rising from the mud and bursting, and the fumes made their eyes water. By now, whole clouds of mosquitoes had found them as well.
 
-The smell, however, grew worse. Pockets of gas bubbled up now and then, popping on the surface and releasing sharp, eye‑watering fumes. Mosquitoes swarmed them in hungry clouds.
+"Here," said Amber, taking a small tin out of her bag. "It's a repellent salve. I heard some stories about this place, so I bought it before we left."
 
-"Here," Amber said, fishing a small tin from her bag. "Repellent salve. I remembered the stories."
+"You think of everything. Thank you."
 
-They smeared the pungent cream over their hands and faces. The biting insects buzzed close but veered away at the last moment.
+They smeared the salve on their hands and faces. The mosquitoes came close, changed their minds and turned away.
 
-A sudden shift of movement tugged at Valen's attention.
+At that moment, Valen caught a movement out of the corner of his eye.
 
-A large swamp python launched itself from beneath a rotting tree stump, jaws gaping wide.
+With its jaws wide open, a large swamp python shot out from under a rotting tree stump. Amber's saber was faster. She cut off its head with a single stroke, and the body fell into the water with a splash. After it had stopped thrashing, Valen used Mage Hand to pull the faintly glowing Core Crystal out of its chest.
 
-Amber’s saber flashed. One clean arc, and the head separated from the body, splashing into the water. The decapitated serpent thrashed in reflex before going still.
+"Rank 1," he said, dropping it into his pouch.
 
-Valen waited for the corpse to settle, then extended his hand. A translucent grasp of mana plunged into the water, prying loose the faintly glowing Core Crystal from within the python's chest.
+The sun was already low, a pale disc behind the fog, which gave them perhaps half an hour of daylight. As the mist thickened between the dead trees, they had to trust Amber's compass more than their own eyes.
 
-"Rank 1," he noted, dropping it into his pouch.
+Suddenly, something came out of the mud and grabbed Amber by the ankle.
 
-The sun sagged toward the horizon, a pale disc blurred by fog and low cloud. Perhaps half an hour of true light remained. Mist thickened between the dead trees until distance dissolved into grey.
+Kicking at it, she twisted her leg and jumped back. The mud almost kept her boot. Where her leg had been, a skeletal hand was feeling around in the water. The rest of it soon climbed out of the marsh with a wet, sucking noise. It was a skeleton knight. Its bones were stained almost black, its armor was more rust than iron, and two small, pale lights burned inside its cracked helmet.
 
-They moved now by faith in Amber's map and compass more than sight.
+The knight swung a heavy axe at Valen, who put a barrier between them. This time, he had shaped it like a wedge, with one side sloping away from him like a ramp. The axe hit it with a dull thud and slid past him along the slope, and the knight stumbled a step after its own weapon.
 
-Something surged from the mud and clamped around Amber’s ankle.
+*So that works,* thought Valen. There was no need to stop a blow if he could simply send it somewhere else.
 
-She reacted on instinct: kicking hard, twisting, and leaping back. Mud sucked at her boot as she tore free.
+For somebody without muscles, the knight caught itself quickly. It had probably been a good fighter when it was alive. It raised its free hand, and frost gathered around the finger bones.
 
-A skeletal hand, caked in black muck, groped blindly where her leg had been. With a wet sucking sound, an armored figure hauled itself upright from the marsh: a skeleton knight, its bones stained dark, rust‑eaten armor fused to its frame. A cracked helm covered its skull; two pinpricks of corpse‑light burned where eyes should be.
+"Ice Breath, Master," said Iris.
 
-The knight swung a heavy axe straight at Valen.
+Before the spell was finished, Valen closed a second barrier around the knight's arm, like a small glass dome. The Ice Breath burst inside it and did nothing except turn the dome white.
 
-A wedge‑shaped barrier materialized between them, angled like a shield turned into a ramp. The axe struck with a dull, jarring thud. The barrier did not shatter. The blow slid along the slope of the wedge and deflected harmlessly past Valen’s right side, sending the skeleton a step off balance.
+"Many warriors believe that a mage is harmless once they get close to him," Valen explained to the knight. "In fact, my control only gets better at this distance."
 
-Impact redirection works as intended, Valen observed.
+The knight did not answer. Most likely, it did not have enough brain left to appreciate the lesson.
 
-The undead recovered with unsettling fluidity for a creature without flesh. It shifted weight, stabilizing itself like a veteran fighter, then raised its free hand. Frost gathered around its fingers: the pattern of an Ice Breath spell forming.
+Wrapping his right foot and shin in the same barrier, Valen kicked the knight in the waist. A bone cracked, and it staggered sideways. By then, Amber had gathered enough mana around her fist to form a glowing gauntlet. Her punch landed squarely on its jaw. With a new dent in its helmet, the knight toppled over into the shallow water and stayed there.
 
-Before it could release the spell, a second barrier snapped into existence, this one enclosing its casting arm in a tight translucent dome. Frost burst against the inside of the barrier, harmlessly contained.
+"Did you just give a lecture to a skeleton?" asked Amber, shaking her hand.
 
-"As one draws close to a mage," Valen said calmly, "it is easy to believe distance favors the warrior. In truth, the mage’s control over his domain only grows stronger."
+"It was a short one."
 
-He doubted the skeleton had enough brain remaining to appreciate the lesson.
+Using Mage Hand again, Valen picked a dark crystal out of the bones. It pulsed faintly, almost like a heartbeat.
 
-He reinforced his right leg with hardened mana, wrapping foot and shin in the same barrier material, then drove his kick into the knight’s waist. Bone cracked; the undead staggered sideways.
+"Master, that is a Soul Crystal!" said Iris in his mind. She sounded delighted.
 
-Amber darted in. Mana flared around her fist, forming a glowing gauntlet. Her punch slammed into the skeleton’s jaw. The skull snapped back, helm denting, and the whole body toppled into the shallows with a splash.
+*I didn't expect to find one here,* thought Valen. It was going to be useful later, so he packed it away more carefully than the first one.
 
-Valen extended Mage’s Hand again and lifted a dark, faintly pulsing crystal from the remains.
+---
 
-"Master, that is a Soul Crystal," Iris said in his mind, her tone delighted.
+About two kilometers away, on the dry side of the marsh, Raylan was fighting for his life.
 
-"An unexpected harvest," Valen replied. Useful for later.
+He stood back to back with Marcus and Elara in the misty forest, surrounded by five men in dark cloaks and mismatched armor. From up close, he could see the symbols sewn into the inside of their collars. They belonged to a Dark Guild.
 
-Not far from where Valen and Amber trekked through the swamp, another drama unfolded in the mist‑shrouded forest.
+The Dark Guilds were more than mercenaries who sometimes took a dirty job. They were organized bands of criminals, who hunted people just like other guilds hunted monsters. Some of them even used the Core Crystals of humans and the other protected races. That essence was supposed to return to the Cycle. Swallowing it instead made a spirit grow very quickly, but it also corrupted it, until the person lost their mind.
 
-Raylan, Marcus, and Elara stood in a rough triangle, backs nearly touching, facing off against five figures wearing mismatched armor and dark cloaks. Metal glinted beneath ragged cloth. Symbols sewn inside their collars, visible up close, marked them as members of a Dark Guild.
+One of the men was at Rank 2, a big man with thick arms and a nose that had been broken more than once. Getting past Marcus's daggers, he punched him in the stomach. Marcus flew backward and crashed into a tree.
 
-Dark Guilds were not simply mercenary groups. They were structured bands of criminals who ignored laws, hunting people as readily as monsters. Some among them used Core Crystals harvested from humans and other protected races, devouring compressed essence meant to be returned to the Cycle, forcing rapid growth in spirit power at the cost of corruption and sanity.
+"Marcus!" cried Elara. She pushed her own opponent away with a gust of wind and ran to him. Catching him before he fell over, she pulled the cork out of a potion and held it to his lips.
 
-One of the Dark Guild’s Rank 2 warriors (a large man with corded muscles and a nose that had been broken more than once) punched Marcus hard in the gut.
+Marcus coughed, swallowed, and got back up on one knee.
 
-Marcus flew backward, armor scraping bark as he collided with a tree.
+"Hahaha!" The big man's laugh was so loud that some birds flew up from the trees. "You Academy brats get softer every year! We come here every hunting season, you know. It's the best time of the year."
 
-"Marcus!" Elara shoved her own opponent aside with a burst of wind and dashed to his side. She caught him before he fell, uncorking a potion and pressing it to his lips.
+Only a few minutes ago, he had been smiling at them in a very friendly way.
 
-He coughed, swallowed, and struggled back to one knee.
+The five of them had come out of the fog and introduced themselves as a registered guild party. They had lost their way to Worm Outpost, they said, and it would be safer to travel together. Their leader, a gaunt, middle-aged man with sharp eyes, had spoken very politely. Raylan had hesitated at first. But their auras felt like Rank 2, with one at Rank 3, and the leader explained that he liked to keep his mana to himself, which was common enough. So the three of them had agreed.
 
-"Hahaha!" The big man’s laugh boomed across the clearing. "You Academy brats are softer every year." His eyes gleamed with ugly amusement. "We come here every hunting season, you know. Best time of the year."
+Before long, they reached a place where the trees stood close together and the path led between two fallen logs. They had to go one after another over ground full of roots, so Raylan went ahead to have a look. That was when the men behind him drew their weapons.
 
-Minutes earlier, these men had worn friendly smiles.
+The first blade missed his spine by the width of a hand, and only because the ghost in his Ghost Catcher had screamed at him to duck.
 
-They had stepped out of the fog in formation, claiming to be a registered guild party that had lost its bearings on the way to Worm Outpost. Their leader (a gaunt middle‑aged man with sharp eyes) had spoken smoothly, proposing they travel together for safety.
+*I told you that they smelled wrong, boy,* the ghost was grumbling in his mind now. *You should have listened.*
 
-Raylan had hesitated, but the offer seemed reasonable. Their aura signatures aligned with Rank 2 and 3, nothing overwhelming, and the leader had kept his mana tightly restrained.
+*You told me after we had already joined them,* Raylan thought back bitterly.
 
-So the trio had agreed.
+The leader had stopped hiding his mana, which turned out to be Rank 4. He was standing on a small rise behind his men with folded arms, his staff stuck in the ground next to him, as if he did not expect to be needed. Whenever the Rank 3 mage beside him saw an opening, he threw in a binding or a disruption spell. The other three were at Rank 2 and took their time, like cats with a bird that could no longer fly.
 
-The betrayal came at a natural choke point: a narrow corridor where thick trees pressed close and twisted roots formed unstable footing. The path ahead bottlenecked between two fallen logs, forcing them into single file.
+Raylan's chest was burning where a fire spell had barely missed him. Elara had a cut on her shoulder. Although Marcus was on his feet again, he was breathing very hard.
 
-Raylan had stepped forward to scout the passage when killing intent erupted from behind.
+*If this goes on, they will grind us into paste,* said the ghost. For once, there was no mockery in its voice. *There is one way out. But I will want something for it.*
 
-A blade had missed his spine by a hand’s breadth only because the ghost in his Ghost Catcher screamed a warning at the last possible moment.
+Raylan gripped the Ghost Catcher, which looked just like an old pocket watch on a chain. It was humming in his hand. "Tell me," he said.
 
-Now, that same ghost’s voice grumbled in his mind. Told you they smelled wrong, boy. Should have listened.
+*Let me lead for a short while. I will burn what is left of my essence and make an opening, and then you run with your friends. In return, you will fulfill my last wishes.*
 
-You said that after we joined them, Raylan thought back bitterly.
+"Your last wishes? Now?" Raylan only just blocked a sword with his staff. "Can't this wait?"
 
-The Rank 4 leader stood further back on slightly elevated ground: watchful, arms folded, staff planted by his side like a banner. He did not bother to involve himself yet. The Rank 3 mage beside him provided long‑range support, casting binding and disruption spells when openings appeared. The three Rank 2 fighters engaged the trio directly, toying with them like cats with trapped birds.
+*It has been waiting for years,* said the ghost. *I want my bones to be buried properly. I want my family to be safe. And I want revenge on the one who killed me.*
 
-Raylan’s chest burned from a near‑miss fire spell. Elara’s shoulder bled where a blade had grazed past her guard. Marcus’s breathing was ragged.
+Another blade cut Raylan's arm, making him hiss.
 
-At this rate, we will be ground into paste, the ghost said. Its tone had lost its usual mockery. There is one way out, but it will demand much.
+"All right," he said. "I will do it. Just don't let them die."
 
-Raylan’s grip tightened around the Ghost Catcher in his hand, the dream catcher‑shaped artifact humming with contained power. "Tell me."
+*Agreed.*
 
-I take over, the ghost said. Just for a short while. I burn what remains of my essence to force an opening. You and your friends run. But in return, you will fulfill my last wishes.
+Inside the Ghost Catcher, something stirred and pressed against the seal.
 
-"L‑last wishes? Now?" Raylan parried a strike, barely. "Can this not wait?"
+---
 
-It has already waited years, the ghost replied. I want my bones properly buried. My family protected. And revenge upon my killer. 
+Up on the rise, the leader was hardly watching the fight. More worried about witnesses, he kept looking out over the swamp and the forest.
 
-Raylan hissed as a blade clipped his arm. "Fine. Just... do not let them die."
+"Is there anybody out there?" he asked the mage next to him.
 
-Agreed.
+The mage was a man with hollow cheeks and cold eyes. Holding an enchanted monocle to his face, he cast his long-distance sight.
 
-Spirit energy stirred within the Ghost Catcher, testing the boundaries of its seal.
+"There are two of them," he said after a moment. "They are to the southwest, in the marsh, and they are moving slowly. Both of them are at Rank 1, but..." He frowned.
 
-Back on his vantage point, the Rank 4 leader scanned the foggy expanse of swamp and forest with practiced ease.
+"How far?" the leader interrupted him.
 
-"Anything?" he asked the mage at his side.
+"About two kilometers. Maybe a little less."
 
-The Rank 3 mage (with hollow cheeks and cold eyes) raised an enchanted monocle to his face. The glass glowed faintly as he invoked the long‑distance sight spell
+The leader smiled thinly. "Then we will clip the extras before they even know that there is a hunt," he said, pointing his staff at the swamp. "Don't make a show of it. End them quickly."
 
-"Two signatures," the mage said after a moment. "Northeast. Moving slowly. Rank 1 each, but…" His brow furrowed.
+The mage nodded and put one rune circle inside another, slowly at first, then faster and faster. Unlike a simple fireball, this spell had three layers. A volatile gas in the middle was wrapped in compressed flame, while a thin shell of stone held it all together until it landed.
 
-The leader cut him. "Distance?"
+After setting the last rune, he flicked his staff. The spell shot up into the clouds and came down in a wide arc towards the swamp.
 
-"About two kilometers. Perhaps a bit less."
+---
 
-The leader smiled, thin and sharp. "Then we clip the extras before they even know a hunt has begun."
+"Master, there is a spell coming towards us!" said Iris. "It is from the northeast. It is very hot, and it has a large radius!"
 
-He tapped his staff and pointed it toward the distant swamp.
+There was no time for questions. Putting one arm around Amber's shoulders, Valen pulled her close. With his free hand, he drew runes in the air as fast as he could and let the mana pour out of him. A dome closed around the two of them in several layers, each made of small plates that supported each other.
 
-"Do not waste time with theatrics," he said. "End them quickly."
+"Valen?" said Amber. Her voice was unsteady. The gas was hissing out of the mud all around them.
 
-The mage inclined his head. Mana gathered at the tip of his staff, slow and deliberate at first, then faster as he wove multiple rune circles into existence, one nested inside another. Instead of a simple fireball, he constructed a layered spell: an outer shell of compressed flame, an inner core of volatile gas, and a thin stone casing to hold them together until impact.
+"Don't move."
 
-When the final rune locked into place, the mage flicked his staff.
+The sky turned orange, and then it turned white.
 
-The projectile streaked into the sky like a falling star in reverse, vanishing into the clouds before arcing down toward the swamp.
+The spell hit the swamp a short distance away from them. For an instant, there was only a small and very bright point of light, and complete silence. When the stone shell broke, all the heat inside it met the gas under the marsh.
 
-"Master," Iris said sharply in Valen’s mind, "incoming spell. High‑temperature, large radius. From the northeast."
+Everything around them burned at once. Blue and green flames raced over the water as one pocket of gas after another exploded. The fire rolled over the mist, the trees and everything that had been unlucky enough to live here.
 
-Valen did not hesitate.
+After the fire came the shockwave. The outermost layer of the barrier cracked and broke like a window. The second layer took most of the force. The third one trembled, but it held.
 
-He stepped to Amber’s side and wrapped one arm around her shoulders, pulling her close. With his free hand, he traced rapid runes in the air. Mana surged out of him in layered waves, forming a dome around them: a barrier of interlocking plates, each plate braced against the next.
+Inside the dome, it became very hot, although they could still breathe. Amber had shut her eyes and pressed herself against him, one hand holding on to his cloak.
 
-"Valen?" Amber’s voice trembled. The swamp gas hissed softly around them.
+Finally, the flames died down and the roar became a crackle. Valen opened the dome in small steps, so that the hot air could mix with the cooler air from outside. All around them, charred trees were smoldering, and in some places, the water was boiling. Instead of rot, it now smelled of smoke and burned mud.
 
-"Do not move."
+Amber opened her eyes and stared at it for a long time.
 
-The sky above them flared orange‑white.
+"I thought that we were going to die," she said quietly. "I remember a bonfire at a ceremony when I was little. I was standing too close when it got out of control. This was just like that, only..." She left the rest unsaid. "We are at Rank 1, Valen. We should not be alive."
 
-The spell struck the swamp a short distance away.
+"But we are," said Valen. Only after she could stand by herself did he let go of her shoulders.
 
-For an instant, there was silence: just a point of impossible light, small and concentrated.
+He was quite calm. But he was also angry, which rarely happened to him.
 
-Then the world ignited.
+"It seems that somebody is hunting students," he said.
 
-The compressed heat shattered the stone casing and ripped through the unstable gases lurking just beneath the marsh’s surface. Blue‑green flames roared outward in a chain reaction, racing along the water as pockets of gas detonated one after another. Fire rolled across the swamp in a burning tide, devouring mist, trees, and anything unfortunate enough to be caught in between.
+"From so far away?" whispered Amber. Her hands were still trembling. "Who would do that?"
 
-The shockwave hit Valen’s barrier with a deafening boom.
+*Iris?*
 
-The outermost layer fractured immediately, cracks spider‑webbing across glowing plates before they shattered like glass. The second layer flared, absorbing the bulk of the energy. The third rippled, but held.
+"I have the trajectory, Master," said Iris. "It came from the higher ground to the northeast. There are several mana signatures over there. The one who attacked us is probably at Rank 3."
 
-Inside the dome, the air heated sharply but remained breathable.
+"Good," said Valen, straightening his cloak. "Then we should return the greeting."
 
-Amber squeezed her eyes shut and pressed herself against his back, instinctively hiding behind him. For a heartbeat, she felt like a child again, standing too close to a ceremonial bonfire that had suddenly burned out of control.
+---
 
-If this shield fails, we die, she thought, fingers clenching on Valen’s cloak. Rank 1 mages have no business surviving something like this.
+Expecting nothing but burned mud, the hollow-cheeked mage looked through his monocle again. Instead, he found two people standing in the smoke. The young man's cloak was fluttering in the hot air without a single hole in it. The girl next to him was unhurt as well. The mage blinked, polished the monocle on his sleeve and had another look.
 
-But the barrier did not fail.
+"They survived," he said. "I hit them directly, and they survived!"
 
-When the flames finally subsided and the roar faded into a distant crackle, Valen allowed the dome to dissolve in stages, letting cooler air seep in.
+The leader's eyes narrowed. "Either your aim has become worse, or that boy is not just a Rank 1."
 
-Charred trees smoldered all around them. The murky water boiled in places, sending up gouts of steam. The swamp’s foul smell had been replaced by the sharp tang of smoke and scorched mud.
+"I hit exactly where I wanted to," snapped the mage, who was proud of his aim. "He put up a barrier. It had several layers, as far as I can tell. It held against my spell, and it held against all that gas as well."
 
-Valen’s expression remained calm, but his eyes were cold.
+Before the leader could answer, the mage felt a tug of mana from the direction of the swamp. He turned his monocle back to the clearing.
 
-"It seems," he said quietly, "someone has decided to hunt students."
+The boy was casting something.
 
-"From that far away?" Amber whispered. Her hands were still trembling slightly. "Who could—"
+---
 
-"Iris?"
+"Stay behind me, please," said Valen. "And don't step forward. The ground is not very stable anymore."
 
-"I have the trajectory," Iris replied. "Source located on higher ground to the northeast. Multiple mana signatures. The one who attacked is likely Rank 3."
+He reached out with his mana into the earth under the shallow water. There were plenty of stones down there between the buried roots. Pulling several fist-sized ones out of the mud, he let them float in a circle in front of him. After choosing the best one, he went to work on it with transmutation.
 
-"Good." Valen adjusted his cloak. "Let us return the greeting."
+First, he pressed it together until it was as dense as he could make it. Following that, he engraved runes for compression and rotation on its surface. The stone turned half molten for an instant before it hardened again. By the time he was done, thin grooves ran around it in a spiral from the base to the tip.
 
-On the ridge, the gaunt mage peered through his enchanted monocle, expecting to see nothing but scorched ruin where the Rank 1 signatures had been.
+The other stones became the barrel. He joined them into a long, thick tube and lined the inside with several layers of barrier, as he did not want it to explode in his face. It was not pretty. But any engineering student would have recognized it as a cannon.
 
-Instead, he saw two standing figures in the clearing smoke.
+In place of gunpowder, he used three Force Runes, compressed as far as his Rank 1 core would let him. The strain sat right behind his ribs.
 
-The young man’s cloak fluttered in the heated air, intact. The girl stood just behind him, unharmed.
+"Mana circulation is at eighty-nine percent of the safe limit, Master," Iris reported. "Please do not go above ninety-five."
 
-The mage blinked, adjusted the monocle, and checked again.
+*I won't,* thought Valen.
 
-"They survived," he breathed. "My spell connected directly, and they—"
+He lowered the cannon until it pointed at a spot in the fog that only Iris could see. Following her numbers, he turned it slightly to the left.
 
-The leader’s eyes narrowed. "Interesting. Either your aim has grown poor, or that boy is not a mere Rank 1."
+Amber was watching all of it with wide eyes. "Can you even hit anything from here?" she asked in a low voice.
 
-"I hit the exact coordinates," the mage snapped, stung. "He erected a barrier strong enough to endure the blast and the gas ignition. Multiple layers, from what I can tell."
+"Their mage can see us," said Valen. "So there is a straight line between him and us, and I can use it too."
 
-Before the leader could respond, a flicker of mana tugged at the edge of the mage’s senses.
+He pushed the stone bullet into the barrel, where the three Force Runes locked into place behind it. Then he fired.
 
-He turned his sight spell back toward the clearing.
+It was quieter than one would expect, a deep boom that he felt mostly in his stomach. In a burst of light and steam, the bullet left the barrel, spinning along its grooves. It howled as it broke the sound barrier, and the bark split on every tree it passed.
 
-The boy was casting.
+---
 
-Amber watched as Valen raised both hands slightly, fingers spread.
+On the rise, the leader saw his mage drop the monocle and throw up a barrier.
 
-The ground around them responded.
+It was a good barrier, made of overlapping circles, which had saved the man's life more than once. The bullet went through it as if it were paper. It also went through the mage's chest and two trees behind him, leaving a neat, smoking hole in each of them. Only after that did it fall apart into harmless gravel.
 
-"Stay behind me," he said. "And do not step forward. The footing is unstable now."
+The mage had no time to scream. He just fell over, and his staff rolled away from his hand.
 
-He extended his awareness through the earth beneath the shallow water, feeling the scattered stones and buried roots. With precise transmutation, he coaxed several fist‑sized rocks out of the mud, lifting them into the air. They hovered in a slow circle before him.
+The men stood frozen. The leader looked at the body, and then out over the swamp, where he could still feel a trace of that mana.
 
-Next, he shaped one of the stones.
+"Retreat," he said. "Now."
 
-Runes of compression and spiral motion etched themselves across its surface in faint lines of light. The rock softened at the edges, turning partially molten, then hardened again, like cooled metal forged under invisible hammers. Thin grooves spiraled from base to tip, forming rifling.
+"But the students are..." one of his men called from below.
 
-Above it, another construct took shape: a barrel formed from transformed stone, reinforced with layered barriers along its interior. A crude cannon, born from swamp mud and mana.
+"If that was a Rank 1 spell, I don't want to find out what else he can do!" said the leader. "Move!"
 
-Simultaneously, Valen wove a triad of Force Runes, each compressed to the limit his Rank 1 core could safely sustain. He felt the strain (that fine, brittle edge where power and collapse met) but held steady.
+He had lived for a long time in a dangerous business, mainly because he knew when to run away. So he ran into the forest without looking back. After exchanging a glance, his men ran after him.
 
-"Mana circulation at eighty‑nine percent of safe threshold," Iris reported. "Do not exceed ninety‑five."
+---
 
-Noted.
+Raylan did not understand what was happening. There had been a flash of fire far out in the swamp, followed by a strange, deep boom. And now the binding spells that had been dragging at his legs were suddenly gone.
 
-Amber watched, wide‑eyed, as the cannon lowered itself, aligning along an unseen line in the distance.
+The ghost whistled softly in his mind. *Well, well. Somebody out there is very angry and very talented. That was not me, boy.*
 
-"Can you even hit anything from here?" she asked, voice hushed.
+Looking up at the rise, Raylan found it empty, except for some shapes running into the forest.
 
-"If their mage can see us," Valen said, "then our lines of fire are already connected."
+*Don't stand there and stare!* said the ghost. *Now is the time. Use that wind spell that I showed you.*
 
-He slotted the prepared projectile (a dense, rune‑marked stone bullet) into the barrel. The Force Runes locked into place behind it, ready to detonate.
+Raylan raised his staff, gathered as much air mana as he could, and swung it in a wide arc. A blade of compressed wind shot out of it. Instead of the men, he had aimed at the ground between them. It tore up roots and bushes and broke the branches off the trees, until the air was so full of dust, leaves and splinters that there was nothing to see anymore.
 
-For a heartbeat, everything stilled.
+"Run!" he shouted.
 
-Then he fired.
+Elara pulled Marcus up by his arm. The three of them ran straight into the dust, came out on the other side of it and kept going into the fog.
 
-The explosion was not loud so much as deep: a concentrated boom that punched through the humid air. The cannon belched light and steam. The projectile tore free, spinning along its spiral grooves, wrapped in invisible pressure that howled as it broke the sound barrier.
+Behind them, somebody was cursing. Apparently, one of the men had decided to chase them after all, as Raylan could hear him stumbling through the bushes. Then the ghost spoke again. But this time, it was not speaking to him.
 
-Trees between them and the distant ridge blurred as the bullet passed, bark splitting from the compressed shock wave alone.
+*If I were you, I would not stay here,* it whispered, and the words floated back through the trees. *Your friends have already left without you.*
 
-On the ridge, the mage felt something terrible bearing down on him.
+The footsteps stopped. After spitting on the ground, the man turned around and ran after his leader.
 
-Every instinct he possessed screamed at once.
+---
 
-He snapped a barrier into place: a quickly woven shield of overlapping circles, the sort that had shrugged off many desperate counterattacks over the years.
+Amber was looking at the cannon. It had cracked from one end to the other and was still smoking.
 
-The projectile hit.
+"That..." she said, before she had to swallow. "That was a Rank 1 spell?"
 
-The barrier might as well have been parchment.
+"It was Rank 1 mana," said Valen. "I was just a bit creative with it."
 
-The stone bullet punched through his shield, through his chest, and out his back without slowing, leaving a gaping hole where his heart and lungs had been. It continued on, carving through two trees behind him and leaving neat, smoking tunnels before finally losing cohesion and crumbling into harmless shards.
+"Target destroyed!" Iris announced in his mind, saluting like a soldier. She really liked to play these roles.
 
-The mage never even had time to scream.
+Amber's hands had finally stopped shaking. To be sure, she opened and closed them a few times. In the direction where the bullet had gone, there was nothing to see except fog.
 
-He simply collapsed, staff falling from nerveless fingers.
+"Do you think that they will come again?" she asked.
 
-For a moment, no one moved.
+"Not if their leader is any good at his job," said Valen. As he let go of his mana, the cannon fell apart and sank back into the mud it had come from. "But we should leave. Somebody else may want to find out what that noise was."
 
-The Rank 4 leader stared at the corpse, then looked toward the distant swamp, where faint ripples of residual mana still hung in the air.
+Amber nodded. With one last look at the black water around them, she came over to walk beside him.
 
-His pupils shrank.
-
-"Retreat," he said at once. "Now."
-
-"But the students—" one of the Rank 2 men began.
-
-"If that was a Rank 1 spell," the leader cut in, voice like iron, "I have no intention of discovering what else he can do. Move."
-
-His survival instinct, honed by years of walking the edge between profit and annihilation, shouted that this hunt had just turned into a massacre waiting to happen, with him as the quarry.
-
-He turned and fled into the trees without a backward glance. The remaining Rank 2s exchanged a single look, then scrambled after him, abandoning the battlefield and their half‑finished prey.
-
-Back in the choking haze of the earlier fight, Raylan felt the oppressive pressure of the Rank 3 mage’s spells vanish all at once.
-
-The ghost in his Ghost Catcher let out a low whistle. Well now. Someone out there is very angry and very talented. That was not my doing.
-
-Raylan risked a glance toward the ridge and saw only scattered silhouettes retreating into the forest.
-
-The ghost seized the moment. Boy. Now. Use that wind spell I showed you.
-
-Raylan raised his staff, gathering air mana, and swept it in a sharp arc before him. A crescent of compressed wind roared out, not at the men themselves, but at the ground, trees, and undergrowth between them, tearing roots from earth and snapping branches.
-
-Dust, leaves, and splinters exploded into the air, forming a blinding curtain.
-
-"Run!" Raylan shouted.
-
-Elara hauled Marcus to his feet, and the three of them plunged into the gap the spell had created, vanishing into the swirling debris and fog.
-
-Behind them, one of the remaining Dark Guild men cursed and gave half‑hearted chase before the ghostly voice reached his ears: a whisper carried on lingering mana.
-
-If I were you, it said, I would not linger. You are already abandoned.
-
-That was enough.
-
-The man spat, turned, and followed his fleeing leader.
-
-Amber stared at the smoking cannon remains as the last of the recoil echoes faded.
-
-"That…" She swallowed. "That was a Rank 1 spell?"
-
-"Rank 1 mana," Valen corrected. "Creative application."
-
-"Target destroyed!" Iris chimed in with a military tone. She really likes to roleplay.
-
-Amber's hands had finally stopped shaking. She flexed her fingers once, grounding herself in the simple motion, then looked toward the distant ridge hidden by fog.
-
-"Do you think they will come again?"
-
-"If the leader is competent," Valen said, "he will not."
-
-He dispelled the remaining constructs and adjusted his cloak. The swamp was still smoldering in places, but the worst of the heat had begun to fade.
-
-"We should move. Others may investigate the explosion."
-
-Amber nodded. She took one last look at the blackened water around them, then stepped to his side.
-
-As they walked, the marsh slowly gave way to firmer ground.
-
-Out in the forest, Raylan and his companions ran for their lives, unaware of the stranger who had just turned the tide of their battle with a single spell.
+Slowly, the ground became firmer under their feet. Behind them, the marsh was still smoking. Valen had no idea whom he had shot at, or whether anybody else had been out there in the fog. Mostly, he was wondering if there would be hot water at the outpost.

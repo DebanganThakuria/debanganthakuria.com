@@ -5,324 +5,190 @@ chapterTitle: "Buried Secrets"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-One strand of Valen's probing consciousness brushed against something that was not stone, not root, not mana.
+Valen was still standing on the ledge in the labyrinth with one hand on the stone. Below him, his tracing spell was following the roots of the doppelganger from one branch to the next, while Iris drew a map out of everything that came back.
 
-His tracing spell had been following the root network like a patient hunter, mapping branches and intersections through Iris's tireless processing. Thin lines of perception extended through the labyrinth, searching for the doppelganger's passing.
+It was slow work, but it was going well. The spell was made up of many thin threads. Sooner or later, one of them was going to find the doppelganger.
 
-Then one of those lines crossed an unseen threshold.
+Then one of the threads touched something else.
 
-For an instant, Valen felt as if he had dipped his thoughts into ice-cold water.
+It was neither stone nor root, and it was not mana either. Valen felt as if somebody had pushed his head into ice-cold water. After that, the thread was dead. Nobody had cut it or torn it off. It had simply died, and the death was now crawling up along the rest of the spell like rot.
 
-Then the strand died.
+"Master," said Iris sharply, "one of the search threads just..."
 
-Not snapped, not cut: killed. Whatever it had touched snuffed it out, and the death spread along the spell like rot.
+A second thread touched the same spot and died as well.
 
-"Master," Iris said sharply. "One of the search threads just—"
+This time, Valen felt it more clearly, and it made him sick to his stomach. There was no pain, only a great weight that made it difficult to breathe. There was some kind of barrier down there, and whatever was behind it, people were not supposed to reach it with their thoughts.
 
-Another strand touched the same illusory point.
+He cut the spell at once, but it was already too late to save it. The rot was running through the remaining threads faster than he and Iris could separate them. Everything went dark for a second. When the whole spell fell apart, only a trace of the cold stayed behind in his head.
 
-It died as well.
+Breathing out slowly, Valen waited until he could see the wall properly again.
 
-The sensation that flowed back along the connection was nauseating. Not pain, not backlash, but a heavy, suffocating weight. As if something on the other side of that barrier belonged to a place where thoughts were not meant to reach.
+"Dawn Forest is not as simple as it looks," he said quietly.
 
-Valen cut the spell.
+The ledge trembled under his boots, as the battle was still going on above them. Some dust fell from the ceiling onto his cloak, which was already covered in it.
 
-Too late to save it. The decay was already racing along the remaining branches, unraveling the structure faster than he and Iris could isolate segments.
+"I can't deal with this one," he continued. "Not at my rank."
 
-For a heartbeat, the world around him dimmed.
+Iris agreed with him right away. "The entire search network is dead, Master," she said, sounding more worried than usual. "If we build it again here, we might show that thing even more of your mind. I think that we should leave."
 
-Then the spell collapsed entirely, leaving only the faint echo of that foreign chill in his mind.
+"I think so too. Let's go."
 
-He exhaled steadily.
+He crouched and put his palm on the stone. A pillar rose under his feet and carried him towards the hole in the ceiling through which Raylan had first fallen down and then climbed out again. Since there was not much room, it was narrower than the ones he had used with Amber, and the rock scraped against his shoulders on the way up. Landing on a piece of broken cliff, he cast the same spell again. After squeezing through one tight gap after another, he finally saw daylight.
 
-"The Dawn Forest is not that simple," Valen said quietly.
+The air outside tasted of blood and smoke, and the battle was louder than ever. The sky was still cracked, with the giant eye pressed against it from the other side. It had narrowed somewhat. Earlier, it had been searching for something, but now it seemed content to watch.
 
-Dust still clung to his cloak from the earlier clash. The cracked stone beneath his boots trembled faintly with distant impacts from the surface battle above.
+Valen was careful not to look straight at it.
 
-"This threat," he continued, "is beyond my current capabilities."
+"Iris, spread out the search again," he said. "Find Amber."
 
-Iris did not argue.
+"I am already looking for her, Master." She sounded relieved, as it was much safer to search above the ground. "Please give me three breaths... There! Eighty degrees to your left, two hundred and thirty paces away. She is fighting some Blights together with a group of students. Her mana is almost gone, and I believe that she is injured."
 
-"Master," she said instead, voice tighter than usual, "the entire search matrix is dying. If we insist on rebuilding here, we risk exposing more of your mind. We should withdraw."
+Valen was already running before she had finished.
 
-Prudent.
+This time, he did without the pillars. With people running in every direction, he would have crashed into one of them sooner or later. So he only raised a small ridge of stone under his foot with every step, which pushed him forward and made his strides twice as long.
 
-Valen crouched, pressing his palm to the fractured stone.
+He came over a low rise, and there she was.
 
-"Agreed," he said. "We are leaving."
+Amber was standing at the edge of a small group of Academy students who were barely holding their ground. Her saber still went exactly where she wanted it to go, but the golden light on the blade was flickering. Her leggings were torn at the thigh and dark with blood, and she was dragging her left leg behind her. There were more cuts on her arms and on her side.
 
-He cast the familiar spell.
+In spite of that, she held her place. One of the students was casting a spell, but he had so little mana left that it was taking him too long. When a Blight jumped at him, Amber went between them and cut through its neck. The swing nearly made her fall over.
 
-The column that surged up beneath his feet was narrower than the earlier ones he had used with Amber (space was tighter here) but the principle was the same. Stone responded to his will, coalescing into a thick pillar that launched him toward a crack in the cavern ceiling, the path carved by Raylan's earlier fall and ascent.
+Coming up behind her, Valen put one arm around her waist and held her shoulder with his other hand, so that she could not fall.
 
-Rock scraped against his boots and shoulders as he passed through the ragged opening. He landed on the cliff and repeated the spell again, moving skillfully through tight pockets.
-
-He emerged into air that tasted of blood, smoke, and Chaos.
-
-The battlefield roared around him. The sky above remained fractured, the great eye still half-pressed against reality, its gaze now narrowed, more watchful than probing.
-
-Valen did not look at it directly.
-
-"Iris," he said, straightening. "Expand the search network. Find Amber."
-
-"Already doing so," she replied. Relief colored her tone; surface-level tracing was safer, simpler. "Using line of sight from high points and known mana signatures. Give me three breaths… there. Eighty degrees to your left, two hundred and thirty paces. She is engaged with a mixed group of students and Blights. Her mana reserves are critically low. Physical strain indicators are high."
-
-Valen was already moving.
-
-The ground blurred under his boots. He did not use full earth propulsion this time; the terrain was crowded with retreating and advancing fighters, and throwing himself through that chaos at full speed would have been an invitation to collision. Instead, he used subtle ridges of raised stone to lengthen his stride, each step angled to carry him faster.
-
-The sounds of clashing steel and snarling beasts grew clearer.
-
-He crested a small rise and saw her.
-
-Amber stood at the edge of a beleaguered knot of Academy students. Her saber arm still moved with precision, golden mana flickering weakly along the blade, but her left leg dragged with each step. Blood darkened the tear in her leggings at the thigh, and more cuts marked her arms and side.
-
-Her aura burned low, like a lamp on its last oil.
-
-She pushed forward anyway, intercepting a lunging Blight before it could reach a student whose mana reserves were too low to complete his spell in time.
-
-Her saber carved a calculated line through the creature's neck. The follow-through nearly made her stumble.
-
-Valen crossed the remaining distance without announcing himself.
-
-He slipped behind her in the moment after her latest strike, one arm wrapping around her waist, the other bracing her shoulder to steady her.
-
-Amber tensed for half a heartbeat, instinctively ready to strike whoever had caught her from behind.
-
-Then she recognized the presence.
-
-Her weight sagged back against his chest with a low, breathless exhale.
+She stiffened at once. Her saber was halfway up before she realized who it was. Letting out a long breath, she leaned back against him with her whole weight.
 
 "You took your time," she murmured.
 
-Valen did not answer that.
+Valen did not have a good answer to that. Closing his eyes, he looked for the Spirit Channel, which he had already opened between them once before. There was only a thin trace of it left, but it was enough to build on. A dark blue light, which only the two of them could see, ran along the channel, and his mana began to flow into her core.
 
-He closed his eyes briefly, focusing inward. The thin link between their Spirits, the Spirit Channel he had woven once before, was reforged again.
+Amber shuddered. In the beginning it was only a trickle, but soon it became a river. The color came back to her face, and her sword hand stopped shaking.
 
-Dark blue light, visible only in the inner world, flared along the channel as he poured mana through it. The connection hummed with power as endless mana flowed through the link into her core.
+She did not waste any of it. Clenching her free hand, she cast the spell that warriors use to strengthen and heal their own bodies. It needed so much mana that she had not been able to use it properly since the battle began. Now she could. A golden light ran down her arms and legs, burning the poison out of her blood and closing one wound after another. In the end, the deep cut on her thigh was only a thin line under the dried blood.
 
-Amber shuddered.
+She began to breathe more easily.
 
-Her aura swelled as mana flooded back into her empty channels, first as a trickle, then as a surging stream. Color returned to her face. The tremor in her sword hand steadied.
+"I should not have taken so long," said Valen quietly.
 
-She did not waste the gift.
+Amber snorted. It was a weak one, but she clearly meant it. "Did it work, at least?"
 
-Her free hand clenched, summoning the familiar pattern of a warrior's self-reinforcement spell. The technique flared to full potency for the first time since the battle began, drawing hungrily on the mana Valen supplied.
+"Yes. Raylan is all right."
 
-Golden light ran along her limbs, knitting torn flesh, sealing deep muscle cuts, flushing poison traces from her blood. The wound in her thigh closed from within, leaving only a faint line under the drying blood.
+"And the bad guy? There is always a bad guy."
 
-Her breathing eased.
+"He escaped," Valen admitted. "For now."
 
-"I should not have taken so long," Valen said quietly beside her ear.
+She laughed, although her voice was rough from all the shouting. "How very heroic of you. First you save your friend from the shadows, and then you come back just in time to save the beauty."
 
-Amber snorted, the sound weak but genuine.
+"If the beauty says so, then it was almost worth the trouble."
 
-"Did you succeed?" she asked.
+Amber turned her head and narrowed her eyes at him. "Since when do you know how to sweet-talk?"
 
-"In my main goal, yes," he said.
+"Since I noticed that it keeps you from charging at things with a bad leg."
 
-"And the 'bad one' you mentioned?" she pressed.
+The corner of her mouth went up. Pushing herself away from his chest, she put her weight on the leg to test it. It held.
 
-"He escaped," Valen said. "For now."
+At that moment, something roared, and both of them turned around.
 
-Amber huffed out a low, rough laugh.
+A Blight, a lot larger than the others, had broken through the line. It looked like a cross between a bear and an insect, with plates of bone that overlapped on its back and its shoulders. It opened its mouth as it ran and breathed out a cloud of green vapor. Wherever the vapor touched the grass, the grass dissolved.
 
-"That is quite heroic," she said. "Saving friends from shadows. Saving the beauty in the nick of time."
+*Poison breath,* thought Valen. *We should not let it come any closer.*
 
-"Hearing that from you," Valen replied, "it almost feels worth the effort."
+There were roots everywhere under the grass. Most of them belonged to ordinary trees, and a few belonged to something much older. He reached for the nearest ones and filled them with mana.
 
-She tilted her head just enough to glance back at him, eyes narrowed.
+They shot out of the soil right in front of the Blight and wove themselves into a cage full of thorns. The beast, which was running too fast to stop, threw itself straight into it. The thorns went in deep and held on. It screamed and thrashed about, but its poison could only fill up the inside of the cage.
 
-"Since when did you learn to sweet-talk?" she asked.
+As Valen closed his fist, the cage became smaller. There were several loud cracks as the bones and the plates broke. After that, the roots dragged the whole thing down, and the ground closed over it.
 
-"Since I realized it keeps you from charging on a broken leg," he said.
+A moment later, the soil spat out something small and hard, which rolled over the bloody grass and stopped not far from them. It was a dark, glittering shard. The Blight had left a Chaos Crystal behind, which Valen put into his pocket.
 
-Amber's lips curved.
+Some green vapor was still drifting towards them. Valen moved a finger, and a slab of stone rose out of the ground and blocked it.
 
-She pushed off his chest, testing her weight on her healed leg. It held.
+Amber had watched all of it. "You have learned a lot of different spells," she said.
 
-A roar cut across their brief calm.
+"I just like spells. They are reliable."
 
-A Blight, larger than most, barreled toward them through the thinning line: some twisted cross between a bear and an insect, plates of bone overlapping across its back and shoulders. Its maw gaped wide, spewing a cloud of greenish vapor that corroded the grass in its path.
+"Then stay close to me," said Amber. Several lesser demons had started to circle around them, and she raised her saber again. "We will finish this mission in no time."
 
-Poison breath.
+"That was the plan," said Valen.
 
-Valen's gaze flicked to the forest floor around them.
+She made a small sound that might have been a yes.
 
-Roots crisscrossed the ground here: some belonging to ordinary trees, others to deeper networks tied to the forest's older, stranger structures.
+---
 
-He reached down with his will and grabbed one.
+Far above them, on the side of the mountain, the man who had led the ritual was standing in a crater of burned stone and dried blood.
 
-Mana flowed into the living wood.
+Until today, he had been a Rank 6, and very few people in the world ever got that far. Now his whole body was trembling. The ritual circle around him was ruined, its lines burned away. But the opening it had made was still there, thin and flickering. It would last for a while longer, and he was drinking all of the purified Chaos Energy that came out of it.
 
-A mass of roots erupted from the soil in front of the charging Blight, weaving themselves into a barbed cage in the space of a heartbeat. The beast slammed into the tangle at full speed. Thorned tendrils punched through its flesh, anchoring deep.
+His mana core had been full for years. Under the pressure, it cracked and then began to grow. The old scars on his arms and his neck lit up from the inside, as his channels were forced to carry far more than they had been made for. It should have been too painful to bear. But he laughed, and it was not the laugh of a man who was still quite sane.
 
-The Blight screamed and thrashed, poison cloud billowing uselessly inside its new prison.
+"At last!" he shouted at the broken sky. "At last!"
 
-Valen clenched his fist.
+Ordinary Chaos Energy would have killed him. But the ritual had worked like a sieve. It had taken out most of the madness, and what was left was clean enough for a human body, or so he believed.
 
-The roots tightened.
+Finally, his core broke through its limit. Mana rushed into the new space, denser and heavier than ever before.
 
-There was a series of wet cracks as bones snapped and plates of bone-armor shattered. The cage constricted further, strangling movement, then dragged its struggling prize down into the soil.
+He was Rank 7 now.
 
-The ground swallowed both.
+For a moment, the whole world seemed to tilt. His eyes were blazing with power. However, there were fine cracks in them now, and small flecks of a color that no human had ever been born with. Somewhere underneath the roar of his mana, there was a note that was slightly off. He had swallowed something that did not belong in a person, and it had left its mark on his core and on his mind.
 
-After a moment, something small and hard was spat back up: a glimmering shard of condensed, twisted energy that tumbled onto the blood-streaked grass.
+He did not notice. Rising into the air with his cloak whipping around him and arcs of mana crackling over his shoulders, he laughed again.
 
-A Chaos Crystal.
+"Do you see?" he yelled. "Do you see it, all of you who doubted me? I am standing at your level now! No, I am above you!"
 
-Amber watched as Valen flicked a finger, sending a small slab of stone up from the earth to intercept the remaining wisps of poison before they reached their position.
+He looked down at the battlefield. There were adventurers down there, and instructors from the Academy, and many other strong fighters. Every one of them had a core which they had refined for years.
 
-"You have learned a diverse array of spells," she said.
+He wanted those cores.
 
-"I just like spells," he said. "They are reliable."
+"If I take your crystals," he muttered to himself, "if I put all your lives into my own core, then this power will stay with me. I will not crack. I will not fall."
 
-"Stay near me," Amber said, saber rising again as more lesser demons circled. "We will complete the mission in no time."
+Raising his hand, he gathered his mana into a long spear and aimed it at one of the commanders in the front line.
 
-"That is the plan," Valen said.
+But before he could throw it, the ground began to shake.
 
-She made a small sound in her throat that might have been agreement.
+---
 
-***
+Down on the slope, Valen felt it as well. Unlike the tremors of the battle, it was a deep, slow pulse that came from very far below the forest.
 
-The battlefield shifted.
+The cracks which the ritual had opened in the ground became wider, and something black poured out of them. It rolled over the battlefield like a fog, although one could still see through it. Wherever it passed, people began to shiver, even though it was the middle of summer. Valen could see his own breath in front of his face.
 
-Far above them, at the center of the ritual's ruined site where the original circle had burned itself into the mountain's flesh, something stirred.
+*That is death aura,* he realized. He had never seen so much of it in one place.
 
-The man who had led the ritual stood within a crater of scorched stone and dried blood.
+The clouds grew darker and thicker until there was hardly any daylight left. It could have been late in the evening. All over the field, people stopped fighting and looked around. The adventurers shifted their feet nervously, as if their souls might slip out if they stood carelessly. The forest spirits of Instructor Aelindra had slowed down too, their green eyes narrowed. Even the Blights were at a loss. Some of them snarled, but none of them wanted to go on.
 
-He had once been merely human, albeit a powerful Rank 6, already standing on a peak few ever reached. Now his body trembled as purified Chaos Energy poured into him from the still-glowing remnants of the ritual.
+Then something came out of the largest crack, right next to the place of the ritual.
 
-The circle's lines no longer held form. They had broken, burned, shattered under the strain. But the conduit they had opened remained for a little longer, thin and flickering.
+It was the hand of a skeleton, big enough to close around a house. The bones were pale and half transparent, and blurred at the edges like mist. With its fingers spread, it rose slowly, as if it had to push its way through deep water. The death aura was dripping from it.
 
-The ritualist drank from it.
+It reached for the man who was floating above the crater and closed around him.
 
-His mana core, already swollen near its limit, cracked and expanded under the influx. Old scars along his arms and neck lit from within, channels forced wider to carry more power than they had ever been meant to bear.
+The man jerked. The fingers had not touched his body at all. They had sunk straight into his aura, where they were holding on to his soul.
 
-Pain should have broken him.
+"You dare..." he snarled, before all his new power burst out of him at once.
 
-He laughed instead.
+The hand shook, and one of its fingers broke. Pieces of ghostly bone fell off and disappeared. With a roar, the man tore one of his arms free, and then the other one.
 
-Raw sound tore from his throat, a jagged, ecstatic noise that had little to do with reason.
+"Know your place!" he spat. He threw his spear downward, and it burned right through the wrist. The hand came off and dissolved into small specks of dark light.
 
-"At last," he shouted to the broken sky. "At last!"
+"What is it now?" somebody shouted from where the guilds were standing.
 
-The Chaos Energy he absorbed was no longer wild. The ritual had strained it, refined it, stripped it of some of its madness. What reached him now was a purer tide, more compatible with mortal structures.
+"Is that a lich?" said another voice, which sounded terrified. "There is a lich under the forest?"
 
-Enough.
+Since Iris had left one of her relay spirits near the instructors, Valen could hear what was being said there. Aelindra had become very still.
 
-His aura surged.
+"A sealed one," she said under her breath. "Otherwise it would not trouble itself over a single soul."
 
-Rank 6 boundaries shattered as his core was forced open to a new threshold. Mana flooded into the newly carved space, condensing into a denser, heavier presence.
+More cracks were opening now, and the death aura was rising out of them so thickly that it was hard to breathe. Her forest spirits raised their arms to shield the people behind them.
 
-Rank 7.
+*That was not a real attack,* thought Valen. *It only wanted to see how strong he is.* The thing down there was chained up, but it was clearly awake. Remembering his dead search spell, he had a bad feeling that the two of them had already met.
 
-For a moment, the world around him seemed to tilt.
+The man in the sky had no time to enjoy his victory. A second hand came out of another crack, thinner than the first one, but with longer fingers. It was followed by a third one, a fourth and a fifth. They left everybody else alone. All of them reached for the man who had broken the first one.
 
-His eyes blazed with power, and something else. Hairline fractures spiderwebbed through his irises, small flecks of unnatural color that did not belong to any human bloodline. His mana roared, but beneath it ran a faint, discordant note.
+He destroyed two of them. The next one got through his defenses and closed around his chest. Although the last one only brushed against his head, his eyes rolled back at once, as if something was pulling at the very middle of him.
 
-His mind and core bore the mark of what he had consumed.
+His back arched. There was a pale light around his body, and a part of it was already hanging outside of him. It was his soul, and it was being drawn out of his flesh.
 
-He rose into the air, lifted by raw force, cloak snapping in the turbulent field around him. Lightning-like arcs of compressed mana danced across his arms and shoulders.
+Then he screamed. It was not a shout of triumph this time, and there were no words left in it.
 
-He threw his head back and laughed again.
+Beside Valen, Amber had lowered her saber. She had stopped looking at the man. Instead, she was looking at the clouds.
 
-"Do you see?" he yelled at the cracked sky. "Do you see, all of you who doubted? I stand at your level now! No, beyond!"
-
-His gaze swept downward over the battlefield.
-
-Adventurers. Academy instructors. High-ranked fighters. Each one carried a core, refined over years of cultivation.
-
-He wanted them.
-
-"If I take your crystals," he muttered, more to himself than to any audience, "if I pack your lives into my core, this power will not slip away. I will not crack. I will not fall."
-
-He raised a hand, forming a spear of condensed, refined Chaos-tinged mana, aimed at one of the forward commanders.
-
-The ground interrupted him.
-
-The earth shuddered in a new rhythm, different from the tremors of combat. A deep, resonant pulse rose from far beneath Dawn Forest, old and slow.
-
-Cracks that had already been torn open by the ritual widened.
-
-From those depths, a chill rose.
-
-Death.
-
-Thick, murky death aura poured from the widening fissures, rolling out across the battlefield like a black fog that did not obscure sight but chilled souls. The temperature dropped. Breath misted in the air despite the season.
-
-The weather turned.
-
-Clouds already heavy with invasion's pressure darkened further, thickening into a dense ceiling that choked off daylight. What little light remained dimmed until the world resembled late dusk instead of day.
-
-All across the field, fighters paused.
-
-Some shivered.
-
-Aelindra's forest spirits slowed, green eyes narrowing as they felt the new presence rising from the depths. Adventurers shifted stances unconsciously, as if their souls could slip out any moment.
-
-On the slope where Valen and Amber stood, even the Blights hesitated, some snarling uncertainly, instincts clashing between demonic command and self-preservation.
-
-From the largest crack near the ritual's core, something vast began to climb.
-
-Bone.
-
-A spectral skeletal hand, large enough to wrap around a house, emerged from the depths as if pushing through thick water. Its bones were translucent and pale, edges blurred like mist. Death aura clung to it in thick, dripping coils.
-
-It rose, fingers spread.
-
-Then it closed around the newly advanced Rank 7.
-
-The man jerked as the hand's grip locked around his aura rather than his flesh. The spectral fingers sank into his soul-light, not his skin.
-
-He snarled.
-
-"You dare—"
-
-He flared his newfound power.
-
-Mana exploded outward from his core in a violent pulse. The spectral hand shuddered. One of its finger-bones fractured under the strain, shards of ghostly matter flaking away.
-
-With a roar, he tore one arm free, then the other.
-
-"Know your place," he spat, and hurled a spear of compressed, refined energy downward. It burned through the spectral wrist, severing the hand from whatever lay below.
-
-The detached limb dissolved into drifting motes of dark light.
-
-On the ground, reactions were immediate.
-
-"What now?" someone shouted near the guild lines.
-
-"A lich?" another voice whispered, horrified. "There is a lich under the forest?"
-
-Instructor Aelindra's face had gone very still.
-
-"A sealed one," she said under her breath. "Or it would not bother with a single soul."
-
-Her forest spirits raised their arms defensively as more cracks opened, death aura rising in choking waves.
-
-Valen watched the spectral hand shatter from his position on the slope.
-
-Not a full attack. A test.
-
-The thing below is chained, he thought. But not sleeping.
-
-Before the Rank 7 could reclaim his earlier triumph, more hands emerged.
-
-A second skeletal hand pushed up from another fissure, this one thinner but with longer fingers. A third followed from yet another crack, then a fourth. Each bore the same ghostly bone, the same clinging death aura.
-
-They did not reach for anyone else.
-
-All four grasped for the man who had just broken one.
-
-He blasted two apart. The third reached through his defenses and closed around his chest. The fourth brushed his head, and for a heartbeat, his eyes rolled back as if something was tugging at the very core of him.
-
-His body arched.
-
-His soul-light flickered, half-drawn from his flesh.
-
-He screamed, not in triumph this time, but in a raw, dragged-out sound that had little of language left.
-
-Then the sky changed.
-
-The dim dusk overhead shifted from miserable grey to a deep, suffused orange, as if some enormous lantern had been lit above the clouds.
+A moment ago, they had been a miserable gray. Now they were turning orange, deeper and deeper, as if somebody had lit an enormous lantern above them.

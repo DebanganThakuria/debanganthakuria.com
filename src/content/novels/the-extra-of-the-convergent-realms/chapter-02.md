@@ -5,176 +5,166 @@ chapterTitle: "The Loophole"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-Valen sprang from his bed, barely able to contain his excitement. His heart hammered as the full implications of what Iris had revealed settled into his mind.
+Valen was too excited to stay in bed. Pacing around the room, he went through the whole idea once more.
 
-This is a significant discovery. The loophole should work.
+*It should work,* he concluded. *It really should work.*
 
-Noble families like the Ashfords didn't just have wealth and political connections; they had access to resources that could fundamentally alter a person's destiny. The Origin Core Potion he'd consumed wasn't some standard concoction available at market stalls. It was a masterwork creation, brewed using materials that cost more than most commoners earned in a lifetime.
+Being born into a noble family like the Ashfords brought more than wealth and connections. It also gave a person access to resources that could change their destiny. The Origin Core Potion that Valen had drunk that afternoon was not the kind sold at market stalls. Its ingredients alone cost more than most commoners earned in their whole lives.
 
-The most valuable component was the Core Crystal: a physical crystallization of a Mana Core that formed after death. When Spirit Beasts, Mages, or Warriors died, their accumulated magical power condensed into these precious gems, each one containing traces of the deceased's abilities and knowledge. These crystals were among the most sought-after resources in the entire world, forming the foundation of the magical economy.
+The most expensive ingredient was the Core Crystal. When a Spirit Beast, a Mage or a Warrior dies, the Mana Core left behind hardens into a crystal, which still holds traces of the owner's abilities. These crystals are among the most sought-after resources in the world, and the whole magical economy depends on them.
 
-The truly exceptional potions, like the one Valen had consumed, granted newly awakened mages an innate ability derived directly from the Spirit Beast whose Core Crystal had been used in the brewing process.
+A truly good potion, like the one Valen had, also gives the new mage an innate ability. It comes directly from the Spirit Beast whose Core Crystal was used in the brewing.
 
-Valen had specifically requested a potion containing the Mana Sharing ability, following the subtle guidance Iris had planted in his dreams over the years. This was a crucial part of the strategy to exploit the loophole.
+Valen had asked for the potion with the Mana Sharing ability. At that time, he believed it was his own idea.
 
-The mechanics of Mana Sharing were straightforward enough. The caster could open a spirit channel with a target and send or receive mana with the target's permission. It is generally considered a support ability without much individual power.
+There was nothing complicated about Mana Sharing. The caster opened a spirit channel to somebody, and if they allowed it, he could send them mana or receive mana from them. Since it did not do much by itself, it was considered a support ability.
 
-But to establish the loophole, Valen required another ability, one called Mana Boost.
+For the loophole, Valen needed one more ability, which was called Mana Boost. It also opened a spirit channel between the caster and the target. But as long as that channel stayed open, the caster's own mana stopped regenerating, while the target's mana regenerated two to three times faster.
 
-The Mana Boost ability, like Mana Sharing, created a spirit channel between caster and target. The difference lay in how mana flowed through that channel. When casting Mana Boost, the caster's mana regeneration speed dropped to zero while the channel remained active. Simultaneously, the target's mana regeneration increased by two to three times their baseline.
+Both spells consumed mana the entire time. In the end, the target gained about as much mana as the caster had spent. So it was a useful way to move mana around in a battle, but nobody had ever gotten rich from it.
 
-In both abilities, maintaining the spell consumed mana continuously. The target ultimately received approximately the same amount of mana the caster expended: a zero-sum transaction that made it useful for tactical redistribution but hardly revolutionary.
+The trick was in the channel.
 
-However, the devil lay in the details.
+There are three types of channels that can be opened between two mages. The first is the physical channel. It is the crudest one, as it needs direct contact and can only carry a small amount of mana in one direction. The second is the spirit channel, which works at a distance and wastes less mana, but is also a one-way road. Only the third one, the soul channel, lets mana flow in both directions at the same time.
 
-The requirement for both Mana Sharing and Mana Boost, along with similar abilities in their category, mentioned establishing a spirit channel. But there were actually three types of channels that could be opened between two mages: physical channels, spirit channels, and soul channels.
+Valen was hardly the first person to notice this. Many mages had thought of it over the centuries, and scholars had debated it in the halls of the Academy. But they had always come to the same conclusion, which was that it was far too dangerous to try.
 
-Physical channels were the crudest form, requiring direct contact and allowing only limited, unidirectional mana transfer. Spirit channels operated at range and with greater efficiency, but remained fundamentally unidirectional: mana could flow one way at a time.
+To open a soul channel, a mage had to lower every defense of his mind. After that, the two souls could touch each other and mix. If they mixed out of control, both people would be destroyed. Their minds would break apart, and their bodies would turn into raving monsters.
 
-Only soul channels could be truly bidirectional, allowing simultaneous mana flow in both directions.
+Hence, the soul channel was the greatest taboo in the magical world. Even talking about it in polite company was considered offensive. Practicing it was punished by death in most civilized nations.
 
-This wasn't hidden knowledge. Other mages had certainly thought of this exploit over the centuries. The theoretical possibility had been discussed in texts, debated in Academy halls, and dismissed as impossibly dangerous.
+But Iris had found a way around the problem, one that no ordinary Mage could have copied. For that, they needed a Soul Crystal.
 
-Because opening a soul channel required lowering every defensive barrier of consciousness. It created a direct pathway between two souls, allowing them to touch, intermingle, and merge. If both consciousnesses merged uncontrollably, both individuals would be destroyed, their personalities fragmenting into incoherent chaos, their bodies transforming into mindless, raving monsters driven only by corrupted instinct.
+A Soul Crystal is a special kind of Core Crystal. Besides the power of its dead owner, it also holds a part of their mind and soul. It only forms when the owner had tremendous willpower and died with some powerful, unfulfilled desire.
 
-Therefore, voluntary soul channels were the greatest taboo in the magical world. Even mentioning the technique in polite company was considered deeply offensive, and practicing it was grounds for execution in most civilized nations.
+"I know where we can get one," said Iris cheerfully. "The young guard who usually takes the night shift in the armory got a Soul Crystal during the recent goblin hunt. It contains the Mana Boost ability. I overheard him bragging about it to his friends yesterday evening. We should be able to buy it from him."
 
-But Iris had discovered a way around it: a method that required capabilities no ordinary Mage possessed.
+Valen was doubtful. "Will he really sell it for gold? Mages and Warriors only trade those for other Core Crystals or magical resources."
 
-The key lay in Soul Crystals, specialized variants of Core Crystals that contained not just magical residue but fragments of the original owner's consciousness and soul. These formed only when the deceased had possessed tremendous willpower and died with powerful, unfulfilled desires binding their consciousness to their Core.
+"Typically, yes. However, I also overheard that his younger sister is getting married next month. He urgently needs gold for the ceremony and her dowry. Your savings should be sufficient, Master."
 
-Iris's cheerful voice chimed in his mind. "I know where we can obtain one. The young guard who usually takes the night shift in the armory acquired a Soul Crystal during the recent hunting expedition to eliminate goblins. It contains the Mana Boost ability. I overheard him bragging about it to his friends yesterday evening. We should be able to purchase it from him."
+"You overhear an awful lot of things," said Valen.
 
-Valen thought pragmatically. "Buy a Soul Crystal? Mages and Warriors don't sell those for gold. They trade them for other Core Crystals or magical resources."
+"Hehe. It is a maid's duty to anticipate her Master's needs."
 
-"Typically, yes," Iris agreed, her chibi avatar bobbing knowingly in his peripheral vision. "However, I also overheard that his younger sister is getting married next month. He needs substantial gold urgently to help pay for the ceremony and her dowry. Your savings should be sufficient."
-
-"You overhear an awful lot of things," Valen observed dryly.
-
-"Hehe. It's a maid's duty to anticipate and fulfill the Master's needs," she replied with obvious satisfaction.
-
-"You're really committing to this roleplay, aren't you?"
+"You are really committing to this roleplay, aren't you?"
 
 "When in Rome, Master."
 
-Thirty minutes later, Valen returned to his room clutching his prize: a Soul Crystal that looked like a small marble crafted from dark, smoky glass. The surface felt impossibly smooth beneath his fingers, almost liquid despite its solid state. Faint shadows swirled in its depths, like smoke trapped in amber.
+---
 
-So this is what a fragment of a soul looks like, he marveled, turning it in the moonlight. The novel mentioned these but never described them properly. It's beautiful in a disturbing way.
+Thirty minutes later, Valen was back in his room with a Soul Crystal in his hand. The guard had been so happy with the price that he thanked him four times.
 
-He settled cross-legged on his bed, cradling the crystal carefully in both palms.
+The crystal looked like a small marble made of dark, smoky glass, so smooth that it almost felt wet. When Valen turned it in the moonlight, he could see faint shadows drifting around inside it.
 
-"Are you absolutely certain about your calculations?" Valen asked, unable to hide the tremor in his voice. "If something goes wrong during this process, my consciousness could be corrupted. I could turn into a mindless monster."
+*So this is what a piece of a soul looks like,* he thought. *The novel mentioned them all the time, but it never described them properly. It is beautiful, in a disturbing sort of way.*
 
-"One hundred percent confident," Iris replied with unwavering certainty. "I have modeled every possible variable and outcome over the past several years. The success probability is effectively certain, given my capabilities."
+Sitting down cross-legged on his bed, he held the crystal in both hands.
 
-Valen took a deep breath, steeling himself. "Then let's begin."
+"Are you absolutely sure about your calculations?" he asked in a slightly shaky voice. "If something goes wrong, I could turn into a mindless monster."
 
-He cupped his hands around the Soul Crystal, forming a sealed chamber with no gaps for energy to escape. The technique he was about to attempt was the exact opposite of standard Soul Crystal taming procedures.
+"I am one hundred percent sure," Iris replied without hesitation. "I have been working on this for several years, Master, and I have checked every possible outcome. We will succeed."
 
-Normally, Mages maintained rigid mental barriers and then forcefully invaded the consciousness trapped within the crystal. Through sheer willpower and soul strength, they would either tame the foreign soul into cooperation or crush it into submission. This created a strong spirit channel between Mage and crystal, allowing the Mage to access the Soul Crystal's abilities like commanding a tamed beast: powerful but separated, always at arm's length.
+Valen took a deep breath. "All right. Let's begin."
 
-Soul Crystals were incredibly valuable precisely because of this property. Even mediocre Mages could dramatically increase their combat capabilities by wielding the skills of captured souls. A fire Mage could suddenly command ice magic through a tamed crystal. A warrior could cast spells, surprising and overpowering opponents who'd prepared for pure physical combat.
+He cupped his hands around the crystal, so that no energy could escape through the gaps. What he was about to do was the exact opposite of how a Soul Crystal was supposed to be tamed.
 
-But the process was dangerous. The battle of consciousness could leave permanent spiritual damage: fractures in the soul that never fully healed, leaving the mage weakened or unstable.
+Normally, a Mage keeps his mental barriers up while he forces his way into the crystal. There he fights the soul trapped inside, and either tames it or crushes it into submission. This creates a strong spirit channel, so the Mage can use the abilities of the crystal like he would command a tamed beast. The beast obeys him, but it always stays at arm's length.
 
-What Valen was attempting was far more perilous than the standard method. Instead of maintaining his defenses and invading the crystal, he was deliberately lowering all his barriers and inviting the trapped soul directly into his consciousness.
+That is why Soul Crystals are so valuable. With one of them, a fire Mage could suddenly use ice magic. A Warrior could cast a spell in the middle of a sword fight, and his opponent would never see it coming.
 
-This would create the strongest possible connection between two souls: a soul channel, providing perfect unity that would allow him to control the Soul Crystal as naturally as his own organs. The crystal would become a true extension of himself, responding to his will without the friction and resistance of normal taming.
+But taming was dangerous, too. A battle between two minds could leave wounds on the soul that never fully healed.
 
-If he failed, the goblin's consciousness would overwhelm him entirely, and Valentine Ashford would cease to exist.
+What Valen was attempting was far worse. Instead of attacking the soul in the crystal, he was going to lower all his barriers and invite it in.
 
-Inside the Soul Crystal, an undead consciousness stirred.
+If it worked, he would have a soul channel, which was the strongest connection possible between two souls. He could then use the crystal as naturally as his own hands. If it failed, the goblin would take over his mind, and Valentine Ashford would no longer exist.
 
-The goblin had been old even before his death: the chieftain of a modest tribe that had scraped out survival in the contested borderlands between human and monster territories. His wrinkled face and scarred body had told the story of a long life filled with violence and cunning.
+It was better not to think about that for too long. Valen closed his eyes and lowered his barriers.
 
-Death had stripped away many of his memories. The faces of his offspring had faded into formless shadows. The taste of his favorite foods had vanished like morning mist. The sound of his mate's voice had become silence.
+---
 
-But his essential nature remained intact: the cruel intelligence, the predatory instinct, the burning desire for survival at any cost.
+Inside the Soul Crystal, the old goblin woke up.
 
-When the barrier between the crystal and the outside consciousness suddenly dropped, invitation flowing inward like an open door, the old goblin's spirit responded with savage glee.
+He had already been old when he died. For many years, he had been the chieftain of a small tribe in the borderlands between the humans and the monsters. It was a hard place, where he had survived for so long only because he was more cunning and more cruel than the others.
 
-Foolish human, he thought with vicious satisfaction. Inviting me in willingly. Your body will be mine. Your life will be mine.
+Death had taken away most of his memories. He could no longer recall the faces of his children, or the taste of his favorite food. Even the voice of his mate was gone. But he still had his cunning, and he still wanted to live.
 
-True, the resulting entity would be corrupted, a monster with fragmented memories and destructive urges. True, he would likely retain only partial coherence, more beast than goblin or human. But he would live again, and that was everything.
+When the barrier around him suddenly dropped, he could not believe his luck. The door was wide open, and on the other side of it was a human.
 
-The goblin's consciousness surged through the connection like a flood through a broken dam, pouring into the human's mindscape with overwhelming force.
+*Foolish human,* he thought with glee. *You have invited me in yourself. Your body will be mine. Your life will be mine.*
 
-He found himself standing in a vast, empty space.
+He knew that it would not be a perfect life. The body would be corrupted, and he would be more of a beast than a goblin. But he would be alive again, which was all that mattered to him.
 
-The ground beneath his feet looked metallic and glassy, reflecting distorted images of himself like a dark mirror. Strange glowing symbols flowed across the surface in mysterious patterns: geometric shapes and mathematical formulae that hurt to observe directly. Above, the sky churned with similar incomprehensible data, forming constellations of pure information.
+So he rushed through the opening with everything he had, and arrived in a vast, empty space.
 
-The wrongness of this place made his spiritual form recoil instinctively. This wasn't how a human mind was supposed to look. Where were the memories? Where were the emotions? Where was the vulnerable core he needed to consume?
+The ground under his feet looked like metal and glass, clear enough to show him his own reflection. Strange glowing symbols were flowing across it, along with shapes and numbers that hurt his eyes. The sky was full of them as well.
 
-Then the floor rippled like water, and something rose from its surface.
+The goblin shuddered. Although he had never been inside a human mind before, he was sure that it was not supposed to look like this. Where were the memories and the feelings? Where was the soft core that he had come to eat?
 
-A metallic octopus emerged, its form composed of the same glassy material as the ground. Its tentacles moved with mechanical precision, and its eyes glowed with cold blue light, utterly devoid of fear, anger, or any recognizable emotion.
+Then the floor rippled like water, and something rose out of it.
 
-"Found you," the goblin snarled, recognizing this construct as the human's attempt at defense.
+It was an octopus made of the same glassy metal as the ground. Its tentacles moved with perfect precision, and its eyes glowed with a cold blue light. There was no fear in them, and no anger either.
 
-He immediately began his assault, firing his Air Bullet ability from his spiritual form: compressed spheres of raw magical energy that had taken decades to master in life. Simultaneously, he exerted his soul pressure, the weight of his consciousness bearing down on the construct like a physical force.
+"Found you," snarled the goblin, who assumed it was the human's defense.
 
-The octopus simply watched with those indifferent, machine-like eyes as the attacks struck its body. Slowly, methodically, pieces of its form cracked and shattered, breaking into metallic cubes that scattered across the glassy ground.
+He attacked at once with his Air Bullets, which had taken him decades to master when he was alive. At the same time, he pressed down on the creature with the full weight of his soul.
 
-Victory!
+The octopus just watched him. Slowly, it began to crack under the attack, until it broke into small metal cubes that scattered across the floor.
 
-The goblin spirit sprinted toward where he sensed the human's mana core, the true seat of consciousness and identity. Consume that, and the body would be his.
+*Victory!*
 
-But before he'd taken three steps, another metallic octopus rose from the floor directly in his path.
+Sensing the human's mana core in the distance, the goblin ran towards it. Once he ate it, the body would be his.
 
-The goblin hesitated, doubt creeping into his spiritual form like ice water in his veins. But he'd committed too far to retreat now. He attacked again, pouring more of his limited remaining strength into destroying this second defender.
+But before he had taken three steps, another octopus rose from the floor in front of him.
 
-Just as the octopus began to crumble, a third one emerged.
+The goblin hesitated. But as it was too late to go back now, he attacked again, spending even more of his strength on the second one. It had just started to crumble when a third one came up.
 
-Then a fourth.
+After that came a fourth, and a fifth.
 
-Then a fifth.
+Soon they were everywhere. They rose from the floor as far as he could see, hundreds of them, all exactly the same. All of them watched him with the same blue eyes.
 
-Suddenly, his entire field of vision filled with identical constructs, their glowing blue eyes all fixed on him with that same terrible, mechanical indifference. They rose like a tide, an endless army of defenders that required no fear, no exhaustion, no morale.
+The goblin screamed as dozens of tentacles wrapped around him. One of the octopuses opened something that might have been a mouth. It ate him slowly and very neatly, until nothing was left.
 
-The goblin's dying scream echoed through the artificial mindscape as dozens of tentacles wrapped around his spiritual form. One of the octopuses opened what might have been a mouth, and the goblin's consciousness (memories, personality, essence) was methodically consumed and processed.
+---
 
-"The goblin soul has been consumed successfully," Iris announced with professional satisfaction. "I am now taking direct control of the Soul Crystal."
+"The goblin soul has been consumed successfully," Iris announced, sounding pleased with herself. "I am now taking direct control of the Soul Crystal."
 
-The moment the invading consciousness was eliminated, the soul channel between Valen and the crystal transformed. What had been a contested, chaotic connection became smooth and perfect, like replacing a frayed rope with a fiber optic cable.
+Valen felt the change immediately. Until now, the channel had been shaking like a rope with somebody pulling at the other end. Now it became calm and clear, and the crystal in his hands felt like another part of his body. He could feel the mana core inside it, and even use the goblin's abilities as if they were his own.
 
-The Soul Crystal became an extension of his body, as natural and responsive as his own limbs. He could access the mana core within it, use the goblin's innate abilities as if they were his own.
+In fact, the one who controlled the crystal was Iris, and not Valen. With her blue-eyed octopus, she had moved into the goblin's place through the soul channel. A normal mage did not have anybody like her, which was why the trick had never worked for them.
 
-But crucially, he wasn't the one controlling it directly. The blue-eyed octopus construct, Iris's direct interface within his soul, had seized complete dominion over the crystal through the soul channel.
+"Excellent work," said Valen, who was very relieved. "We did it."
 
-"Excellent work," Valen breathed, satisfaction flooding through him. "We've succeeded."
+"Let us test it, Master! I will cast Mana Boost from the goblin's mana core and target you with it. At the same time, please use your Mana Sharing through the soul channel."
 
-"Let us test the system, Master," Iris chimed, her voice carrying barely contained excitement. "I am now casting Mana Boost using the goblin's mana core as the source, targeting you. Simultaneously, you should activate Mana Sharing through the soul channel."
+The Soul Crystal began to glow with a dark, murky blue light.
 
-The Soul Crystal in Valen's palm began to glow with a dark, murky blue light.
+Valen could always feel the mana around him, like a light breeze on his skin. Now it suddenly turned into a waterfall. It poured into his body from every direction, until he almost forgot what he was supposed to do.
 
-Immediately, Valen felt his mana sensitivity sharpen dramatically. The ambient magical energy that normally flowed around him like a gentle breeze suddenly became a raging waterfall, pouring into his body through every spiritual pore.
+*This is incredible,* he thought. *It feels like breathing again after holding my breath for too long.*
 
-This sensation, it's incredible, he thought, marveling at the rush of power. Like suddenly being able to breathe after holding your breath for too long.
+Activating Mana Sharing, he sent his mana through the soul channel to the crystal, which gave Iris the fuel to keep Mana Boost running. Mana Boost then made his own mana recover faster, so that he had even more to send. The loop closed and kept going by itself. Both of them now had more mana than when they started.
 
-His own mana flowed through the soul channel to the crystal as he activated his Mana Sharing ability, providing the fuel to maintain the Mana Boost effect.
+"I am recording the results," said Iris. "Because of the soul channel, almost nothing is lost on the way. Your mana regeneration is up to thirty-one times the normal rate, Master."
 
-But that same channel was targeting him, dramatically boosting his regeneration rate.
+"Thirty-one times?" Valen could not believe it. "Are you sure you don't mean thirty-one percent?"
 
-The loop completed itself perfectly. It wasn't a zero-sum game anymore. Both Valen and the Soul Crystal had more mana than when they started, creating a self-perpetuating cycle that defied the normal limitations of magical abilities.
+"I am sure. At your current level, you should never run out of mana in any realistic fight. As we are linking the two spells together, I would like to call it Mana Link."
 
-"Recording metrics," Iris announced, her analytical processes working at full capacity. "Due to the perfect soul channel between your core and the crystal, the efficiency is exceptional. I am detecting mana regeneration boosts up to thirty-one times your baseline rate."
+"Mana Link. I like it."
 
-"Thirty-one times?" Valen repeated in disbelief. "Not thirty-one percent?"
+Valen could not stop grinning. *With this, I can go anywhere. If I make a mistake in some dangerous ruin, I will still have enough mana to escape. If a fight drags on, I will outlast the other person. And I can practice any complicated spell for as long as I want.*
 
-"Correct. At your current mana levels, you are regenerating magical energy thirty-one times faster than normal. You should effectively never run out of mana in any realistic combat scenario."
+In his mind, he was already making a list of the places he wanted to visit. Most of them had only been mentioned in the novel once.
 
-Valen felt a grin spreading across his face, wider than he could remember smiling in years. With this, I could explore anywhere. Dangerous ruins? I can afford to make mistakes and still have enough mana to escape. Extended battles? I'll outlast anyone. Complex magic that requires sustained casting? No problem.
+Looking down at the crystal in his hand, he remembered something. "But the light is a problem. Anybody who sees it will know that I am casting something. And other Mages can sense active magic. Even if I hide the crystal, they will notice the Mana Boost."
 
-The possibilities unfolded in his mind like a map of infinite roads, each one leading to places the novel had never described, experiences the original Valentine Ashford would never have known.
+"There is a solution for that as well," said Iris. "There are craftsmen who make protective shells for Soul Crystals. The shell hides the light and suppresses the mana fluctuations completely. Most Mages who own a Soul Crystal use one, as they do not want others to know what kind of crystal they have."
 
-He looked down at the glowing crystal in his hand. "The luminescence is a problem, though. Anyone who sees this will immediately know I'm actively casting. And other Mages can sense active magic; they'll detect the Mana Boost effect even if they can't see the crystal itself."
+"That's perfect. We can go and find a craftsman tomorrow morning." Then Valen grimaced. "Ah, but I don't have any gold left. I spent all of it on the crystal."
 
-"We have a solution for that as well," Iris assured him. "Specialized craftsmen create protective shells for Soul Crystals that completely suppress mana fluctuations and prevent visual detection. Most Mages who use Soul Crystals employ such shells, both to hide what type of crystal they possess and to conceal when they're drawing upon its power."
+"You can ask Head Maid Beatrice tomorrow, Master. Before your mother left for the border, I overheard her talking to Beatrice. She told her to take care of all your needs, and to give you a reasonable amount of gold whenever you had to buy something."
 
-"Perfect. We can visit a craftsman tomorrow morning to commission one." Valen paused, then grimaced. "Ah, but I don't have any gold left. I spent everything on the crystal."
+"You really do overhear a lot of things," said Valen again, fondly this time.
 
-"You can request funds from Head Maid Beatrice tomorrow," Iris suggested smoothly. "Before your mother departed for the border, I overheard her specifically instructing Beatrice to ensure all your needs were met and to provide you with reasonable amounts of gold for necessary expenses."
-
-"You overhear a lot of things," Valen observed again, though his tone was affectionate rather than accusatory.
-
-Iris's chibi avatar gave him the cutest smile, her eyes sparkling with satisfaction at a job well done.
+Iris gave him the cutest smile she had.

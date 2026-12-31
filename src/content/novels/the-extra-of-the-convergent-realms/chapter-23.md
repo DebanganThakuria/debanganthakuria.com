@@ -5,238 +5,188 @@ chapterTitle: "Lowlands and Whispers"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-"Did you sleep well last night?" Valen asked as they walked through the lowlands, tall grasses brushing their boots, damp mud clinging to every step.
+"Did you sleep well last night?" asked Valen.
 
-The summer sun beat down from a cloudless sky, heat pressing against cloak and leather. Humidity from the nearby marsh hung in the air, thick and faintly sour. In the distance, insects droned in as a continuous, needling chorus.
+They were walking through the lowlands to the east of the outpost. The morning mist was long gone, and the summer sun burned down from a cloudless sky. The tall grass brushed against their boots, which had to be pulled out of the damp mud with every step. It was hot, and the air still smelled sour because of the marsh. Insects were droning everywhere.
 
-Amber had a rare, relaxed smile on her face as she watched the trio ahead of them (Raylan, Elara, and Marcus) engaged with a cloud of large, buzzing shapes. Giant insects, each the length of a forearm, wheeled and dipped above the grass, their wings a blur.
+Amber had a relaxed smile on her face, which was a rare sight. She was watching Raylan, Elara and Marcus, who were a short way ahead and busy with a swarm of giant insects. Each of these was as long as a forearm. Circling above the grass, they dived down whenever they saw a chance.
 
-"I did," she answered, turning to glance at Valen. The uncertainty that had lingered in her eyes since the swamp incident had subsided, leaving only a faint edge. "But it seems you have lost yours. Do you dislike the idea of adventuring with those three so much?"
+"I did," said Amber, turning to look at him. Most of yesterday's worry was gone from her face. "But it seems that you did not. Do you dislike it so much to travel with those three?"
 
-If the full truth were shared, you would not want to walk beside them either.
+*If you knew what I know, you would not want to walk next to them either,* thought Valen.
 
-"We have to be very careful," Valen said, holding her gaze. "Stay close to me."
+"We have to be very careful," he said. "Please stay close to me."
 
-A shrill shout split the air.
+At that moment, they heard a shrill scream.
 
-"Kya! Do not look!"
+"Kya! Don't look! Nobody look!"
 
-Elara's voice cracked. One of the insects had spat an acidic glob from above. The sizzling liquid had struck her blouse, fabric hissing and dissolving in a jagged oval that exposed far more skin than she would ever tolerate on purpose. She clamped an arm across her chest, cheeks reddening.
+It was Elara. One of the insects had spat a blob of acid at her from above, which had burned a large hole into her blouse. She was holding the cloth together with both arms, her face as red as a tomato. Raylan and Marcus had turned their backs to her at once, which was very polite of them, but the insects were still there.
 
-So this is what protagonists must deal with. Perils at every angle, including wardrobe malfunctions.
+*So the hero's party even has to fight against wardrobe malfunctions,* thought Valen, turning around as well.
 
-"I am coming!" Amber broke into a run, irritation forgotten as she raced toward Elara.
+"I'm coming!" shouted Amber and ran off to help her.
 
-"Wait, do not rush off. I meant stay close to me, not close with them," Valen muttered, but he was already moving after her, boots splashing through a shallow patch of muddy water.
+"Wait! I meant that you should stay close to me, not to them!" Valen called after her. Either she did not hear him, or she pretended not to. So he ran after her through a puddle.
 
-By the time he reached them, the last of the giant insects lay scattered across the grass, bodies twisted, wings still twitching. Acid had pitted the ground wherever it landed, burning black scars into the soil.
+By the time he got there, the last of the insects was lying in the grass with its wings still twitching. The ground was full of small black holes where the acid had landed. Amber had already put her spare cloak around Elara's shoulders, and nobody said anything more about it.
 
-They continued east after regrouping, the terrain gently rising and falling beneath their feet. The lowlands gradually gave way to small hills packed with tall trees: broad trunks and dense canopies that filtered the sunlight into shifting bands of green and gold.
+After that, they continued to the east. The lowlands slowly turned into small hills with tall trees on them, and in the shade, the walk became much more pleasant. Amber took a small notebook out of her pocket. Its pages were full of neat handwriting and little maps.
 
-Amber pulled out a small, pocket-sized notebook, pages already filled with neat writing and simple maps. "There are some abandoned camps around these hilltops," she said, flipping to a marked page. "Someone reported seeing Blight traces in their vicinity."
+"There are some abandoned camps on these hilltops," she said, turning to a page that she had marked. "Somebody reported traces of Blight around there."
 
-Efficient. She has already collected and organized field reports.
+Looking over her shoulder, Valen saw that she had already collected and sorted all the reports about this area. He was impressed. Most young mages would have just walked into the forest with a lot of confidence.
 
-Valen's attention lingered briefly on the notebook. Amber's careful preparation contrasted sharply with the chaotic enthusiasm of most young mages.
+They found one of the old camps when the sun was already high. There was a ring of blackened stones, a few rotten stakes, and some rectangles in the grass where the tents had been. After lighting a new fire, they sat down on the logs around it, and Valen did the cooking.
 
-They found one of the old camps as the sun climbed higher: a ring of blackened stones where a firepit had once burned, a few half-rotten stakes, the faint rectangular shadow in the grass where tents had once stood. The air smelled of old smoke, damp earth, and faint rot from the nearby marsh.
+Besides the bear paw that Amber had carried all the way from the forest, there were some legs of giant toads and a few rock crabs that they had caught in the grass that morning. He put everything on skewers and turned them slowly over the fire. In his backpack, he had salt, dried herbs, a jar of coarse pepper, and a packet of ground spice that made one's nose tingle. It would have been enough for a small army. Soon, the fat was dripping into the flames, and it smelled so good that they forgot about the swamp.
 
-They sat on logs around a freshly kindled fire. Valen handled the cooking with crisp efficiency, skewering the bear paw they had carried, along with the legs of giant toads and a few rock crabs they had collected in the grasslands earlier.
+With Iris's help, it would have been faster. But he would have had to explain where the extra hands came from.
 
-Oil hissed as fat dripped into the flames. The savory smell of roasting meat slowly smothered the swamp stink clinging to their cloaks.
+There were no really dangerous monsters around Worm Outpost. With so many parties coming through here, anything strong had been killed long ago, and everything else had learned to stay away. Apparently, that did not count for Raylan's group. In a single morning, they had already been attacked twice, first by the giant insects and then by a pack of lean beasts with horns that had been waiting in the bushes. Neither of them was a real problem, and by now, they had a nice little pouch of Core Crystals to show for it. Amber and Valen had mostly watched, helping out with a barrier or a spell now and then.
 
-He had packed enough condiments to feed a small squad for days: salt, dried herbs, a jar of coarse pepper, a small packet of ground spice that stung the nose pleasantly.
+Finally, the meat was crisp on the outside and tender on the inside, and everybody got a plate.
 
-If Iris's constructs could have helped, Valen reflected. Unfortunately, the risk of exposing them was not worth it.
+"This is very good. Thank you," said Elara.
 
-In the lands surrounding the Worm Outpost, no truly powerful monsters remained. Adventuring parties crossed these areas regularly; anything too dangerous had long since been eradicated, and the rest had learned to keep their distance.
+"Should we split up, so that we can cover more ground?" asked Amber. She was studying her notebook while chewing and said it as if the idea had only just come to her.
 
-But predictably, whenever Raylan's trio walked, trouble sprouted like mushrooms after rain.
+*Well done, Amber,* thought Valen, giving her a thumbs-up in his mind.
 
-They had already fought twice before the campfire: first the giant insects, then a pack of lean, horned beasts that had tried to ambush them from the undergrowth. Nothing too threatening at this level, but persistent.
+Elara hesitated. "Blight can be very dangerous," she said. "And we are only at Rank 1."
 
-They had also gathered a respectable pouch of Core Crystals along the way.
+*That is not quite true,* thought Valen and took another bite of his crab. Raylan had broken through to Rank 2 last night. He had kept it to himself, but a breakthrough disturbed the mana so much that Iris had noticed it through two walls.
 
-Amber and Valen had simply watched and offered support from the edges: occasional barriers, a precise spell or two, and quiet observation.
+"I think that we can handle an ordinary Blight, as long as it is below Rank 4," said Raylan. His voice was quiet, but he sounded quite sure about it.
 
-By the time lunch finished cooking, the meat was crisp at the edges and tender within. They all gathered around the fire, bowls and wooden plates in hand.
+Marcus swallowed his food first. "And I have perfected my Double Slash," he said with a proud grin. "It is engraved in my core now."
 
-"Should we split up to cover more ground?" Amber asked, looking up from her notebook as she chewed. Her tone was casual, but there was a glint of calculation in her eyes.
+*He is catching up as well,* thought Valen. That was how it worked in the novel, too. When the hero became stronger, he never left his friends behind.
 
-Valen gave her a small, invisible thumbs-up in his mind.
+"All right," said Amber. "Then you three take the southern camps, and we will take the northern ones. Let's meet back here before dark." She tore a page out of her notebook and gave it to Raylan. "These are the places that somebody has confirmed. We will set up our own camp here and use it as our base."
 
-Elara hesitated. "Blight can be very dangerous," she said. "We are only Rank 1."
+After lunch, they packed up their things and checked their weapons. The sun had passed its highest point by now.
 
-Not entirely accurate. Your main protagonist friend broke through last night.
+"Be safe," Amber told them.
 
-Valen calmly took another bite of crab. Nothing escapes Iris when it disturbs mana as loudly as a breakthrough.
+"And stay away from other adventurers, unless they are from a well-known guild," added Valen.
 
-"I think we can handle ordinary Blight below Rank 4," Raylan said, quiet but firm.
+"They already know that, old man," said Amber, pushing him gently towards the northern path. After a few steps, she smiled at him over her shoulder. "You don't have to thank me."
 
-Marcus swallowed, then added with a confident grin, "I have perfected my Double Slash. It has already engraved into my core."
+"It was you who invited them in the first place," said Valen, who had to smile as well.
 
-Good. When the main protagonist advances, nobody around him is left behind.
+"Hmph. I had to be friendly in front of the Watcher."
 
-"Very well," Amber said, her mind already dividing the map. "You three go toward the southern camps. We will investigate the northern ones. Let us meet back here before dark." She tore a page from her notebook, and handed it to Raylan. "These are the locations we confirmed earlier. We will set up our own camp here as a base."
+"Sigh. All nobles wear a mask," said Valen mildly.
 
-After lunch, they gathered their belongings and checked their equipment: belts fastened, pouches secured, blades sheathed, staves ready. The sun had passed its peak, shadows beginning to stretch longer from trees and rocks.
+"As if you were not one of them!"
 
-"Be safe," Amber said as they prepared to part.
+"Have you ever seen me with a mask? I am always sincere."
 
-"And stay away from other adventurers unless they are from renowned guilds," Valen added.
+"That is the last thing I will ever believe."
 
-"They already know that, old man," Amber said, giving him a gentle push in the direction of their northern route as the parties split.
+After crossing a shallow valley with low bushes and some boulders in it, they followed a deer path up the next hill. It was cooler here. The birds were singing, and a light wind carried the smell of resin and moss.
 
-She gave him a teasing smile over her shoulder. "No need to thank me."
+Now that Valen had sent out all four of Iris's spirits, one in each direction, it felt more like a hike than a mission. Near Raylan's group, he had not dared to do it, because the ghost in the Ghost Catcher would have noticed them. As a result, they had stumbled into one strange encounter after another.
 
-"It was you who insisted we travel together in the first place," Valen replied, matching her expression with a faint smile of his own.
+*Now it's almost safe,* he thought, stretching his arms over his head until his shoulders cracked.
 
-"Hmph. I had to appear cordial before the Watcher."
+---
 
-"Sigh. All nobles are merely masked men," Valen said mildly.
+On another hill, somebody was watching as the two groups went their separate ways.
 
-"As if you are not one of them."
+"Young Master Kale, I have found them," said the scout, who was hiding behind a thick tree trunk. "The three from this morning have left the princess and that Ashford. They are going south by themselves."
 
-"Where have you seen me wearing a mask? I am always genuine."
+"Hmph. So they still dare to walk around alone," said Kale Karst with a smile. The second level of the labyrinth could wait for a day. "Good. We will follow them."
 
-"That will be the last thing I believe."
+His people picked up their weapons, and one after another, they disappeared between the trees.
 
-They left the old camp behind and crossed a shallow valley mottled with low shrubs and scattered boulders. The air cooled slightly as they entered the shadow of the next hill, climbing along a faint game trail between roots and rocks.
+---
 
-With four Iris constructs roaming in each direction, this part of the expedition felt more like a leisurely hike than a serious mission. Birdsong filtered through the trees; insects chirped in the grass. A soft breeze carried the scent of resin and damp moss.
+Deep under the ground, in a narrow cave that smelled of stone dust, the gaunt leader from the swamp was kneeling on the cold rock.
 
-Previously, Valen had refrained from deploying them near Raylan's group. The ghost housed in Raylan's Ghost Catcher would have sensed them if they swarmed the area.
+In front of him stood another mage, who was covered in black from head to toe. He wore a mask without any features, which made it impossible to tell what he looked like or how old he was.
 
-As a result, one strange encounter after another had come knocking.
+"You let your mage die," said the masked man. His voice was hoarse and strange. Perhaps he was changing it on purpose. "Was my order not clear enough? I told you not to wander around during this time."
 
-Now, at last, it feels almost safe.
+The leader bowed his head even lower and began to explain. He did not get very far. Before he even saw the masked man move, a boot hit him in the chest. Although he was at Rank 4, he flew through the air like a doll, crashed into the wall and slid through the mud. It hurt terribly. But he got back up on one knee, because it would have been worse to stay down.
 
-He stretched his arms overhead, joints popping pleasantly.
+"Enough," said somebody else. It was a lazy voice from further back in the cave. "You will go and join the others at Point Two."
 
-Some distance away, on a different slope, a pair of eyes watched the trio.
+There was no anger in it at all. That was what frightened him the most.
 
-"Young Master Kale, I have spotted them," a scout said quietly from his vantage point behind a thick trunk. "The three from yesterday have separated from the princess and the other Ashford. They are heading south alone."
+"Yes," said the leader, bowing again. Then he stood up, held his ribs and limped away into one of the tunnels.
 
-"Hmph. Still daring to separate and walk on their own legs," Kale Karst snorted, lips curling in amusement. "Good. We will follow them."
+---
 
-His party shifted behind him, adjusting gear and checking weapons, before melting back into the trees.
+By late afternoon, Raylan, Elara and Marcus had searched two of the camps on their list. Instead of Blight, they had found a cave behind the second one.
 
-Deep underground, far from sunlight, the air in a narrow cave tasted of stone dust and stale mana.
+It was damp inside, and the ceiling was low. Pale mushrooms grew on the walls, and everything looked greenish in their light. On the ground in front of them lay a large spider with its legs curled up. It had taken all three of them to kill it.
 
-The gaunt Rank 4 mage from the Dark Guild knelt on both knees upon the cold rock. Before him stood another mage, cloaked from head to toe in black, a featureless mask concealing any hint of face or age.
+"It is a ghost-haired spider," said Elara while she wiped her rapier clean with a cloth. She pointed at a shelf in the rock that was covered in silvery webs. "And those over there are its eggs."
 
-"You let your mage die," the masked man said. His voice was hoarse and distorted, scraped raw, or deliberately altered. "Was my order unclear? You were told not to wander during this time."
+There were about a dozen of them, pale and almost see-through.
 
-The kneeling man started to bow more deeply, beginning a rushed explanation.
+"You can brew potions from those!" said Marcus. "They strengthen the muscles."
 
-He never finished.
+"But we don't have a spatial pouch," said Raylan. He would have liked to take them as well, but it was not practical. "We would have to carry them around the whole time. And the smell will attract other monsters."
 
-The masked mage stepped forward in a blur. His boot crashed into the leader's chest with brutal force. Bone met stone; the Rank 4 flipped and slammed into the cave wall, skidding across the muddy floor before coming to rest in a heap.
+"Then we will just eat them here," said Marcus.
 
-Pain twisted his features, but he forced himself back onto one knee.
+Elara looked at the eggs and then at Marcus. She had no better idea either, so they picked them carefully out of the web, conjured a small flame and roasted them until they were crisp on the outside and firm on the inside. They tasted rather like nuts. They also left a strange tingle on the tongue, which slowly spread into the arms and legs.
 
-A lazy voice drifted from deeper in the cavern, echoing off stone.
+For a while, they ate in silence. Then Elara put down her egg and turned to Raylan.
 
-"Enough. You will go and join the others at Point Two."
+"You really want to find that Chaos Heir," she said, "and gain its power."
 
-The command carried no heat, only chill authority.
+"Yes," said Raylan. He paused, as he was not used to talking about this. "I came to the Academy because I want to find a cure for people who are corrupted. I did not know where to start. Instructor Aelindra was the one who showed me the way."
 
-The gaunt man bowed his head. "Yes."
+"How noble!" said Marcus, patting him on the back. "I only want to become the strongest and take over the Ashfords." He was still grinning when he said it, but his face had become darker.
 
-He staggered to his feet, clutching his ribs, and disappeared into one of the branching tunnels.
+"So if somebody could be immune to Chaos Energy..." said Elara slowly. "Then the Chaos Heir is..."
 
-Raylan, Elara, and Marcus stood in a low-ceilinged cavern further south, the air damp and heavy. Pale fungi clung to the stone walls, casting a faint greenish glow through the darkness.
+"Sigh. We will find it if fate wants us to," said Raylan.
 
-The corpse of a large spider lay at their feet, legs curled inward, hairy abdomen split open by blade and spell.
+None of them had anything to add to that. When they were done with their "light evening snack", as Marcus called it, they checked their weapons and went on. Their legs felt strangely springy, as if they had been given new strings.
 
-"Ghost-haired spider," Elara said, wiping her rapier clean with a cloth. "The eggs are there."
+The second exit of the cave led them out into a valley, which was wide and round like a bowl, with only a few trees in it. The sky was already getting dark, and Raylan had just begun to worry that they would be late for the meeting with Valen and Amber.
 
-She pointed with the tip of her blade toward a cluster of pale, translucent orbs clinging to a web-matted shelf of stone. Silvery strands of webbing shimmered faintly in the dim light.
+All three of them stopped.
 
-"We can brew muscle-strengthening potions from those," Marcus said, eyes lighting with interest.
+The valley was full of people.
 
-Raylan exhaled slowly. "We do not have a spatial pouch. Carrying them throughout our journey will be troublesome. They will also attract other things."
+There were dozens of campfires, with tents in every color standing in crooked rings around them. Some of them had guild banners with beasts, blades and symbols on them. Between the tents, mercenaries in armor, mages in robes and scouts in light leather were walking around, checking their weapons and packing their bags. There was no laughing or singing. They only talked in short sentences and kept looking at the hills and the caves around the valley.
 
-"Then we will eat them here," Marcus decided.
+"What is all this?" murmured Marcus.
 
-Elara gave him a dubious look, but in the end, they collected the eggs carefully, roasted them over a conjured flame until the outer layers crisped and the interior turned firm, and then ate in silence.
+In the middle, some older mages and warriors with expensive equipment were standing in a circle with very serious faces. Then Raylan felt it as well. There was a faint pulse in the air, like a heartbeat, and a prickling pressure on his skin. It was not the wind, and it was not a spell either.
 
-The taste was faintly nutty with a strange, lingering tingle that seemed to spread from tongue to limbs.
+"It's a Convergence," he said quietly.
 
-Elara looked at Raylan. "You really wanted to find that Chaos Heir and gain its power."
+The pulse was coming from a cave on the far side of the valley. Its entrance was dark and wet. In front of it, the air was shimmering, as if the world was sick in that one place.
 
-"Yes." After a brief silence, he continued, "I entered the Academy with the goal of finding a cure for corrupted people. It was Instructor Aelindra who showed me the way forward."
+By keeping his ears open, Raylan soon understood what had happened. A Convergence had begun in a chamber under the hill. The large guilds had noticed it first, and after that, every party in the area had come here. Some of them saw it as their duty. Most of them were here for the money.
 
-Marcus patted his back**. "How noble! I just want to become the strongest and take over the Ashfords." His face got a shade darker.
+When another reality broke into this one, it brought monsters with it. But it also brought rare materials and pieces of things that did not exist in this world, for which people paid very well. The problem was the Chaos Energy. At this early stage, it was so thick in the cave that anybody who ran in now would be corrupted in body and soul. So they had to wait.
 
-"Then, the Chaos Heir…"
+Two lines of men and women in armor were guarding the entrance with their weapons drawn. The others stood around in groups, whispering and trading rumors. Next to scarred veterans, there were recruits in armor that still looked new.
 
-"Sigh. If fate has it, we will find it."
+Many of those recruits were as old as Raylan. About ten thousand young mages had applied to Radiant Academy this year, and barely three thousand had been accepted. Most of the others had joined the guilds. They had learned little theory there, as the guilds had neither private tutors nor lecture halls. But they had been fighting since their first week, without any instructors to save them when something went wrong. After a month of that, they had more experience than most students had after three months of lessons. Raylan could see it in the way they moved, and in the way they looked at everybody who came too close.
 
-After the "light evening snack," as Marcus insisted on calling it, they checked their gear and moved on. Their muscles felt oddly springy, as if fine threads had been woven through flesh and bone.
+Staying close to the edge, they walked further into the valley. Suddenly, Marcus stopped again.
 
-They emerged from the tunnel into another valley, not one carved by rivers, but a wide, bowl-shaped depression in the forest. The trees thinned here, leaving open space under the evening sky.
+"Over there," he said through his teeth. "At the third fire."
 
-They froze.
+A small party was sitting there in dark cloaks and mismatched armor. As one of them stood up to stretch, the light of the fire fell on his face. He was a big man with thick arms, whose nose had been broken more than once.
 
-The valley was filled with people.
+It was the one who had punched Marcus into a tree yesterday.
 
-Dozens of campfires burned in scattered clusters, sending smoke up into the darkening air. Tents of different colors and makeshift pavilions had been raised in uneven rings. Cloaked figures moved between them, checking weapons, adjusting armor, sorting packs.
+Marcus already had his fingers on his daggers, and Elara's hand was moving towards her rapier.
 
-Here and there, banners marked guild symbols: beasts, blades, stylized glyphs. Armored mercenaries, robed mages, lightly equipped scouts; every type of adventurer.
+"Don't," said Raylan quietly, although he would have liked to walk over there himself. "We can't prove anything. If we accuse them here, nobody will believe us."
 
-The mood was tense. Conversations were clipped. Eyes constantly scanned the edges of the valley and the cave mouths dotting the surrounding slopes.
+Marcus breathed in and out a few times before he let go of his daggers.
 
-"What is all this?" Marcus murmured.
+Looking around, Raylan saw that they were not the only ones. Many of the parties were watching each other just as closely as they were watching the cave. There must have been a hundred old grudges in this valley, and tonight, all of them were camping next to each other.
 
-Elara's gaze moved to the center, where a group of older, more heavily equipped mages and warriors stood in a loose circle, their faces stern.
-
-Raylan followed her line of sight and felt his chest tighten.
-
-He could feel it too.
-
-The air pulsed faintly, like a heartbeat beneath reality. A prickling pressure brushed against his skin and spirit, neither wind nor spell.
-
-"Convergence," he said quietly.
-
-A cave mouth yawned at the valley's far side, dark and wet with condensed moisture. From within, an invisible wave of distortion rolled outward in slow pulses. The space around the entrance shimmered subtly, as if the world itself were ailing.
-
-Apparently, a convergence had begun in an underground chamber nearby. The major guilds had sensed it quickly, and every party in the vicinity had been drawn here: some for duty, many for profit.
-
-Convergence meant monsters. It meant rare materials torn loose from other realities, fragments of items that did not belong in this world. It meant Chaos Energy thick enough to suffocate the unprepared.
-
-The convergence was still in its early stage. The corruption roiling within the cave was too concentrated; anyone who rushed in now would be corroded in body and soul.
-
-So they waited.
-
-Lines of armored men and women stood ready near the cave mouth, weapons drawn. Others gathered in clusters, whispering, trading rumors and information. Fresh-faced recruits in new armor stood beside scarred veterans who had seen this all before.
-
-There had been around ten thousand new awakened young mages who had applied to the Radiant Academy this year. Barely three thousand had been accepted.
-
-The rest had flowed into the guilds.
-
-Their training did not match the Academy's breadth. They lacked systematic theory and the layered education of noble tutors and Academy instructors.
-
-But they fought, again and again, without protective nets.
-
-Most of them had more real combat experience in their first month than a sheltered Academy student accumulated in three. Their eyes were sharper. Their movements were leaner.
-
-All of that stood here now, thick with tension and hungry anticipation.
-
-As Raylan's group stepped a little further into the valley, keeping to the edges, Marcus suddenly tensed.
-
-Elara caught his glance and followed it.
-
-Near one of the camp clusters, a small party lounged around a fire: dark cloaks, mismatched armor, the faint air of coiled threat. One of them rose to stretch, his face turning just enough to catch the light.
-
-Raylan's jaw clenched.
-
-It was one of the Rank 3 members of the Dark Guild that had betrayed and attacked them in the marsh.
-
-Elara's hand drifted toward her rapier. Marcus's fingers tightened around his daggers.
-
-They were not the only party watching others with narrowed eyes. All around the valley, suspicion moved like a silent wind. A hundred grudges, rivalries, and private vendettas stood shoulder to shoulder under the same sky.
-
-"We cannot accuse them here," Raylan answered, equally quiet. "Without definite proof, no one would believe."
-
-Raylan forced his gaze away from the Dark Guild mage and looked instead toward the cave mouth, where reality pulsed like an open wound.
+It was not easy, but he turned his back on the big man and looked at the cave instead. The air in front of it was still shimmering, and a moment later, he felt the next pulse on his skin.

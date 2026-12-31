@@ -5,496 +5,210 @@ chapterTitle: "Nightmare"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The first crack in Amber's mood appeared before she ever realized something was wrong.
+It began long before Amber understood that something was wrong with her.
 
-At first, it was only a faint irritability, like a splinter under the skin.
+At first, she was only irritable. It was like having a splinter under the skin, too small to find and too annoying to forget. The others were talking and laughing. The air in the forest was cool, and the sky was clear. But everything seemed slightly off. Their footsteps were too loud, and the leaves rustled as if somebody was whispering just out of earshot. Although Valen was walking right beside her, he felt further away than he was.
 
-The others spoke and laughed. The forest air was cool. The sky was clear.
+She told herself that she was tired. After all, she had heard so many people scream in that battle, and the smell of blood and burning Blights was still in her nose. It would have been strange if she had felt nothing at all.
 
-But everything felt a little…off.
+But the hours passed, and instead of going away, it grew.
 
-Their footsteps sounded too loud on the forest floor. The rustle of leaves seemed sharper than usual, like whispering voices just out of earshot. Even Valen's calm presence at her side felt distant, as if he was walking a few steps further away than he truly was.
+Small things began to get on her nerves. Raylan smiled too easily, Elara asked too many questions, and Marcus kept watching everybody. Soon, she could no longer follow what they were saying. She could hear that they were talking, but the words ran through her fingers like water.
 
-She told herself it was simply fatigue.
+Whenever monsters came out of the bushes, she let Valen deal with them. He did it the same way as always, without any fuss, while she only looked on. Her own saber felt heavy on her hip. She left it there, as she had seen enough blood already.
 
-The battle. The screams. The smell of blood and burning Blight.
+By the time they crossed the Stinking River, there was a light pressure at the back of her head. It hardly hurt. It felt like a hand that was resting there and waiting.
 
-She had expected some unease in the aftermath.
+*It will pass,* she thought.
 
-Yet as the hours passed, the sensation did not fade. It grew.
+It did not pass. After a while, even the colors were too bright. The leaves were too green, the tree trunks were too brown, and the silver light on Valen's barriers stung in her eyes.
 
-Little things began to strike at her nerves: Raylan's easy smile, Elara's bright questions, Marcus's watchful gaze. Their voices blurred together, words losing meaning. The cadence remained, but the content slipped through her fingers like water.
+In the morning, Valen asked her if she had not slept well. It was a kind question, which made her furious. She glared at him, and a moment later, she could not even remember why she had been angry. He said something else, but her own heartbeat was louder than his voice.
 
-When monsters lunged from the undergrowth, she watched Valen cut them down almost absently. The motions were familiar. Efficient. Controlled.
+After that, she began to see things.
 
-Her own saber felt heavy at her hip.
+There was a shadow between the trees, which was gone when she turned her head. Later, she felt a hand on her shoulder, but when she turned around, there was nobody there. Valen was walking a few steps ahead of her, and the other three were behind her. None of them had been close enough to touch her.
 
-She did not want to draw it.
+*I am only nervous,* she told herself. *I have seen too many people die. And there was that eye in the sky, and all that chaos. Anybody would be nervous.*
 
-She did not want to see more blood.
+It was a sensible explanation. The shadows stayed anyway.
 
-By the time they crossed the Stinky River, a faint pressure had settled at the back of her skull. Not quite pain, more like a hand resting there, pressing lightly, demanding attention without yet squeezing.
+As the fog grew thicker, her thoughts began to slip away from her in strange directions. All the voices had melted into one long murmur. She kept reaching for the hilt of her saber. She did not want to draw it, only to make sure that it was still there.
 
-It will pass.
+Then the ghost came drifting out of the fog like a torn piece of cloth and looked at her with its hollow eyes.
 
-It did not.
+They were the eyes of every Blight she had ever cut down. They were the eyes of the dead people in Dawn Forest, and of the students whom the healers had carried away under a sheet. All of them were looking at her.
 
-The world's colours seemed too bright. The green of the leaves, the brown of the trunks, the silver glints of mana along Valen's barriers: everything was slightly oversaturated, as if the world had drunk too much light.
+Her mana broke out of her before she had decided anything. The saber was in her hand. She was running. She heard somebody scream and did not know that it was her. She cut through the ghost, and then she cut through it again. The blade only passed through mist. Somewhere in the back of her mind, she knew that a saber was useless against a ghost. But she did not care, because she had to make it stop looking at her.
 
-Her patience thinned.
+It did not stop.
 
-When Valen asked if she had slept well, irritation burned through her like a spark falling on dry grass. She snapped her gaze at him, glare sharp and unreasoning, and the moment the reaction left her, she could not even recall why she had felt angry.
+She could not get enough air. Her mana was rushing through her, far too much of it and far too fast. It burned. The fog was pressing against her chest. She no longer trusted the ground under her feet, or even her own body. It felt too tight, like armor that was one size too small.
 
-His voice faded.
+Somebody caught her wrist. She heard Valen's voice, low and calm, but the words meant nothing to her.
 
-Her own heartbeat sounded louder.
+Then the ground tilted, and a terrible heat ran through her veins. Everything went dark from the edges inward, and Amber fell.
 
-The first hallucinations came quietly.
-
-A shape, at the edge of her vision.
-
-A shadow between trees that vanished when she turned to look.
-
-The faint impression of a hand resting on her shoulder. But when she turned, no one was there. Valen walked slightly ahead, the trio behind, all at their usual distances. No one had touched her.
-
-She told herself it was nerves.
-
-She had seen too much death. Too much of that eye in the sky. Too much Chaos.
-
-The explanation was reasonable.
-
-Reality did not agree.
-
-As the morning fog thickened around them, her thoughts began to slide in strange directions. Voices overlapped, all blurring into one continuous stream, like a river of sound that no longer separated into clear words.
-
-Her hand went to the hilt of her saber more often.
-
-Not to draw it.
-
-To reassure herself it was still there.
-
-When the Rank 2 ghost appeared, drifting in the fog like a tattered scrap of mist, something in her snapped.
-
-The world narrowed.
-
-Her heart pounded in her ears, drowning out all other sound. The ghost's hollow eyes became every Blight she had ever cut down, every corpse in Dawn Forest, every lifeless student she had watched the healers carry away.
-
-Mana exploded out of her without thought.
-
-Her saber cleared its sheath in a single motion, and she rushed the ghost with a wordless sound: half snarl, half scream. Her blade sliced through the ephemeral form again and again, steel passing through mist.
-
-She knew, somewhere in the back of her mind, that physical attacks were useless.
-
-She did not care.
-
-She needed to cut it.
-
-To erase it.
-
-To make it stop looking at her.
-
-The ghost's silent gaze never changed.
-
-Her breath came in sharp, uneven gasps. Mana roared through her channels, too much, too fast, burning without direction. Her skin prickled. Her vision blurred at the edges. The fog seemed to close in, pressing against her lungs.
-
-Nothing felt secure.
-
-Not the ground beneath her feet. Not the blade in her hand. Not even her own body, which felt too tight, like armor one size too small.
-
-Hands caught her. A voice (Valen's, low and calm) said something she could not distinguish.
-
-The world tilted.
-
-Heat rushed through her veins like molten metal.
-
-Her thoughts, already frayed, finally tore.
-
-Darkness closed in at the edges of her vision, folding inward like a closing flower.
-
-She fell.
+---
 
 When she opened her eyes, she was small again.
 
-Her legs dangled from the edge of a stone bench, not yet long enough to touch the tiled floor. The air smelled of polish and sun-warmed stone. Sunlight spilled through high arched windows, catching dust motes that drifted lazily in golden shafts.
+She was sitting on a stone bench, and her legs were too short to reach the floor. The tiles still smelled of polish. Sunlight was coming in through the high arched windows. Behind the columns, she could see the garden of the palace.
 
-The palace garden lay beyond the open colonnade, familiar and bright.
+Amber knew this place. It was the inner courtyard of the Lumis estate, the one closest to her father's office. When she was little, she had often played here, running around between the columns and pretending that they belonged to a lost temple.
 
-She knew this place.
+She swung her legs back and forth. There was a blue ribbon in her hair. In her hand was a wooden practice sword, worn smooth from use. Somewhere in the garden, her mother was laughing softly.
 
-The inner courtyard of the Lumis estate. The one closest to her father's office. She had played here often as a child, weaving between columns, pretending they were ancient pillars of some lost temple.
+Here, it was warm and safe. She took a deep breath. Even from the bench, she could smell the white lilies that grew along the garden path. A light wind was moving the leaves of the trees. Everything was just as she remembered it.
 
-She swung her legs back and forth.
+In the distance, some servants were walking past. When she looked at them, she could not make out their faces. The harder she tried, the more they slipped out of place. The eyes were too far apart, and the mouths were slightly too wide.
 
-A blue ribbon was tied in her hair. Her hands clutched a wooden practice sword, its surface worn smooth by use.
+She blinked, and they were ordinary servants again.
 
-Somewhere in the garden, her mother's soft laughter drifted through the air like wind chimes.
-
-For a moment, tranquillity settled over everything.
-
-Warmth. Safety.
-
-She breathed in.
-
-White lilies lined the garden path, their scent delicate and sweet. The breeze stirred the leaves of the ornamental trees, making them whisper softly.
-
-Everything was exactly as she remembered.
-
-Almost.
-
-When she looked at the servants moving in the distance, their faces blurred.
-
-Features slid out of place when she tried to focus. Eyes wandered too far apart, mouths stretched a fraction too wide.
-
-She blinked.
-
-The distortion vanished.
-
-The servants looked normal again.
-
-Footsteps approached from behind.
-
-She turned.
-
-Her mother stood there, dressed in formal robes, deep crimson embroidered with silver. Her hair was arranged in the intricate style she wore for court. Her smile was gentle, the way it had always been when she found Amber playing alone.
+Somebody was coming up behind her. Turning around, Amber saw her mother, who was wearing her formal robes, deep crimson with silver embroidery. Her hair was done up the way she always wore it at court. She was smiling gently, as she always did when she found Amber playing alone.
 
 "Amber," she said. "Come. It is time."
 
-"Time for what?" Amber asked.
+"Time for what?" asked Amber.
 
-Her smile did not change.
+Her mother kept smiling. "To join us, of course."
 
-"To join us, of course."
+Something was wrong with her voice. It was flat, and there was nobody in it.
 
-Something was wrong with her voice.
+Amber slid down from the bench with the wooden sword in her hand. "Mother?" she asked.
 
-Too flat.
+Her mother held out her hand. The fingers were too long. They bent in the wrong places, and the knuckles stood out like the knots on a branch. While Amber was looking at them, the nails grew longer and curved into black claws.
 
-Too empty.
+The lilies along the path turned brown, and their stems bent over. The sky went dark. The air was suddenly heavy and damp, and the sweet smell of the flowers had turned into the smell of something rotting.
 
-Amber slid off the bench, wooden sword still in hand.
-
-"Mother?" she asked.
-
-Her mother held out her hand.
-
-Her fingers were too long.
-
-The joints bent at wrong angles, knuckles protruding like knots in a twisted branch. Her nails lengthened as Amber watched, curving into black claws.
-
-The garden's colours shifted.
-
-The white lilies at the path's edge wilted, petals browning, stalks bending. The sky dimmed. The air thickened, heavy and damp, the scent of flowers souring into rot.
-
-Her mother's smile widened.
-
-Too wide.
-
-Her teeth sharpened behind suddenly-too-thin lips.
+Her mother's smile grew wider, until it was too wide. Behind her lips, there were rows of sharp teeth.
 
 "Amber," she said again.
 
-Amber ran.
+Amber ran. But the garden broke apart like glass, and there was no ground under her feet anymore.
 
-The scene broke like glass.
+---
 
-She stumbled forward.
+She landed on soft earth.
 
-And the garden fell away beneath her feet.
+This was the outer training ground. By now, she was older, no longer a child but not yet old enough for the Academy. Students in the colors of House Lumis were sparring all around her. She heard cheering, a voice correcting a stance, and wood knocking against wood. But when she tried to see who they were, their faces were smeared, as if somebody had wiped a hand across a wet painting.
 
-She hit soft earth in the outer training grounds now. Older. Not quite a child, not yet the youth who had entered the Academy.
+Her own hands were empty. She did not remember dropping the wooden sword.
 
-Students in Lumis colours sparred nearby.
+The students stopped sparring. One after another, they turned their heads to her. Only their heads moved. Their bodies stayed as they were, while their necks kept turning until they were turned much too far. They had no eyes and no mouths. There was only skin.
 
-She could not see their faces clearly.
+When they raised their practice swords, the wood turned dark and stretched, until the edges were thin and very sharp.
 
-When she looked again, their faces were smeared, like wet paint dragged across canvas.
+As Amber stepped back, her heel sank into something soft. There was black water behind her, right at the edge of the training ground, perfectly still. In it, she could see faces that she knew and places where she had been, all of them twisted.
 
-Voices rose and fell in the distance: cheers, corrections, the crack of wood against wood.
+The students came towards her. Wherever they stepped, the ground rotted under their boots.
 
-Her hands were empty.
+"Stop," she said, but it was only a whisper. None of them stopped.
 
-She did not remember dropping the wooden sword.
+A hand closed around her wrist, and she spun around.
 
-The students stopped sparring.
-
-One by one, their heads turned toward her, movements jerky and too precise. Their bodies did not follow; only their heads, rotating, necks twisting further than they should have been able to.
-
-Their blurred faces had no eyes.
-
-No mouths.
-
-Just a smear of skin where features should have been.
-
-They lifted their practice swords.
-
-The wooden blades stretched and warped, grain darkening, edges thinning into something far too sharp.
-
-Amber stepped back.
-
-Her heel hit something soft.
-
-Black water lapped at the edge of the training ground, silent and still. Reflections shifted within it: faces she knew, places she had visited, all contorted and wrong.
-
-The faceless students stepped toward her.
-
-Every footfall made the ground decay beneath their boots.
-
-"Stop," she said.
-
-Her voice came out as a whisper.
-
-No one stopped.
-
-A hand grabbed her wrist.
-
-She jerked around.
-
-Her mother stood there.
-
-Her face was perfect now, exactly as Amber remembered: high cheekbones, kind eyes, the faint smile lines at the corners of her mouth.
+It was her mother. This time, her face was perfect. She had her high cheekbones and her kind eyes, and even the small lines around her mouth were there.
 
 "Amber," she said. "You must run."
 
-Relief flooded through Amber.
+Amber was so relieved that she almost cried.
 
-Then her skin cracked.
+Then the skin of that face cracked. Thin lines ran over the cheeks and the forehead and down to the jaw, with a sickly light shining out of them. The pupils stretched until they were long and narrow like those of a snake.
 
-Thin lines split across her cheekbones, her forehead, her jaw, hairline fractures that glowed faintly with sickly light. Her pupils elongated, stretching into vertical slits.
+"Amber," said her mother. It was still the right voice, but the face was no longer hers.
 
-"Amber," she repeated.
+Amber tore herself loose and ran.
 
-The voice was the same.
+She ran across the training ground, and it became a hallway. She ran down the hallway, and it became the garden again. The corridors were longer than they should have been, and the doors melted into the walls before she could reach them. There were people everywhere. She knew them all. They were all smiling slightly too widely, and their eyes shone with the same sick golden light. Her chest burned and her legs hurt, but she did not dare to stop.
 
-The face was no longer hers.
+Finally, she saw a pair of tall doors with the crest of the Lumis family carved into them. Throwing herself against them, she stumbled inside.
 
-Amber tore her arm free and ran.
+---
 
-The landscape shifted with every step.
+It was a great hall, with a ceiling so high that it was lost in the dark. There were tapestries on the walls, which squirmed when she looked at them. Down the middle of the hall ran a long table covered with dishes under silver lids. She could smell meat. It was a rich and heavy smell, but with too much iron in it, which turned her stomach.
 
-Training ground.
+Her whole family was sitting at the table. Her uncles and aunts were there, and her cousins, and the retainers. They sat with straight backs and folded hands, perfectly still.
 
-Hallway.
+Then all of them turned their heads to her at the same time. Their eyes were golden, just like hers. All together, they began to smile.
 
-Garden.
+"Amber," they said. It sounded like a hundred voices, one on top of the other.
 
-The scenes blurred together: familiar corridors stretching too long, doors melting into walls, sky tilting at unnatural angles.
+Amber took a step back. The doors slammed shut behind her, and she whirled around.
 
-Everywhere, the same pattern repeated.
+In front of the doors stood a girl, small and thin, in a plain white gown. Amber was looking at herself.
 
-Faces she knew.
+"You are late," said the girl with a smile.
 
-Bodies she recognized.
+Amber wanted to answer, but her throat was too tight.
 
-Smiles that were a little too wide.
+The girl tilted her head. "Don't you recognize them? They are yours. They are your people and your blood."
 
-Eyes that glowed with sickly gold light.
+Something moved under the tablecloth. Pale hands came sliding out from below, far too many of them. Their fingers opened and closed, and their nails were growing into claws.
 
-Her lungs burned.
+The girl laughed quietly. "You wanted to be strong," she said. "You wanted to be strong enough to protect them."
 
-Her legs ached.
+One of the nobles leaned forward. His jaw dropped open, much further than a jaw can open, and there were rows and rows of fangs inside.
 
-She did not stop.
+Amber stumbled backward until her back was against the wall. The girl followed her.
 
-At last, she burst through tall doors carved with the Lumis crest and stumbled into a great hall.
+"Why are you running away?" she asked. "Isn't this what you wanted?"
 
-The ceiling disappeared into shadow. The walls were lined with tapestries that writhed when she tried to focus on them.
+The hands crept closer over the floor. She could hear the claws clicking on the stone.
 
-A long table stretched down the centre, laden with covered dishes.
+Amber shook her head. "They are monsters," she whispered.
 
-The smell of food filled the air.
+The girl's smile grew wider. "And you are not?"
 
-Meat.
-
-Rich. Savoury.
-
-Too metallic.
-
-Her stomach twisted.
-
-The seats were filled with family: uncles, aunts, cousins, retainers. They all sat perfectly still, backs straight, hands folded.
-
-Every head turned toward her at once.
-
-Their eyes glowed.
-
-Gold, like hers.
-
-Their smiles spread in unison.
-
-"Amber," they said together.
-
-A hundred voices layered atop one another, overlapping, echoing.
-
-Amber took a step back.
-
-The doors slammed shut behind her.
-
-She spun.
-
-A young girl stood in front of them.
-
-Amber was looking at herself.
-
-Small, frail, dressed in a plain white gown.
-
-The girl-Amber smiled.
-
-"You are late," she said.
-
-Amber's throat felt too tight to answer.
-
-She tilted her head.
-
-"Do you not recognize them? They are yours. Your people. Your blood."
-
-Something moved beneath the tablecloth.
-
-Hands.
-
-Too many pale hands slid out from under the table, fingers flexing. Nails lengthened into claws.
-
-The girl laughed quietly.
-
-"You wanted to be strong," she said. "Strong enough to protect them."
-
-One of the nobles leaned forward.
-
-His jaw unhinged.
-
-Rows of fangs unfolded from his mouth.
-
-Amber stumbled back, hitting the closed doors.
-
-The girl-Amber stepped closer.
-
-"Why are you running?" she asked. "Is this not what you wanted?"
-
-The hands crept nearer, claws clicking softly.
-
-Amber shook her head.
-
-"They are monsters," she whispered.
-
-The girl's smile widened.
-
-"And you are not?"
-
-Her skin rippled.
-
-Scales shimmered along her arms. Her claws lengthened. Golden flame flickered along her fingertips.
+Her skin rippled. Scales began to shimmer on her arms, her nails grew long, and small golden flames danced on the tips of her fingers.
 
 "You are one of us," she said.
 
-The nobles stood in unison and began moving toward her.
+The nobles all stood up at once and began to walk towards Amber. She reached for her saber. There was nothing on her hip.
 
-Amber grasped for her saber.
+"Amber," said a quiet voice.
 
-Her hand closed on nothing.
+She knew that voice. It was calm and always sounded as if its owner had all the time in the world.
 
-From somewhere above, a quiet voice spoke.
+Valen was standing at the far end of the hall in his gray cloak, with the same thoughtful look on his face as always. Only his eyes were different. There was a thin line of molten gold around them.
 
-"Amber."
+"Valen," she said, and she could breathe again.
 
-She knew that voice.
+He walked towards her without hurrying. The nobles stepped aside for him and bowed their twisted heads. A few paces away from her, he stopped. There was no smile for her, and he did not ask if she was hurt.
 
-Firm. Calm. Always slightly detached.
+"You should not run away," he said. "You chose this path."
 
-She looked up.
+Amber stared at him. "I did not..."
 
-Valen stood at the far end of the hall.
+"You did," said the girl. She walked over to him and put her hand into his. "You wanted power. You wanted to stand at the very top. Don't you remember?"
 
-He looked exactly as she remembered: cloak, expression, sharp analytical focus. Only his eyes glowed faintly now, traced with molten gold.
+And Amber did remember. She saw herself training. She saw herself sparring. She saw herself at the front line in Dawn Forest with her saber blazing, and she was laughing. She had been laughing because she was good at it.
 
-Relief surged through her.
+Valen crouched down in front of her. His face was very close now. She saw the fine cracks at the corners of his eyes, and the light that was coming out of them.
 
-"Valen," she breathed.
+"Amber," he said, putting his hand on her cheek.
 
-He walked toward her with unhurried steps. The nobles parted to let him pass, bowing their twisted heads.
+It was warm. Then it was too warm, and then it burned.
 
-He stopped a few paces away.
+"You can't protect anybody if you are weak," he said, in the same even voice in which he explained spells to her. Behind him, his shadow was rising up the wall. It opened like a pair of wings made of smoke and broken glass. "You can't protect yourself. You can't protect me."
 
-His expression did not change.
-
-Calm.
-
-Detached.
-
-"You should not run," he said. "You chose this path."
-
-Amber stared at him.
-
-"I did not—"
-
-"You did," the girl interrupted, slipping her hand into his. "You wanted power. You wanted to stand at the top. Do you not remember?"
-
-Images flashed across Amber's mind.
-
-Training.
-
-Sparring.
-
-Standing at the front lines in Dawn Forest, saber blazing, laughing in wild exhilaration because she could.
-
-Valen crouched in front of her.
-
-His face was close now.
-
-Too close.
-
-She could see the faint cracks at the edges of his eyes, light bleeding through in thin lines.
-
-"Amber," he said.
-
-He reached out and touched her cheek.
-
-His hand was warm.
-
-Then too warm.
-
-Heat poured into her skin from his palm, burning, searing.
-
-"You cannot protect anyone if you are weak," he said.
-
-His tone never changed.
-
-Even.
-
-Matter-of-fact.
-
-His shadow stretched behind him, rising, unfolding like wings made of smoke and broken glass.
-
-"You cannot protect yourself. You cannot protect me."
-
-His smile did not change.
+Now he was smiling, with the same smile that all the others had.
 
 "You failed," he said.
 
-The nobles surged forward.
+The nobles threw themselves at her. Claws dug into her arms and her shoulders and pulled at her hair. Teeth closed on her sleeves. The girl was laughing.
 
-Claws dug into her arms, her shoulders, her hair. Teeth closed on her sleeves. The girl-Amber laughed.
-
-Amber screamed.
-
-Not a warrior's shout.
-
-A raw, frightened sound that tore from somewhere deep in her chest.
+Amber screamed. It was not the shout of a warrior. She was simply afraid, more than she had ever been in her life.
 
 "Valen!"
 
-The world shattered.
+And everything broke apart.
 
-Amber jerked in the bed, breath ripping in and out of her lungs.
+---
 
-Heat roared through her veins. Golden light flared behind her eyelids.
+She was lying in a bed, unable to catch her breath. Her blood was still burning, and there was golden light behind her eyelids. Hands were holding her down. They were firm but careful, and their fingers had the right length.
 
-Hands (real ones this time) held her down gently but firmly.
+Something cool touched her arm, followed by a small sting.
 
-A cool touch pressed against her arm.
+The hall began to fade away. The monsters went first, and then the girl. Valen's cracked face was the last to go, until it was only a shadow without any shape. Somewhere far off, she could still hear herself screaming. Soon, that was gone as well.
 
-Something sharp pricked her skin.
-
-The nightmare began to dissolve: the great hall, the monsters, the girl, even Valen's cracked face fading into formless shadow.
-
-Only the echo of her own scream remained.
-
-Then even that was gone.
+Somebody was holding her hand.

@@ -7,248 +7,202 @@ novel: "the-extra-of-the-convergent-realms"
 
 "Master, I am starting."
 
-"Yes." Valen turned the dark crystal once between his fingers before setting it on the table before him. "No restraint this time. We need to understand Chaos Energy properly."
+"Yes," said Valen, putting the dark crystal on the table in front of him. "Don't hold anything back this time. We need to understand Chaos Energy properly."
 
-He settled back in his chair and relaxed his mental barriers in the same careful, layered pattern as before, not all at once, but peeling each layer back with deliberate control, like opening a series of doors rather than breaking down a wall. Iris's presence extended through his soulscape in response, cool and precise, familiar as the sound of rain.
+Leaning back in his chair, he lowered his mental barriers one layer after another, just like he had done with the other crystals. It was rather like opening a row of doors. Then he felt Iris reach out through the Soul Channel, cool and familiar.
 
-The Chaos Crystal reacted immediately.
+The Chaos Crystal reacted immediately. The oily colors inside it began to swirl faster and faster, as if something in there had been waiting for exactly this moment. It was pulsing as well, but unlike a heart, it had no rhythm at all. It only seemed hungry and eager to get out.
 
-Its surface, which had been a dull, swirling black, blazed to life. The oily patterns within accelerated, churning faster and faster as if something trapped inside had been waiting for exactly this moment. The gem pulsed with a rhythm that bore no resemblance to a heartbeat: irregular, hungry, like something straining to tear free of its container.
+Through the Soul Channel, Valen could feel what was inside.
 
-Through the Soul Channel, Valen felt what lay within.
+*There isn't much left of it,* he thought.
 
-Whatever creature this once was, he thought, very little of it remains.
+Whatever this creature had been, it had lost its real shape. It was only a lump of tentacles and eyes and hunger, all of them pressed together, and it hated everything. But it was not clever. It had no plan, and it seemed unaware that he was even there.
 
-What was left had no shape in any meaningful sense, only a dense, writhing mass of essence. Tentacles and eyes and hunger, compressed into a form that was less a soul and more a scar left behind by one. The malevolence was not intelligent. It did not scheme or plot.
+Iris swallowed it in one bite. The pulsing stopped, and the crystal became dark.
 
-Iris consumed it in a single, efficient motion.
+What came after that took a lot longer, as she had to decode everything she had swallowed. Fortunately, Valen was good at waiting. He closed his eyes and dozed in his chair while the rain kept falling outside. A few times during the night, he woke up and fell asleep again.
 
-The pulsing stopped. The crystal went dark.
+---
 
-What followed was not quick.
+When Iris finally woke him, pale morning light was coming through the curtains.
 
-Valen closed his eyes and let the hours pass. He was accustomed to waiting; it was one of the few things that came naturally to him. He dozed in his chair, slipping in and out of shallow sleep, the rain beyond his window maintaining its steady rhythm through the night.
+"Good morning, Master. I have decoded everything that could be saved," she said. "Unfortunately, some of the information was too damaged. The soul had already been falling apart for a long time before anybody collected it."
 
-When Iris finally woke him, pale morning light was spilling through the curtains.
+"I expected that." Valen sat up and rolled his neck, which was very stiff. A chair was not a bed, no matter how patient one was. "Half of it is still better than nothing. What did we learn?"
 
-"Master. I have decoded everything salvageable." A faint pause. "Some information was too damaged to recover. The soul had deteriorated significantly before it was ever collected."
+"Quite a lot!" said Iris, clearly pleased with herself. "But first, I have to warn you, Master. The Chaos Energy in the crystal does not have a soul to hold on to anymore. The Soul Channel is still open, so the energy will flow into the nearest Mana Core."
 
-"Expected." Valen sat up and rolled his neck, working out the stiffness from sleeping at an angle. "Even partial information is useful. What did we learn?"
+"And that is mine."
 
-"A considerable amount." Iris's tone carried that particular quality she reserved for when she was genuinely satisfied with her own work. "But first, a warning. With the Soul channel established, the Chaos Energy it was composed of has no anchor will flow to the nearest available Mana Core."
+"Yes. I cannot prevent it. Energy that moves will always flow into something that can hold it. That is simply how this world works." She hesitated, which she hardly ever did. "Master, there is something you need to understand before we continue."
 
-"Mine."
+Valen looked at the dark crystal. "Is it about the corruption?"
 
-"Yes. This is not something I can prevent. Moving energy flows toward suitable containers; it is simply how the world operates." She hesitated, which she rarely did. "Master, I need you to understand something before we continue."
+"Yes. We always thought that Chaos Energy itself is what corrupts people. But that is not true. It is the impurities in it. When two realities collide in the middle of a merger, the Chaos Energy carries information from both of them at the same time, and the two halves contradict each other. So they keep fighting inside the same current, and anybody who is touched by it gets torn apart in body and mind."
 
-Valen looked at the dormant crystal. "The corruption?"
+Valen needed some time to think about that. It was like giving a machine two sets of instructions that ruled each other out. The machine would try to follow both of them until it broke.
 
-"Yes. The 'corruption' that Chaos Energy causes during Convergences is not an inherent property of the energy itself. What corrupts is impurity." Her voice took on the measured cadence she used when working through something carefully. "When two realities collide mid-merger, the Chaos Energy released is fractured: it carries contradictory information from both worlds simultaneously, incompatible frameworks tearing at each other within the same current. That internal conflict is what destroys the minds and bodies of those it touches."
+"And this one is different?" he asked.
 
-She let that settle.
-
-"The energy within this crystal is different. It condensed slowly, from a single creature, contained over time. There are no contradictions within it. No colliding realities. It is..." She seemed to search for the word. "Pure, in the way that still water is pure. The same substance, without the debris."
+"Yes, Master. It came from a single creature, and it became dense very slowly over a long time. No realities ever collided in it, so there are no contradictions. It is..." She searched for the right word. "It is like still water. It is the same water as in a flood, only without all the debris."
 
 "So I will not be corrupted."
 
-"Unlikely. But I cannot guarantee what the experience will feel like."
+"It is unlikely. But I do not know how it will feel, and I cannot promise you that it will be pleasant."
 
-Honest enough.
+*At least she is honest about it,* thought Valen.
 
-"Then continue."
+"Then let's continue," he said.
 
-The first sensation was cold.
+At first, it was only cold. But unlike the cold of winter, it came from the inside, spreading out from his Mana Core like frost on a window. Valen felt the foreign energy arrive at the edge of his core and stop there, as if it was knocking.
 
-Not the familiar cold of winter air or chilled stone, but a cold that came from within, spreading outward from his Mana Core like frost creeping across glass. Valen felt the foreign energy arrive at the edges of his core and pause, as though testing the boundary.
+Then it flowed in, and everything fell apart.
 
-Then it flowed inward.
+It was not really painful. Pain at least had a place, and it came and went. This was different. Every thought he had ever had tried to come up at the same time, and all of his memories and feelings and mana got mixed up with each other.
 
-The world came apart.
+*Concentrate,* he told himself. *Find the center.*
 
-It was not painful, exactly. Pain had a clear shape: a point of origin, a direction, a peak and a fade. This was nothing like that. This was every thought he had ever had attempting to surface simultaneously, a tide of memory and sensation and mana that refused to behave according to any system he knew.
+But the center kept moving. He no longer knew where he ended and where the rest began. He was one small mind inside something that was far, far larger than he was, and it frightened him.
 
-Focus, he told himself. Find the center.
+In the middle of it, he remembered Amber's face in the forest. With empty eyes, she had been fighting against something that she could not see. He had only seen it from the outside, going through her symptoms one after another.
 
-He could not find the center. The center kept moving. His awareness fractured along a dozen different edges and he felt (genuinely felt, without any analytical distance whatsoever) the absurd and terrible smallness of being a single consciousness inside something vastly larger than itself.
+*So this is what it was like for her,* he thought.
 
-He remembered, with sudden and unwelcome clarity, the expression on Amber's face when the corruption had taken hold of her. The blank, struggling look of someone fighting something she could not see or name. He had watched it from the outside with clinical detachment, noting symptoms, assessing severity.
+Soon, that thought was gone as well. His mana was moving through his channels by itself, in patterns that he had never used before. It felt as if somebody was rewriting him from the inside. When he reached for his Mana Core, he almost missed it. It was a small warm spot somewhere in all that noise. He grabbed it and did not let go.
 
-Now I understand what I was watching.
+"Master!" Iris's voice was coming from very far away. "Look at the structure, not at the current! Look for the spells that you imprinted during the breakthrough!"
 
-The thought arrived and immediately dissolved into the current.
+*The six spells,* thought Valen, pushing towards them. Solid Barrier was the first one he found. After that came Earth, Water, Fire and Root, and finally Self-Healing. No matter how strong the current was, they stayed where they were. So Valen held on to one after another and pulled himself in, like a climber on a rock wall. Slowly, the noise became quieter.
 
-His mana was moving without his permission. He could feel it cycling through his channels in patterns he had not initiated, responding to the foreign energy as though being rewritten from the inside. He reached for his Mana Core and found it, barely. A single point of familiar warmth amid the roaring confusion.
-
-He held onto it.
-
-"Master." Iris's voice came from very far away. "Focus on the core structure. Not the flow. The structure. The spells you imprinted during the breakthrough."
-
-The six spells. The lattice.
-
-He pressed toward it.
-
-Solid Barrier. Earth. Water. Fire. Root. Self-Healing.
-
-Each one surfaced like a handhold on a rock face, familiar and immovable against the current. He grabbed each in turn, pulling himself inward, letting the structure of the spells anchor his awareness until the roaring began (slowly, gradually, reluctantly) to quiet.
-
-The process took a long time.
-
-When the current finally stilled, Valen opened his eyes.
-
-The room was unchanged. Morning light still lay pale across the floor. His cold tea sat untouched on the table beside the now-lightless crystal.
-
-He exhaled once, slow and controlled.
-
-"Status," he said.
-
-"Stable," Iris replied. She sounded almost careful. "Master. Something has changed in your core's composition. The Chaos Energy has... integrated."
-
-A moment of silence.
-
-"You are no longer purely aligned with this world's mana framework."
-
-Valen considered that. He turned his hand over and studied it, the same hand it had always been.
-
-Something has changed, Iris had said. He filed the thought away for later, when he had more information to reason from. There was no use speculating about implications he couldn't yet measure.
-
-"And the spells?"
-
-Iris's tone recovered its usual briskness, clearly relieved to move to concrete results. "Two new abilities derived from the crystal's information. The first: Chaos Energy Detection. Range and precision scale with mana investment. The second..."
-
-She paused.
-
-"Chaos Energy Absorption."
-
-Valen was quiet for a moment.
-
-He thought of Amber: the mutation spreading beneath her skin, the long hours in the infirmary.
-
-The irony was so complete it was almost elegant.
-
-"If I had acquired this before the Dawn Forest incident," he said, "the entire problem could have been resolved in an afternoon."
-
-"Yes," Iris said simply.
-
-"Timing," Valen said, tone perfectly flat. "Impeccable."
-
-He sat back and let the quiet settle. Outside, the rain had softened to a fine mist. He would need to think carefully about what he had become: what the integration of Chaos Energy meant for his future, for his relationship to the world's mana framework, for the plot of the novel he was theoretically observing from a safe distance.
-
-Later. He would think about all of it later.
-
-A knock at his door interrupted the silence.
-
-He rose, crossed the room, and opened it.
-
-Amber stood in the corridor.
-
-Her hair was disheveled, loose strands escaping a hasty braid. Dark circles sat deep beneath her amber eyes. She had thrown a long cloak over what were clearly night clothes, its hem dragging slightly on the floor. She looked as though she had been awake for the better part of the night, not the productive wakefulness of someone working, but the hollow exhaustion of someone whose thoughts had refused to leave them alone.
-
-She looked at him.
-
-"You look as though you have not slept," he said.
-
-She did not answer.
-
-She stepped forward and wrapped her arms around him.
-
-Valen went very still for a moment.
-
-Then he raised one hand and rested it lightly against her back.
-
-She didn't say anything. Neither did he. The mist outside continued to fall, soft and directionless.
-
-After a long moment, he said, "Come inside. Eat something first."
-
-The soup was simple: a broth he had prepared yesterday, rich with dried herbs and softened root vegetables, the kind of thing that required no ceremony and asked nothing of the person eating it. He warmed it quickly and handed her the bowl, then sat at the other end of the bed with his back against the headboard, giving her space.
-
-She ate slowly, both hands wrapped around the bowl for warmth.
-
-When she finished, she set it aside and lay down without ceremony, pulling the quilt up to her chin. Valen dimmed the mana light with a thought, leaving only the pale grey of the overcast sky beyond the window.
-
-He settled beside her, and after a moment, reached over and smoothed the hair back from her forehead in a single, unhurried pass.
-
-She turned onto her side.
-
-Tossed once. Twice.
-
-Then, finally, lay still.
-
-He listened to her breathing even out. By the time it had settled into the slow rhythm of genuine sleep, the mist outside had thickened back into rain.
-
-Rest, he thought. Everything else can wait.
+It took a long time until it stopped completely.
 
 ---
 
-She woke in the early afternoon.
+Valen opened his eyes. The room was exactly the same as before. The morning light was still on the floor, and his tea stood next to the empty crystal, cold once again.
 
-Valen heard her stir and moved from his chair to the small table, where the meal Iris had spent the morning preparing was laid out beneath covered plates. He lifted them in sequence as she sat up, blinking.
+He breathed out slowly. "How does it look?" he asked.
 
-Braised river fowl glazed with honey and pepper, its skin lacquered a deep amber. A dish of slow-cooked greens in garlic oil that had wilted to a tender softness. Fresh flatbread, still warm, with a small crock of herb butter alongside. A bowl of chilled sweet-bean paste topped with candied citrus peel, which Iris had insisted on including as something to "restore the spirits after insufficient rest."
+"You are stable, Master," said Iris, choosing her words very carefully. "But something has changed in your core. The Chaos Energy has become a part of it. You no longer belong entirely to the mana of this world."
 
-Amber stared at the table for a long moment, then at him.
+Valen turned his hand over and studied it from both sides. It was the same hand as yesterday.
 
-"You made all of this?"
+*What does that even mean?* he wondered. But there was no point in guessing as long as they knew so little about it, so he put the question aside for later.
 
-"I managed," Valen said. "Come, sit down."
+"And what about the spells?" he asked.
 
-She sat down, pulled the river fowl toward herself, and ate with the focused efficiency of someone who had just realized how hungry they were. He ate across from her, unhurried.
+"We have two new abilities!" said Iris, who was obviously relieved to talk about something nicer. "The first one is Chaos Energy Detection. The more mana you put into it, the further it reaches and the more precise it becomes. And the second one is..."
 
-When the bowl of sweet-bean paste was half-finished, she looked up. "What was your plan for today?"
+"What is it?" asked Valen when she did not continue.
 
-Valen reached into his coat and placed a folded paper on the table between them.
+"Chaos Energy Absorption," she said quietly.
 
-It was a small printed flyer, the kind posted on Academy notice boards and forgotten within a day. "The Winding Road: A Play in Three Acts. Performed by the Students of the Academy's Arts Division. Evening showing at the Lantern Amphitheatre.""
+Valen was quiet. He thought about the claws and the fangs, and about the long hours in the infirmary, when he could only sit on a stool and hold Amber's hand.
 
-Amber picked it up. Read it. Set it down.
+"So if we had done this before we went to Dawn Forest," he said finally, "I could have solved the entire problem in one afternoon."
 
-"A play," she said.
+"Yes, Master."
 
-"There is nothing urgent to attend to this evening," Valen said. "And the amphitheatre is enclosed. Warm." He paused. "It sounds like a love story."
+"Our timing is really impeccable."
 
-"And you thought of me immediately."
+Iris did not laugh, and he had not expected her to. After all, they had been carrying that crystal around the whole time.
 
-"I thought it might be a suitable way to spend an evening."
+Outside, the rain had turned into a fine drizzle. Valen leaned back in his chair. He would have to think about what he had become, and about what it meant for his future. There was also the plot of the novel, which he was supposed to be watching from a safe distance. But he was tired, and all of that could wait until later.
 
-She looked at him with an expression he had catalogued before but never quite resolved, somewhere between exasperation and something softer that she didn't bother to name.
-
-"Fine," she said. "I will go."
+At that moment, somebody knocked on the door.
 
 ---
 
-The Lantern Amphitheatre sat at the edge of the Academy's older grounds, its stone walls curved and ancient, its entrance flanked by carved pillars worn smooth by decades of passing hands. Inside, mana lights had been released to drift freely through the air: dozens of them, small and warm, floating in slow irregular patterns like fireflies.
+Amber was standing in the corridor. Her hair was coming out of a braid that she must have made in a hurry, and she had dark circles under her eyes. Over her nightclothes, she had thrown a long cloak, whose hem was dragging on the floor. She had probably been awake for most of the night. It was not hard to guess why.
 
-They found seats in the middle tier as the last of the audience settled. Around them, voices traded quiet comments, programmes rustled, and the mana lights drifted overhead in lazy arcs.
+She looked at him in silence.
 
-The curtain (deep blue velvet, faintly luminescent) drew back without announcement.
+"You look like you have not slept," said Valen.
 
-The Winding Road turned out to be the story of a knight with more stubbornness than sense and a noblewoman with more dignity than she occasionally deserved, separated across three acts by war, misunderstanding, and the particular cruelty of bad timing. It was not subtle. The dialogue was clear and the intentions of every character were telegraphed a scene in advance.
+Instead of answering, Amber stepped forward and put her arms around him.
 
-It was, Valen thought, exactly the kind of story that worked anyway.
+Valen was so surprised that he stood still at first. Then he raised one hand and laid it on her back. They stood in the doorway like that for a long time. She did not explain it, and he did not ask.
 
-"She should have told him in the second act," Amber murmured, sometime in the middle of Act Two. "Instead, she waited and now everything is worse."
+"Come inside," he said eventually. "You should eat something first."
 
-"People rarely say the necessary thing at the necessary moment," Valen said.
+There was still some soup from the day before, a simple broth with dried herbs and root vegetables. Valen warmed it up and gave her the bowl. As she sat down on the bed with it, he took the other end and leaned against the headboard, so as not to crowd her. Amber held the bowl with both hands to warm them and ate very slowly.
 
-"That is not an excuse. It is an explanation."
+When she was done, she put the bowl away, lay down and pulled the quilt up to her chin. Valen dimmed the mana light, which left only some gray light from the window. After that, he sat down beside her and stroked the hair out of her face.
+
+She turned onto her side, and then she turned over again. After the third time, she finally lay still. Valen listened to her breathing until it became slow and even. By then, the drizzle had turned back into rain.
+
+*Sleep well,* he thought. *Everything else can wait.*
+
+---
+
+She woke up in the early afternoon.
+
+Hearing her move, Valen got up from his chair and went to the small table. Iris had spent the whole morning cooking in one of her solid bodies, and there were so many covered plates that he had to move his books to the floor. While Amber sat up and blinked at him, he took off the covers one after another.
+
+There was a braised river fowl with a glaze of honey and pepper, whose skin had turned a dark golden brown. There were greens that had been cooked slowly in garlic oil until they were completely soft. The flatbread was still warm and came with a small pot of herb butter. For dessert, there was a bowl of chilled sweet bean paste with candied citrus peel. Iris had insisted on it, as it was supposed to restore the spirits after a bad night.
+
+Amber looked at the table for a long time, and then at him. "You made all of this?"
+
+"I managed," said Valen modestly.
+
+"*You* managed, Master?" said Iris in his mind.
+
+"Come and sit down before it gets cold," he added quickly.
+
+Amber sat down, pulled the river fowl towards her and began to eat. Apparently, she had only just noticed how hungry she was, as there was not much left of the bird after a few minutes. Valen sat across from her and took his time.
+
+Halfway through the sweet bean paste, she looked up. "What did you want to do today?"
+
+Valen reached into his coat and put a folded piece of paper on the table. It was one of those flyers that were pinned to the notice boards all over the Academy, and that everybody forgot about on the next day.
+
+*THE WINDING ROAD: A Play in Three Acts. Performed by the students of the Academy's Arts Division. Evening showing at the Lantern Amphitheater.*
+
+Amber read it from top to bottom and put it down again. "A play," she said.
+
+"There is nothing urgent to do this evening," said Valen. "It has a roof, and it is warm inside. I think it's a love story."
+
+"And you immediately thought of me?"
+
+"I thought that it might be a nice way to spend an evening."
+
+Amber looked at him as though she could not decide whether to scold him or not. Eventually, she took another spoon of bean paste.
+
+"Fine," she said. "I will go with you."
+
+---
+
+The Lantern Amphitheater was at the edge of the old part of the campus. It was a round building with thick stone walls and carved pillars on both sides of the entrance. So many hands had touched them over the years that the carvings were almost smooth. Inside, dozens of small mana lights were floating around freely like fireflies.
+
+They found two seats in the middle rows. The last visitors were still looking for their places, and everybody was talking quietly and rustling with their programs. Without any announcement, the curtain opened. It was made of deep blue velvet, which glowed faintly in the dark.
+
+The play was about a knight who was far too stubborn and a noblewoman who was far too proud. For three acts, they were kept apart by a war, by several misunderstandings, and by some truly terrible timing. As a story, it was rather unsubtle. Everybody on the stage said exactly what they were going to do, usually one scene before they did it.
+
+*It still works, though,* thought Valen. He had read enough webnovels to know that this kind of story always worked.
+
+"She should have told him in the first act," whispered Amber in the middle of the second one. "Instead, she waited, and now everything is worse."
+
+"People hardly ever say the important things when they should," Valen whispered back.
+
+"That's not an excuse. That's only an explanation."
 
 "Is there a difference?"
 
-She made a sound that was almost a laugh, then immediately pressed her lips together as the knight on stage made a decision of spectacular emotional incoherence.
+Amber almost laughed out loud. She quickly pressed her lips together, because on the stage, the knight had just decided to go back to the war without reading the letter in his hand.
 
-By the third act, when the characters finally arrived at the ending the audience had been promised from the first scene, Amber's shoulder was resting against his. She had stopped pretending to maintain her posture sometime during the intermission.
+Valen did not laugh. He had kept a sentence to himself since the infirmary, and he was running out of good reasons.
 
-She cried, briefly, at the end. Not loudly, just a quiet, dignified welling that she resolved with two precise blinks and did not comment on.
+During the intermission, she was still sitting as straight as a princess should. But sometime in the third act, she gave up on it, and her shoulder came to rest against his. Valen kept perfectly still, in case she noticed it.
 
-Valen said nothing about it.
+In the end, the knight and the lady finally got the ending that everybody had been expecting since the first scene. Amber shed a few tears, very quietly. After she had blinked twice, it was over. Valen kept his eyes on the stage and did not mention it.
 
-The mana lights drifted. The curtain fell. The audience exhaled.
+Then the curtain closed, and everybody clapped.
 
-Walking back through the Academy grounds under a cleared sky, Amber turned to look at him with an expression that was simply, plainly, content.
+When they came out, the rain had stopped and the sky was clear. They walked back slowly through the campus, going around the puddles that were still on the road.
+
+After some time, Amber turned to look at him. The frown and the tiredness were gone. She simply looked happy.
 
 "That was good," she said.
 
-"Yes," Valen agreed.
+"Yes," said Valen. "It was."
 
-She turned her face back toward the path ahead, the faint light catching the line of her jaw and the easy set of her shoulders.
-
-He kept pace beside her.
+She nodded and looked at the road again, and Valen walked beside her all the way to Mansion 11.

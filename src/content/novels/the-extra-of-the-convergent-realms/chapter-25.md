@@ -5,284 +5,212 @@ chapterTitle: "The Ritual Below"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The air grew colder with each step. The smell of earth and old stone thickened, joined now by something metallic and faintly sour: the lingering scent of ancient blood that had seeped into stone and never fully faded.
+It became colder with every step. Besides earth and old stone, the stairs now smelled of something metallic and slightly sour. It was the smell of very old blood, which had soaked into the stone and never quite left it.
 
-Torchlight and mage-light revealed murals carved into the walls: faded depictions of warriors standing over kneeling figures, lines of chained prisoners, robed figures raising hands toward a sky filled with unnatural stars.
+By the light of the lanterns, they could see pictures carved into the walls. Warriors were standing over people who knelt in front of them. After that came prisoners in long chains, and then a row of figures in robes, who raised their hands to a sky full of strange stars.
 
-This had once belonged to someone important. Someone who demanded more than a simple grave.
+*This belonged to somebody important,* thought Valen. *And I don't think that he was very nice.*
 
-They entered a second chamber.
+At the bottom of the stairs, they entered a second chamber. It was larger than the first one, with a high dome held up by thick stone pillars, which were carved in the shape of guardians in armor. Old coins were lying all over the floor, some of them stuck together in lumps because of the damp. There were rings, pendants and brooches as well. Although corroded, they were probably still worth something.
 
-This one was larger, with a high, domed ceiling supported by squat stone pillars carved in the shape of armored guardians. Coins lay scattered across the floor: old, tarnished, some fused together by time and damp. Jewelry glinted here and there: rings, pendants, brooches, all corroded but still faintly valuable.
+For a moment, the adventurers' eyes lit up. Then they looked rather ashamed of themselves, as they had come here for Henrik and not for the jewelry.
 
-Grave goods.
+"There are ten sarcophagi, Master," Iris reported in his mind. "Six of them were looted a long time ago, and four have never been opened. I can sense some spirits inside, but they are asleep."
 
-Torren’s companions’ eyes lit up instinctively before guilt smothered the reaction. They were here for Henrik, not loot.
+*Then let's not wake them up,* thought Valen.
 
-Valen’s gaze swept the room, cataloging.
+Bending down, he picked up one of the coins and rubbed the dirt off with his thumb. It had a crest on it that he had never seen before. It was certainly older than the Empire.
 
-Ten sarcophagi. Six looted in the past. Four untouched. Spirit activity: present but quiescent. No awakenings yet.
+"This tomb must be older than your guild's records," he said to Torren. "Somebody has been here before us, but they did not take everything."
 
-He bent down, picked up a coin between thumb and forefinger, and brushed off the grime. The design was unfamiliar: an ancient crest that predated the current empire.
+"Isn't this..." The youngest of the adventurers swallowed. "Isn't this desecration?"
 
-"This tomb is older than your guild’s records, likely," Valen said. "It has been disturbed before, but not thoroughly."
+"The dead don't spend coins," said Amber with a small shrug. "They were put here as an offering. Nobody was expecting to get them back."
 
-"Is this..." one of the younger adventurers began, swallowing. "Is this not... desecration?"
+Valen put the coin into his pouch. Old coins were sometimes made from unusual alloys, or carried traces of an enchantment that had long gone out of use, so he wanted to have a proper look at it later.
 
-Amber shrugged slightly. "The dead do not spend coins. Grave goods were always meant to be offerings, not investments."
+"We can argue about it when we are outside again," said Amber. "First, we have to find your senior."
 
-Valen flicked the coin once, then slipped it into a pouch, not out of greed, but as a potential data point. Old currencies sometimes carried unique alloys, trace enchantments, or clues about lost enchantment traditions.
+Torren nodded gratefully and checked his tracker. The needle turned slowly and pointed at the far corner of the chamber, which the light of the lanterns did not reach.
 
-"We can argue ethics later," Amber said. "For now, we find your senior."
+They walked over to it. Behind the last pillar, there was a narrow passage that led even further down. In contrast to the smooth walls of the chamber, this passage was rough and still had the marks of pickaxes.
 
-Torren checked the tracker again. The needle turned, pointing toward a far corner of the chamber where the shadows seemed deeper.
+"This tunnel is much newer than the rest," said Valen. "Somebody dug it from the inside."
 
-There, half-hidden behind a pillar, a narrow passage slanted even further downward. The stone here was different: less refined, more recent. Excavation rather than original construction.
+"Grave robbers?" asked one of the adventurers.
 
-Valen’s eyes narrowed.
+"Maybe. But grave robbers would have taken the coins first." Valen did not like the look of the passage very much. "Let's wait here for a moment."
 
-"That tunnel was dug later," he said. "Someone expanded this tomb from within."
+Iris had already sent Terminal D ahead. The little spirit drifted down the tunnel, around several bends, and out into another chamber.
 
-"Grave robbers?" one of the adventurers suggested.
+"Master," said Iris, who did not sound cheerful at all. "There is fresh blood here. It is human and comes from more than one person. And there is a ritual circle."
 
-"Possibly," Valen said. "Or someone with more specific needs."
+Following that, she showed him what the ghost was seeing.
 
-He gestured silently.
+The chamber was wide and round. Symbols had been carved all over the floor, their grooves filled with blood, which was still wet in places. In the middle of the circle, a man was lying unconscious in chains. He looked about thirty-five years old, with broad shoulders, many scars and the aura of a Rank 3 warrior.
 
-Terminal D drifted ahead, slipping through the new passage without disturbing so much as a grain of dust. The tunnel twisted, descended, then opened into another chamber.
+*That has to be Henrik,* thought Valen.
 
-This one was different.
+Four people in hooded robes were standing around him and chanting in low voices. Three of them were somewhere between Rank 3 and Rank 4. But the fourth one was different. His presence was so heavy that Valen could feel it even through the ghost.
 
-Master, Iris’s voice sharpened, dropping its usual light tone. Detecting recent blood. Human. Multiple bodies. And... a ritual circle.
+"He is at Rank 6, Master," said Iris quietly.
 
-The mental image streamed into Valen’s awareness.
+With every word of the chant, more mana sank into the circle, and the lines on the floor pulsed in a slow rhythm. Instead of their voices, the rhythm seemed to follow something else, something that was far away.
 
-A wide, circular chamber, its floor inscribed with a complex array of symbols carved directly into the stone. Fresh blood traced the grooves, still glistening wet in places. At the circle’s center lay an unconscious man bound in chains: broad-shouldered, scarred, mid-thirties. Rank 3 warrior, if the density of his physique and the remnants of aura around him were any indication.
+"They are matching it to the Convergences," said Iris. "There are three of them within about five kilometers of here, and all of them are in their growth phase. The ritual is feeding on them, and it is doing so very efficiently."
 
-Henrik.
+Terminal D moved to the side to get a better view. At that moment, one of the robed men stopped chanting and turned his head, as though he had smelled something. He looked straight up at the ghost.
 
-Around the circle stood four robed figures, hoods up. Power clung to them in uneven layers: three at Rank 3 to 4, and one whose presence pressed against the air even through the spirit’s senses. Rank 6, easily. 
+He could not have seen it. But he raised his hand and made a quick gesture, which sent a wave of mana rolling through the entire chamber. It felt like sand grinding on glass, and the picture in Valen's mind flickered.
 
-They were chanting, voices low and steady, weaving mana into the air in slow, deliberate patterns. Each word sank into the circle beneath their feet, feeding lines of power that pulsed in time with a distant, unseen rhythm.
+"That was a detection spell," said Iris. "It is a crude one, but very wide. It brushed against me."
 
-They are synchronizing with Convergences, Iris murmured. Growth phase alignment. Efficiency: high.
+"Somebody is watching us," the robed man said to the others. "It is divination magic, coming from above."
 
-Just as Terminal D began to drift sideways for a different angle, one of the robed figures stiffened. His head turned, hood shifting slightly as if he had caught a scent on the air.
+"Then deal with it," said the Rank 6 coldly, without even turning around. "Nothing is allowed to interrupt the ritual."
 
-His gaze snapped upward.
+When he snapped his fingers, three more people stepped out of the shadows along the walls. They wore light armor and masks, and had already drawn their weapons. They walked towards the new tunnel, the one that led up to Valen and the others.
 
-He could not see the spirit construct, but his hand rose, fingers curling in a quick, practiced gesture. A ripple of mana swept through the chamber, like a wave of fine sand grinding against glass.
+Before the next wave could catch the ghost, Iris pulled it back into the rock.
 
-Terminal D flickered.
+---
 
-Detection spell, Iris reported. Crude, but wide enough to brush my projection. Spiritual interference rising.
-
-The lead ritualist did not break his chant, but his voice deepened, forcing the others to adjust their cadence. Without looking away from the circle, he snapped his fingers.
-
-Three additional figures detached themselves from the shadows near the walls: lesser cultists, armored lightly, faces masked, weapons already drawn.
-
-"Someone watches," one of the robed men said between verses. "Divination magic. From above."
-
-"Deal with it," the Rank 6 ritualist said coldly. "The ritual takes precedence. Nothing breaks."
-
-The three lesser cultists moved toward a side tunnel, the same new passage that led up, toward Valen’s group.
-
-Terminal D withdrew, slipping back through stone, evading the tightening net of detection.
-
-Back in the upper chamber, Valen’s eyes opened.
+Valen opened his eyes. Everybody was looking at him.
 
 "They have detected us," he said.
 
-Amber’s expression hardened. "And?"
+"Who has?" asked Amber, who had become serious at once.
 
-"There are four ritualists," Valen said. "One is Rank 6. They are performing a blood ritual anchored to three Convergences which are likely happening outside in around five kilometeres range. Henrik is the core sacrifice."
+"There are four people down there, performing a blood ritual. It is tied to three Convergences, which should be somewhere above us, within five kilometers or so." Valen hesitated, but there was no gentle way to say the rest. "One of them is at Rank 6. And Henrik is in the middle of the circle. He is the main sacrifice."
 
-Silence fell over the adventurers.
+They took the news in silence.
 
-Rank 6.
+"Rank 6?" Torren's voice cracked, so he had to try again. "Are you certain?"
 
-For guild-trained Rank 1s, the difference might as well have been the gap between man and mountain.
+"Yes. I am sorry."
 
-"Rank..." Torren’s voice cracked. He swallowed and tried again. "Rank 6? Are you certain?"
+Most of them were only at Rank 1. For them, fighting a Rank 6 was like fighting a landslide, no matter how many of them there were.
 
-"Yes."
+Mara was holding her staff so tightly that her knuckles had turned white. "Then we can't fight them," she said. "Not even with your help."
 
-The word landed like a stone.
+"No," said Valen. "We would be dead before we got through the door."
 
-Mara’s knuckles whitened around her staff. "Then we cannot fight them. Not even with your help."
+"But Henrik..." Torren took half a step towards the tunnel and stopped again.
 
-"Correct," Valen said. "We would be erased before we crossed the threshold."
+"He is going to die, whether we go down there or not," said Valen quietly. "Once the ritual is halfway done, nobody can save him anymore, and they will be there very soon."
 
-Torren took a half-step forward, then stopped himself. His eyes were wide, staring, caught between fury and despair.
+Amber gave him a sharp look. But she did not contradict him, because it was true.
 
-"But Henrik—"
+Torren shook his head. "There must be something we can do."
 
-"Is about to die regardless," Valen said quietly.
+"There is, but we can't do it here. You have to go back to the surface as fast as you can," said Valen. "Find the Watcher, or anybody else who is at Rank 6. Nobody else can stop these people."
 
-Amber shot him a sharp look, but did not contradict him.
+"You are asking us to leave him behind."
 
-Truth was rarely comforting.
+"If you stay, all of you will die too. Your guild will lose six people instead of one, and it will not help Henrik at all. But if nobody up there knows about the ritual, then many more people are going to die with him." He tried to say it as kindly as he could.
 
-Torren shook his head violently. "There must be something—"
+Torren's shoulders were trembling. Jens and Kalla looked sick.
 
-"There is," Valen said. "But not here. Not with us."
+"We could at least try to break through," whispered Torren. "If there is any chance to reach him..."
 
-He met each of their gazes in turn, letting the weight of his words settle.
+"There isn't. They already know that we are here, and they have sent three people up the tunnel. We will stay behind and hold them back until you are outside."
 
-"You must run," he said. "Return to the surface. Find the Watcher or any other Rank 6 present. Only they can confront what is below."
+"We can keep them busy," Amber agreed. "You can't. Please, just go."
 
-Torren’s jaw clenched. "You are asking us to abandon Henrik."
+Mara closed her eyes. By the time she opened them again, she had made up her mind.
 
-"I am telling you that if you stay, you will die," Valen replied. "Then your guild will lose five more members for nothing. Henrik’s fate is sealed the moment the ritual reaches its midpoint. The only way to honor him now is to ensure that his death does not also doom everyone above."
+"Torren," she said softly. "If we did something this stupid for him, Henrik would break our legs and carry us out himself. You know that."
 
-His tone remained calm, but he watched their reactions carefully.
+Torren did not answer.
 
-Torren’s shoulders trembled. Jens and Kalla looked sick. Mara’s eyes were haunted, but clear. She understood the arithmetic of survival.
+"Do you remember the mountain pass?" Mara went on. "He stayed behind so that the rest of us could get away. He would tell us to do the same thing now."
 
-"We can at least try to break through," Torren whispered. "If there is a chance to reach him—"
+Torren pressed his hand over his eyes. It took him a while, but in the end he lowered it again and nodded.
 
-"There is not," Valen said. "They are already aware of us. They have sent hunters up the tunnel. We will hold the rear and buy you time to reach the surface."
+"All right," he said hoarsely. "We will go." He turned to Valen. "If he survives this... if there is anything left of him..."
 
-Amber nodded once. "We can stall them. You cannot."
+"We will do what we can," said Valen. He did not want to promise more than that. "Now hurry, please."
 
-Mara closed her eyes briefly, then exhaled. When she opened them again, the indecision was gone.
+The five of them turned around and ran back to the stairs. Torren looked over his shoulder once. Then he was gone as well, and the sound of their boots slowly faded away.
 
-"Torren," she said softly. "Henrik would break our legs and drag us out himself if we tried something this foolish."
+---
 
-Torren flinched.
+"How many are coming?" asked Amber. She was moving her fingers to loosen them up, and mana had already gathered around her hands.
 
-"He stayed behind on that mountain pass so the rest of us could retreat," Mara continued, voice low. "This is no different."
+"Three. Two of them are at Rank 2, and one is at Rank 3. They were sent to get rid of the witnesses."
 
-Slowly, painfully, Torren’s shoulders slumped. He pressed a hand over his eyes for a heartbeat, then dropped it.
+"They are going to be disappointed, then," said Amber.
 
-"Fine," he said hoarsely. "We will go."
+Valen walked further into the chamber and stopped between the stairs and the tunnel, where he could block the way. There was a faint trembling in the floor, and the mana in the air was becoming restless.
 
-He looked at Valen, desperation burned down to a small, hard ember.
+"Forty meters, Master," said Iris. "They are walking one behind the other, and they have not sent anybody ahead to look. I think they are either very confident or very careless."
 
-"If he survives," Torren said, "if there is anything left of him—"
+*Careless, I hope,* thought Valen. *The confident one stayed downstairs.*
 
-"We will do what we can," Valen said. "Now move. Time is not our ally."
-
-The adventurers hesitated only a moment longer, then turned and began retracing their steps, boots clattering against stone. Torren looked back once, face tight, then vanished into the tunnel’s darkness.
-
-Their footsteps faded.
-
-Amber rolled her shoulders, flexing her fingers as mana began to gather around her once more.
-
-"How many?" she asked.
-
-"Three," Valen said. "Lesser cultists. Rank 2, 2, and 3. Their task is to eliminate witnesses, not hold the line."
-
-"Unfortunate for them," Amber murmured.
-
-Valen stepped farther into the chamber, placing himself between the stairway and the passage that led deeper. The air felt heavier now, a faint vibration running through the stone underfoot.
-
-The mana was getting chaotic.
-
-"Iris," he said silently. "Mark their approach."
-
-Already done, Master, she replied. Range: forty meters and closing. Formation: staggered line. No scouts. Confident or careless.
-
-Careless, Valen decided. The confident ones are already chanting.
-
-He lifted his hand.
-
-"Amber."
+He raised his hand. "Amber?"
 
 "Yes?"
 
-"Do not overdo it," he said. "We are not here to impress them."
+"Please don't overdo it. We only have to slow them down. We don't have to impress anybody."
 
-Her smile was thin. "No promises."
+"I can't promise you that," said Amber with a thin smile.
 
-Valen drew barrier mana to his palm: dense, resilient, meant to form walls and domes. Instead of letting it solidify, he compressed it into a thin, circular frame no wider than his forearm. Around that frame he wound streams of sand and water, fine as dust and sharp as broken glass.
+Valen gathered his mana for a barrier. It was meant for walls and domes, which made it dense and very hard to break. But this time, he squeezed it into a thin ring, about as wide as his forearm was long. Following that, he wrapped it in water, mixed a lot of fine sand into the water, and let it spin around the ring as fast as it could go.
 
-The construct hummed as it took shape: a spinning ring of translucent force, its edge blurred by the high-speed flow of grit-laden water.
+In his past life, factories had used water and sand to cut through steel plates. He had always wanted to try it with magic. The result was a compound spell with a rather long name: Chakra of Water Jet.
 
-Compound Spell: Chakra of Water Jet.
+After he had made a second one for his other hand, the two rings floated in front of him with a low hum, tilting whenever he moved his fingers.
 
-He formed a second to mirror the first.
+"They are here," said Amber. Her eyes were glowing.
 
-The pair hovered in the air before his hands, spinning lazily. Each subtle shift of his fingers altered their angle and trajectory.
+The first cultist rushed out of the tunnel. He was a tall man in leather and half-plate, with a mask that covered everything except for his eyes. Something dark and oily was dripping from his curved blade. As soon as he saw them, he swung it at Valen without a word.
 
-"They are close," Amber said, her eyes glowing.
+Valen flicked his wrist, and one of the rings shot forward.
 
-He nodded.
+The cultist raised his blade to knock it aside. But the ring ate its way straight through the metal, and the front half of the blade fell on the floor. Next, it scraped across his breastplate. The steel screamed, and blood came out of the groove that it left behind.
 
-The first cultist burst into view at the tunnel mouth: a tall man in layered leather and half-plate, mask concealing everything but his eyes. He carried a curved blade that dripped faint, oily darkness.
+The man stumbled back. Valen bent his fingers, and the ring turned around in the air and hit him in the back of his knees. His legs folded under him.
 
-He saw Valen and Amber and moved without a word, blade coming up in a smooth killing arc.
+He had no time to scream. A ray of golden light flew past Valen's shoulder and struck him in the middle of his mask. After that, he lay still.
 
-Valen flicked his wrist.
+The other two came out of the tunnel a moment later. Having seen what happened to the first one, they were more careful. One went to the left with a staff, which was crackling with dark lightning. The other went to the right, already chanting, with shadows winding around his hand.
 
-One of the spinning rings shot forward with a low, grinding whine. The cultist twisted, blade lashing out to parry the strange construct.
+*These two are better,* thought Valen.
 
-It did not parry cleanly.
+The one with the staff struck first. A bolt of black lightning shot across the chamber and crashed into a barrier, which Amber had raised in front of them. The floor shook, and there was a smell of burned dust.
 
-The chakra caught the blade’s edge and bit into it, the spinning sand-and-water sheath tearing through darkened metal like a grindstone through rotten wood. Sparks and flecks of shadow flew. The weapon’s tip sheared away.
+In the meantime, the other one threw his shadows at them. They were as thin as needles, and dozens of them came around the barrier from both sides.
 
-The chakra continued unhindered, grazing across the cultist’s breastplate.
+Valen stepped forward and sent his second ring to meet them. It flew back and forth, grinding every needle it touched to pieces.
 
-Armor that had shrugged off blades and low-tier spells screamed under the assault. A ragged groove appeared across the metal, followed by a spray of blood as the force bit through into flesh.
+His first ring went after the man with the staff, who jumped aside. As the ring followed him, he held up his staff to protect himself. The ring cut it in half and took his arm along with it.
 
-The cultist staggered, choking.
+He screamed. The dark lightning burst out of the broken staff and burned black marks into the walls and the ceiling. Before he could recover, Amber cast a small, thin bolt of light, which went straight through his chest. He fell down and was silent.
 
-Valen twitched his fingers. The chakra curved midair and whipped back, striking the man across the back of his knees.
+With both of his companions down, the last cultist stopped chanting. He gathered his shadows around his legs and tried to run back into the tunnel.
 
-Bone and tendon parted. The man went down hard, legs folding.
+Valen could not let him go, as he would have told the others how few of them there were. He sent both rings after him at once. The first one struck his hands to keep him from finishing his spell. The second one cut through his leg, which made him collapse at the entrance of the tunnel.
 
-He did not have time to scream.
+Amber ended it quickly with one more ray of light.
 
-Amber’s light lanced past Valen’s shoulder and struck his mask. Golden radiance flared, then faded, leaving nothing but a charred ruin where his head had been. His body twitched once and lay still.
+After that, it was quiet in the chamber again, except for the dripping of water somewhere in the dark. The whole fight had lasted less than a minute.
 
-The second and third cultists appeared an instant later, one with a staff crackling with dark lightning, the other already mid-chant, shadows coiling around his outstretched hand.
+Valen let the rings fall apart, and the wet sand pattered on the floor. His heart was beating as slowly as before. He was rather surprised by how calm he was.
 
-They did not charge blindly. They spread out, one to each side of the tunnel mouth, seeking angles.
+"That went well," said Amber, slightly out of breath.
 
-Competent, then. Just not enough.
+"Yes. But sooner or later, somebody will notice that they are not coming back," said Valen. "Let's go. I don't think we can delay them any longer without getting into real trouble."
 
-The staff-wielder thrust his weapon forward. Black lightning snarled down the passage, slamming into the solid barrier Amber threw up almost casually. The stone under their feet vibrated with the impact, the air filling with the smell of ozone and burnt dust.
+They hurried up the stairs.
 
-The shadow-caster launched a swarm of needle-thin darkness, each tendril seeking exposed flesh.
+"I sent Terminal D back for one last look, Master," said Iris quietly. "Henrik is not breathing anymore."
 
-Valen stepped into the gaps.
+Valen kept on climbing. He had expected it, but he had still hoped to be wrong. *How am I going to tell Torren?* he thought.
 
-His second chakra spun out, intercepting the shadow-needles. Each tendril that touched the ring was shredded, dispersed by the relentless current of grinding stone. The air hummed as mana collided, broke, and dissipated.
+They went past the broken Draugr and back into the tunnels above. On the way, it became easier to breathe. But the trembling in the stone was still there, like a heartbeat that was not quite regular.
 
-He shifted his stance, sending the first chakra arcing toward the staff-wielder.
+"Master, the mana outside is becoming very unstable," said Iris. "It is getting worse every minute."
 
-The man tried to dodge, but the spinning construct curved with him, tracking his movement. He raised his staff defensively, but the chakra tore it in half and continued, biting deep into his arm.
+*Outside?* thought Valen. He had hoped that the bad part was behind them.
 
-He screamed, dark lightning bursting uncontrolled from the severed limb, scorching the walls and ceiling.
-
-Amber seized the opening. Her next spell was smaller than the one in the Draugr chamber, but far more focused: a concentrated bolt of golden light that punched cleanly through his chest.
-
-He fell without another sound.
-
-The remaining cultist cut his chant short and tried to retreat, shadows gathering around his legs.
-
-Valen did not let him.
-
-He stepped forward, sending both chakras at once. One sliced across the man’s arms, shredding tendons and severing fingers before he could complete a defensive seal. The other struck low, carving through muscle and bone.
-
-The cultist collapsed in a spray of blood and stone dust.
-
-Amber ended it with a sharp, precise burst of light.
-
-The echoes of the brief, brutal engagement faded, leaving only their harsh breathing and the dripping of blood onto ancient stone.
-
-"Efficient," Amber said.
-
-Valen dispelled the chakras. The spinning rings unraveled into harmless motes of mana that faded into the air.
-
-His heart rate had barely changed.
-
-"Let us go," he said. "We have delayed them as much as we safely can."
-
-They moved quickly, following the adventurers’ trail back up the tunnels. The air grew marginally less oppressive with each step, though the faint thrumming underfoot remained, like a distant heartbeat gone wrong.
-
-External fluctuations increasing, Iris reported.
-
-External, Valen thought. Above ground, then.
-
-They climbed the last stretch of stairs and emerged back into the upper passageways that led toward the valley.
+He kept it to himself, as Amber was already walking as fast as she could. In front of them, the tunnel was still climbing towards the valley.

@@ -5,172 +5,164 @@ chapterTitle: "The Competition"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The morning sun had barely crested the horizon when Valen made his way through the estate's corridors, heading toward the administrative wing where Head Maid Beatrice managed the household affairs. He found her in her usual office, already awake and reviewing the day's schedules with practiced efficiency.
+Early the next morning, Valen went to see Head Maid Beatrice in the administrative wing of the mansion. Although the sun had barely come up, she was already in her office, going over the schedule for the day.
 
-"Young Master Valentine," she greeted him with a respectful nod, her stern but not unkind face softening slightly. "How may I assist you this morning?"
+"Good morning, Young Master Valentine," she greeted him with a respectful nod. She was known to be strict, but her face softened when she saw him. "How may I help you?"
 
-"Beatrice, I need some funds for personal expenses," Valen explained. "Training materials and such."
+"Good morning, Beatrice. I need some funds for personal expenses. Training materials and such."
 
-The head maid studied him for a moment, then produced a small leather pouch from a locked drawer. "Your mother left instructions before her departure. She wanted to ensure all your reasonable needs would be met." She counted out ten gold coins (a substantial sum for most people) and placed them in Valen's palm. "Please use these wisely, Young Master."
+After studying him briefly, Beatrice unlocked a drawer and took out a small leather pouch. "Your mother left me some instructions before she departed. She wanted all your reasonable needs to be met." She counted out ten gold coins and handed them to him in the pouch. It was a substantial sum for most people. "Please use them wisely, Young Master."
 
-Valen juggled the pouch in one hand, feeling its satisfying weight, and thanked her before departing. His next destination was the guards' barracks, where he needed to find a certain young man who'd sold him the Soul Crystal the previous night.
+"I will. Thank you, Beatrice."
 
-The poor guard was deep in the exhausted sleep that only comes after a long night shift. Valen felt somewhat guilty about waking him, but necessity overrode courtesy. After several persistent knocks, the guard stumbled to his door, bleary-eyed and confused.
+Leaving the office, Valen headed to the guards' barracks to look for the young guard who had sold him the Soul Crystal last night. The poor man had just finished his night shift and was fast asleep. Valen felt guilty about waking him up, but he had no other choice. He had to knock several times before the guard stumbled to the door with half-open eyes.
 
-"Young Master Ashford?" he mumbled, trying to shake off sleep. "Is something wrong with the crystal?"
+"Young Master Ashford?" he mumbled. Once he had woken up properly, he became worried. "Is something wrong with the crystal?"
 
-"No, nothing like that," Valen assured him, producing five of the gold coins. "I need your help with something else. I need you to find a skilled craftsman who can create a protective shell for this Soul Crystal." He showed the guard the dark marble-like crystal. "Something that will suppress all mana fluctuations and prevent detection."
+"No, no, it is fine. I need your help with something else." Valen showed him the dark crystal. "Can you find me a skilled craftsman who can make a protective shell for it? It should suppress all the mana fluctuations." He took out the pouch and gave him all ten coins. "Half of this is for the craftsman, and the other half is for your trouble."
 
-The guard's eyes widened as the gold coins caught the morning light. Five gold was more than he earned in several months. "I—yes, Young Master! I know exactly who to approach. There's a master craftsman in the artisan district who specializes in Soul Crystal work."
+The guard stared at the gold. Five gold coins were more than he earned in several months. "Yes, Young Master! I know just the person. There is a master craftsman in the artisan district who only works on Soul Crystals."
 
-"Can you have it completed by this evening?"
+"Can he finish it by this evening?"
 
-"Absolutely! I'll leave immediately!" The guard was suddenly very awake, practically vibrating with energy as he accepted the coins and the crystal.
+"He will! I will leave right now!" Now wide awake, the guard took the coins and the crystal and hurried off to get dressed.
 
-As the guard hurried off to get dressed, Valen couldn't help but feel a twinge of vulnerability. With the Soul Crystal away from his possession, his newfound advantage was temporarily out of reach. If something happened, if the crystal was lost or stolen, all of their careful planning would be for nothing.
+Walking away, Valen felt uneasy. Without the crystal, he was just an ordinary Rank 1 Mage again. If the guard lost it, or if somebody stole it from him on the way, all their work would be for nothing. Worrying about it would not help, so he decided to spend the day in the one place where he could forget about it.
 
-The anxiety drove him to seek refuge in the one place where he could be productive while waiting: the grand library of Duke Ashford's estate.
+---
 
-The library was a magnificent space, three stories tall with towering shelves packed with centuries of accumulated knowledge. Morning light streamed through tall windows, illuminating countless leather-bound volumes in various states of age and preservation. The smell of old paper and ink hung in the air like incense.
+The grand library of Duke Ashford's estate was three stories tall. The shelves went all the way up to the ceiling, packed with books that had been collected over centuries. Some of them were so old that their leather covers were falling apart. The morning light came in through the tall windows, and the whole place smelled of old paper and ink.
 
-This is what I imagined noble libraries would be like, Valen thought as he settled into one of the comfortable reading chairs. The novel never really described spaces like this properly.
+*This is exactly how I imagined a noble library,* thought Valen as he sat down in one of the reading chairs. It was a very comfortable chair. *The novel never described places like this properly.*
 
-As he settled in, Iris's cheerful voice chimed in his mind. "The previous Valen didn't realize I could record and analyze books instantly. He spent his days reading each book word by word, struggling through the difficult passages."
+"The previous you did not know that I can record a book instantly," said Iris cheerfully. "You used to read them word by word, Master. You suffered a lot with the difficult parts."
 
-"So now we can consume the entire library in just a few days?" Valen asked, excitement building.
+"So now we can go through the entire library in a few days?"
 
-"Precisely. Let's begin."
+"Precisely. Let us begin!"
 
-Valen selected a new book from the nearest shelf (A History of Magic in the Last Decade) and began flipping through its pages at a pace that would seem absurdly fast to any observer. He wasn't actually reading in the traditional sense; he was simply exposing each page to his field of vision for a fraction of a second while Iris's capabilities did the real work.
+From the nearest shelf, Valen picked up a book titled *A History of Magic in the Last Decade* and began to flip through it. He was not reading it. He only had to look at each page for a fraction of a second, and Iris did the rest.
 
-Most of the books in the library were written in Praxian, the ancient language used by mages across the entire continent. The former Valen had learned to read Praxian during his childhood education, but actually comprehending complex texts in the archaic language was mentally exhausting work.
+Most of the books were written in Praxian, the old language used by mages all over the continent. Although Valen had learned it as a child, reading anything complicated in it was still exhausting. For Iris, it was no trouble at all. She translated each book, analyzed it and compared it with everything she already knew.
 
-But Iris's language processing capabilities made such difficulties irrelevant. She absorbed the visual information, translated the Praxian text, analyzed the concepts, cross-referenced them with previously acquired knowledge, and organized everything into digestible packets of understanding.
+After she was done with a book, she used Dream Learning to pass on the important parts to him. So Valen would close his eyes for a few minutes and wake up knowing the whole book. In between, he had some tea.
 
-Once she'd processed a complete book, she used the Dream Learning function to transfer the essential information directly to Valen's memory. He would close his eyes for a few minutes, experience what felt like hours of compressed learning in a dreamlike state, and wake with complete comprehension of the material.
+The old librarian, who had served the Ashford family for forty years, watched all this from his desk. As far as he could see, the Young Master would flip through a book without reading a single word, take a nap, and reach for another one. The old man shook his head and sighed deeply.
 
-To any external observer, Valen spent most of the day in a comfortable chair, alternately sleeping and lazily flipping through books he barely seemed to glance at.
+Valen noticed the look on his face. *If only you knew,* he thought, and turned another page.
 
-The old librarian, who'd served the Ashford family for forty years, watched this performance from his position at the central desk. He couldn't help but sigh deeply, shaking his head at what he assumed was the typical behavior of a privileged noble youth pretending to study while actually napping.
+---
 
-If only you knew, Valen thought with mild amusement, catching the librarian's disapproving look.
+By the time the young guard came back, the sun was setting behind the library windows. His face was red, as he had run most of the way, but he looked very proud of himself.
 
-As the sun began its descent toward the horizon, painting the library's windows in shades of orange and gold, the young guard returned. His face was flushed with exertion (he'd clearly been running) but his expression was triumphant.
+"Young Master!" he called out. When the librarian glared at him, he lowered his voice to a whisper. "Young Master, it is done."
 
-"Young Master!" he called out, then immediately lowered his voice when the librarian shot him a withering glare. "Young Master," he repeated in a whisper, approaching Valen's chair. "I've returned with your commission."
+Taking out a small velvet pouch, he carefully placed the Soul Crystal in Valen's hand. It was now covered in a golden shell, engraved all over with flowing Ancient Praxian runes, which seemed to move slightly in the evening light. The shell fit the crystal so perfectly that it looked like it had grown there.
 
-He produced a small velvet pouch and carefully extracted the Soul Crystal. Valen's breath caught. The dark crystal was now encased in an exquisite golden shell, intricately engraved with flowing Ancient Praxian runes that seemed to shimmer and shift in the fading light. The craftsmanship was exceptional: the shell fit the crystal perfectly, like it had been grown rather than constructed.
+*It's beautiful,* thought Valen, turning it over. *The runes alone are worth studying.*
 
-Beautiful, Valen thought, turning it to catch the light. The runes alone are worth studying.
+"The craftsman is a true master," the guard explained. "He assured me that the runes will hide the mana completely. Nobody will know that you are using it, unless they take it from your hand and examine it."
 
-"The craftsman was a master of his art," the guard explained proudly. "He assured me these runes will completely suppress all mana fluctuations. No one will be able to detect when you're using the crystal unless they physically examine it."
+Valen could not read Ancient Praxian runes yet, as it took years of study to learn them. But he would have to learn them sooner or later. Every spell and technique in this world was built out of these runes. They were the language in which mages gave orders to nature.
 
-Valen accepted the crystal, feeling its familiar weight now wrapped in protective gold. He hadn't learned to read Ancient Praxian runes yet; that was a specialized skill that required years of study to master. But he would need to study them eventually. These runes were the fundamental building blocks of all spells and techniques, the written language through which mages commanded natural forces. When activated with mana, they could manifest the supernatural and extraordinary.
+"It is excellent work," said Valen, and he meant it. "Thank you for your help. You have earned your gold."
 
-"Excellent work," Valen said, genuinely impressed. "You've earned your payment."
+"It was my pleasure, Young Master! Oh, and I met the Grand Warrior on my way back. He asked me to tell you that everybody has to gather at the training grounds tomorrow morning."
 
-The guard hesitated, then added, "Young Master, on my way back the Grand Warrior asked me to inform you that you are to convene in the training ground tomorrow morning."
+Valen nodded and wished him a good night. But as soon as the guard was gone, he grumbled, "They only gave us one day of rest!"
 
-Valen nodded, dismissing him with thanks. After the guard departed, he couldn't help but mutter, "They only gave me one day of rest!"
+He spent the evening in his room, testing the crystal with its new shell. Iris could still activate Mana Link through it without any trouble, and no light or mana leaked out. To anybody else, it would look like an expensive piece of jewelry.
 
-Valen spent the evening in his room, familiarizing himself with the shelled crystal, testing its responsiveness. Everything worked perfectly; Iris could still activate the Mana Link spell through the Soul Crystal, and the golden shell prevented any external detection. To anyone else, it would appear to be nothing more than an expensive piece of jewelry.
+---
 
-The training grounds looked different in the morning light, more imposing somehow. Valen arrived to find six others already assembled: his cousins and the children of his grandfather's retainers, all of them having successfully formed their mana cores.
+When Valen arrived at the training grounds in the morning, the other five were already there. They were his cousins and the children of his grandfather's retainers, all of whom had formed their mana cores, just like him.
 
-Only six out of the original fifteen had succeeded in becoming Rank 1 mages. Even with access to top-grade Origin Core Potions that cost small fortunes, the failure rate was staggering. This stark reality illustrated just how difficult it was to enter the world of the extraordinary.
+Only six out of fifteen had succeeded. Even with the best Origin Core Potions, which cost a small fortune each, more than half of them had failed. It showed how difficult it was to become a mage or a warrior.
 
-Valen knew from the novel that with the ordinary-grade potions available in the common market, the success rate dropped to barely one in a hundred. The main protagonist had fought desperately with his cousins in his middle-class merchant family just to secure a single top-grade potion, facing opposition from relatives who thought the investment was wasted on him. Typical main character stuff, Valen thought with mild amusement.
+Valen knew from the novel that it was far worse for ordinary people. With the potions sold in the common market, barely one in a hundred succeeded. The protagonist, who came from a middle-class merchant family, had to fight his own cousins to get a single top-grade potion. His relatives had insisted that it would be wasted on him. *Typical main character stuff,* thought Valen.
 
-But at this point in the story's timeline, that protagonist had already succeeded in becoming a Rank 1 Mage and was traveling toward the capital. Their paths would cross soon enough at the Radiant Academy.
+By now, that protagonist should have become a Rank 1 Mage. He was probably on his way to the capital already, and they would meet at the Radiant Academy soon enough.
 
-I wonder what he's like in person, Valen mused. The novel made him seem larger than life, but everyone's just... human when you meet them.
+*I wonder what he is like in person. In the novel he seemed larger than life. But maybe he is just a normal person, like everybody else.*
 
-Grand Warrior Theodore stood before them, his massive frame somehow even more imposing in the morning light. His scarred face broke into an approving smile as he surveyed the assembled youths.
+Grand Warrior Theodore was standing in front of them with his arms crossed. In the morning light, he looked even bigger than usual. But today there was a smile on his scarred face.
 
-"I should start by congratulating you six," he announced, his voice carrying easily across the grounds. "Bravo. You have crossed the threshold and entered the world of the extraordinary." He clapped his huge hands together, the sound echoing like thunder.
+"First of all, I should congratulate the six of you," he announced. "Bravo! You have crossed the threshold and entered the world of the extraordinary." He clapped his huge hands together, which sounded like thunder.
 
-"Thank you for your teachings, Grand Warrior!" the six responded in near-unison, bowing respectfully.
+"Thank you for your teachings, Grand Warrior!" the six of them replied together and bowed.
 
-Theodore nodded, accepting their gratitude. "Now that you've all become mages and warriors, you're eligible to join the Radiant Academy to further your growth and development."
+Theodore nodded. "Now that you have become mages and warriors, you can join the Radiant Academy and continue your training there. Some of you may be wondering why. You have an entire Duke's household behind you, with its own techniques and its own teachers. So why should you go to a school?"
 
-He paused, studying each face carefully. "Some of you might be wondering: why attend an academy at all? You have an entire Duke's household behind you, access to family techniques and resources. Why would you need formal education?"
+A few of them exchanged glances, as they had clearly been wondering just that.
 
-The question hung in the air. A few of the assembled youths exchanged uncertain glances.
+"The answer is simple. The techniques of the Ashford family are good, but there are only so many of them. Everybody's path is different. If ours does not suit you, you will hit a ceiling far below your true potential."
 
-"The answer is simple," Theodore continued. "The Ashford family's inheritance, while substantial, is ultimately limited in scope. If you rely solely on our family techniques, your growth will be stunted. You'll reach a ceiling far below your potential. This is because everybody's path is different."
+He walked up and down with his hands behind his back.
 
-He began pacing, his hands clasped behind his back. "This is precisely why all the powerful and extraordinary families of the Radiant Empire came together many generations ago to establish the Academy. Each family donated their most precious techniques and knowledge, pooling their inheritances to create a repository of power that no single family could match. This collective wisdom allows the next generation to grow without the limitations that would otherwise hold them back."
+"That is why the powerful families of the Radiant Empire came together many generations ago and founded the Academy. Each family donated its most precious techniques and knowledge to it. So the Academy has more than any single family could ever collect, and the next generation can grow without limits." He was plainly proud of it. "That is the foundation of our Empire's strength. In the years to come, you will be the pillars that support it."
 
-"This collaborative approach," he said with obvious pride, "is the foundation of the Radiant Empire's strength. You will grow to become the pillars that support our nation in the years to come."
+*And I will get to see all of it,* thought Valen. *Every technique and every theory that the novel only mentioned in passing.*
 
-And I'll get to see all of it, Valen thought. Every technique, every magical theory, everything the novel only hinted at.
+"Now, is there anybody here who does not want to attend the Academy?"
 
-"Now," Theodore's tone became more serious, "is there anyone here unwilling to attend the Academy?"
+Nobody moved.
 
-Silence. No one moved or spoke.
+"Good. I am glad that you understand what a chance this is. However," said Theodore in a more serious voice, "the Academy has strict standards. Normally, every applicant must pass the entrance examination, with combat trials and aptitude tests, and only the best are admitted. But because of its contributions, the Ashford family has been given five recommendation slots. Those five can enter without the examination."
 
-"Good. I'm pleased that everyone understands the opportunity before them."
+Hearing that, all six of them immediately looked at each other. It was not a difficult sum.
 
-Theodore's expression shifted, becoming more businesslike. "However, the Academy maintains strict admission standards. Normally, every applicant must pass through a rigorous entrance examination: combat trials, magical aptitude tests, and so forth. Only the best are granted admission."
+"As there are six of you, one of you will have to take the entrance examination like everybody else," said Theodore calmly.
 
-He paused for effect. "The Ashford family, due to our contributions and standing, has been granted five recommendation slots. These five can enter directly without examination."
+For a noble, that was more than an inconvenience. It would be a humiliation.
 
-The atmosphere immediately changed. All six youths looked at each other with new awareness, tension crackling between them like static electricity.
+"We will hold a competition to decide who that will be. Each of you will duel all the others. Whoever has the fewest victories will take the public examination."
 
-"Since there are six of you," Theodore stated matter-of-factly, "someone will have to go through the normal admission process and prove their worth through the entrance trials."
+*Ah, so that is why Marcus meets the main character during the examination,* thought Valen.
 
-The implications were clear. Being the one sent to the public examination wasn't just inconvenient; it was potentially humiliating.
+Marcus was a special case among his cousins. When he was five or six years old, he had traveled with his parents and gotten lost in some vast ancient ruins, along with his younger sister. According to the official story, they had been attacked by assassins, and both children had vanished without a trace.
 
-"We will hold a competition to determine who that person will be," the Grand Warrior explained. "Each of you will duel every other person here. Whoever achieves the fewest victories will be the one to attend the public examination."
+*I am pretty certain it was an inside job. Marcus belonged to the line of the official heir. His disappearance was too convenient for certain people in this family.*
 
-Valen's mind immediately connected the dots. Ah, so that's why Marcus faces the main character during the admission test in the novel.
+After that, everybody had assumed that he was dead, so the succession passed to another line. But about a year ago, Marcus had suddenly come back. He came back alone, as his sister had not survived.
 
-Marcus was unique among the cousins. When he was five or six years old, he'd gotten lost with his younger sister in vast ancient ruins while traveling with his parents. According to the official account, they'd been attacked by assassins. Both children had vanished without a trace.
+*He is practically a protagonist himself,* thought Valen. *I am fairly sure he teams up with the real one later on. But I only read the first hundred chapters.*
 
-I'm pretty certain it was an inside job, Valen thought darkly. Marcus was from the official heir's line. His disappearance was too convenient for certain family members.
+From what he remembered, Marcus had a strange bloodline ability that let him see a few seconds into the most probable future. The Origin Core Potion he had chosen also made him faster and more nimble. So he was clearly on the path of an assassin.
 
-After the incident, Marcus had been presumed dead, and the succession had been adjusted accordingly. But miraculously, about a year ago, Marcus had reappeared, alone. His sister had not survived.
+"You have ten days to prepare," said Theodore, which brought Valen back to the present. "The Academy opens its doors on the first day of Spring, fifteen days from today. We will hold the competition on the tenth day. After that, you will have five days to travel there and register."
 
-Marcus is basically a protagonist in his own right, Valen mused. I'm fairly sure he joins forces with the actual main character later in the story, though I only read the first hundred chapters before...
+The calendar in this world was somewhat unusual. The day had twenty-four hours, but the year had only four months, one for each season.
 
-From what Valen remembered, Marcus possessed a strange inherited ability: a bloodline skill that let him see a few seconds into the most probable future. Combined with the high-agility, high-dexterity abilities granted by his preferred Origin Core Potion, he was clearly developing along an assassin's path.
+"Until then, you may use the training grounds and spar with our soldiers from morning until evening. Take advantage of it, and find out what your new abilities can and cannot do." Theodore looked at them sternly one last time. "That is all. Prepare well, and do not disgrace the Ashford name."
 
-"You have ten days to prepare," Theodore announced, pulling Valen from his thoughts. "The Academy begins accepting new students on the first day of Spring, which is fifteen days from today. The competition will be held on the tenth day from now, giving you five days afterward to travel to the Academy and complete your registration."
+After he left, the four young men and two young women finally relaxed. Valen was about to go as well when he heard some loud voices behind him.
 
-The calendar in this world was unusual. While the 24-hour clock was standard, the year consisted of only four months, each corresponding to one of the four seasons.
+"Hey, wild boy," said one of his cousins with a sneer. "Why wait for the competition? We can beat you up right now and save everybody the trouble."
 
-"All of you may use the training grounds and spar with our soldiers from morning until evening," Theodore continued. "Take advantage of every resource at your disposal. Master your abilities. Understand your limits."
+"Yes, Marcus. Why don't you just volunteer for the examination? Then you won't have to embarrass yourself five times."
 
-He fixed them all with an intense stare. "That's all. Prepare well. Do not disgrace the Ashford name."
+"I heard he learned to fight by eating roots and running away from wolves. I am sure that will help him against real mages."
 
-The four young men and two young women visibly relaxed as the briefing concluded, the formal tension dissipating.
+Marcus did not answer them.
 
-Valen was about to leave when he heard a commotion behind him. Several voices raised in mockery, centered around a figure with distinctive features that marked him as different from the others.
+Valen sighed inwardly. *Main characters really attract this kind of nonsense like magnets. Thankfully, I never bullied him.*
 
-"Hey, wild boy," one of the cousins sneered. "Why wait for the competition? Want us to beat you down right now and save everyone the trouble?"
+The old Valen had never been unfriendly to Marcus. He had simply not cared about him. So the two of them were on neutral terms, which was a good position to be in, as Valen had read enough web novels to know. People who did not kick the hero when he was down usually lived longer.
 
-"Yeah, Marcus," another voice chimed in. "Maybe you should just volunteer to take the exam. Save yourself the embarrassment of losing every single match."
+So he turned around and walked back towards the library. Arguing with his cousins would only paint a target on his own back. Besides, he had a more practical problem to think about.
 
-"I heard you learned to fight by eating roots and running from wolves. That'll really help against trained mages."
+*How am I supposed to win these duels? I don't have a single offensive spell.*
 
-Valen couldn't help but sigh internally. Main characters attract this kind of nonsense like magnets. Thankfully, I never participated in bullying him.
+"The goblin's Soul Crystal contains the Air Bullet spell as well," said Iris. "It is a basic ranged attack, but it is effective."
 
-The original Valen had been indifferent to Marcus rather than hostile, which meant their relationship was neutral. In stories like this, neutral parties who didn't kick the protagonist when he was down often ended up as allies or at least avoided becoming enemies.
+"That's true. I can use that," said Valen. "But one basic spell won't be enough against five different people. If only I could buy a few more Soul Crystals with other skills..."
 
-Rather than getting involved in the developing conflict, Valen simply turned and walked away, heading back toward the library. He had no interest in pointless confrontations, especially ones that would paint a target on his back for when Marcus inevitably rose to prominence.
+He patted his pocket, which contained exactly zero gold coins.
 
-On the way, however, his mind churned with a more practical concern. How am I supposed to win these duels? I don't have any offensive spells or combat techniques.
+"But I am completely broke," he finished glumly.
 
-Iris's voice chimed in cheerfully. "The goblin's Soul Crystal contains the Air Bullet spell. It's a basic but effective ranged attack."
+"Do not worry, Master. An opportunity always turns up. For now, we should practice what we have."
 
-"That's true," Valen acknowledged. "I can use that. But one basic spell won't be enough against five different opponents with varying abilities. If only I could acquire more Soul Crystals with different skills..."
+Valen thought about it as he climbed the steps to the library. *She is right. I may only have one spell, but I can fire it all day long.*
 
-He patted his pocket, where exactly zero gold coins resided.
-
-"But I'm completely broke now," he finished glumly.
-
-"There are always opportunities, Master," Iris replied. "Perhaps we should focus on mastering what we have."
-
-Valen considered this. She's right. I might only have one spell, but I can fire it endlessly. 
-
-A small smile crossed his face. Besides, I've always wanted to see what a proper magic duel looks like up close.
+That cheered him up again. *Besides, I have always wanted to see what a proper magic duel looks like up close.*

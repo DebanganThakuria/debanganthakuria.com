@@ -5,400 +5,220 @@ chapterTitle: "The Eye Between Worlds"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The flare rose into the sky like a spear of red fire.
+The flare shot up into the sky and burst high above the trees. Most flares went out after a few seconds. This one stayed where it was and pulsed in a deep red, although the wind was pushing the clouds around behind it. With each pulse, a faint ripple went through the mana. Anybody from a guild would know what it meant.
 
-It burst above the treeline in a sharp bloom of light, then held its shape, hanging unnaturally steady against the roiling clouds gathering above the valley. Each pulse of crimson pushed faint ripples through the ambient mana, a pattern that any guild member would recognize.
+It was a distress signal. Every registered party carried one, and most of them never had to use it.
 
-Guild distress magic. Standard-issue for registered parties, and rarely used.
+The five adventurers were sitting on the slope outside the cave, trying to catch their breath. As Torren lowered his hand, the last sparks went out between his fingers. His shoulders were still shaking.
 
-The five adventurers sprawled on the slope outside the cave watched it with drawn faces. Torren lowered his hand, the last motes of spell-light fading from his fingers. His breathing was controlled, but his shoulders shook faintly.
+"It is done," he said. "I used pattern three. If there is a representative stationed anywhere nearby, he will see it."
 
-"It is done," he said. "Pattern three. Any stationed representative will see it."
+The others looked at each other. Usually, somebody would have made a joke about the paperwork, as the guild did not like it when people used pattern three for no reason. But today, nobody did.
 
-His companions exchanged looks.
+Fortunately, they did not have to wait for long.
 
-No one suggested it might be unnecessary.
+The ground began to tremble. Something was coming over the ridge in the west, much too fast for a beast or an ordinary warrior. After crossing the whole hillside in a few seconds, it landed about twenty paces in front of them. They had to cover their faces, as earth and pebbles were flying everywhere.
 
-The answer came faster than they expected.
+When the dust settled, an old man was standing there. He looked like a mercenary who should have retired years ago. His leather armor was worn, and there were pale scars on his forearms and his neck. He had a gray beard, and gray hair tied in a knot. On his back, he carried a heavy greatsword, whose leather hilt had become black from many years of sweat.
 
-The ground trembled.
+But his mana was so heavy that the air itself seemed to move out of his way.
 
-A shadow crossed the ridge to the west, a blur that moved too quickly to be a beast or ordinary warrior. Air buckled in its wake. The flare’s light shivered once as if acknowledging the newcomer.
+*Rank 6,* thought Torren, quickly standing up.
 
-Something slammed into the hillside twenty paces away.
+"Distress pattern three," said the old man in a very rough voice. "I am the appointed representative of the Guild State in Dawn Forest. Report."
 
-Soil erupted in a rough wave. Pebbles and chunks of stone skittered across armor and boots. Dust billowed outward, then thinned, revealing the figure at its center.
+"I am Torren of Ironvale, sir. We were searching for Henrik, a senior of our guild. He has been missing for three days, and the spirit tracker led us into that cave." Torren pointed at the entrance behind them. "There is an ancient tomb down there, with Draugr and spirits. And below that, somebody is performing a ritual."
 
-He looked like an aging mercenary.
+The old man's eyes narrowed. "What kind of ritual?"
 
-Thick cords of muscle pushed against the worn leather of his armor. Scars crossed his forearms and neck in pale lines. His beard, shot through with grey, framed a jaw like chiseled stone. Iron-grey hair, tied back in a rough knot, whipped slightly in the lingering turbulence.
+Torren tried to tell it in the right order, while the others added whatever he forgot. They told him about the circle that was filled with blood, the man in chains, the robed people around him, and the mana that was becoming heavier all the time.
 
-A heavy greatsword rested in a sheath across his back. The metal of the hilt was dull with use, the leather wrapping darkened by sweat.
+"There is a Rank 6 among them," said Mara quietly. "The others are around Rank 4. They noticed that somebody was watching them, and they sent three cultists after us. Two students from the Academy were with us, Valen and Amber. They stayed behind so that we could get out."
 
-But the mana around him throbbed like a contained storm.
+At the mention of another Rank 6, the old man only looked more awake than before.
 
-Rank 6. The air itself reacted to his presence, the ambient flows bending slightly, as if making way.
+"And you say that it has something to do with the Convergences?"
 
-The old man’s eyes swept across the five adventurers. They were sharp, cold, and very much awake.
+"Yes, sir. That is what the boy from the Academy said."
 
-"Distress pattern three," he said. His voice was rough, like gravel scraping over steel. "I am the appointed representative of the Guild State in the Dawn Forest. Report."
+"So we finally have it," the old man muttered. "The main ritual node." He broke into a grin, which made him look about thirty years younger. "We have been chasing these people for so long, and all we ever found were false circles and empty tunnels. And then you children walk right into the real one, because you were looking for a missing warrior."
 
-Torren swallowed once, then straightened, pulling his shoulders back despite his exhaustion.
+"Sir, our names are..." Mara began.
 
-"I am Torren of Ironvale," he said. "Our team was searching for our missing senior, Henrik. The spirit tracker led us into that cave." He pointed to the dark opening behind them. "We found an ancient tomb. Draugr. Spirits. And deeper, a ritual."
+"You can tell me your names afterward," he said. "If the ritual has already come this far, we don't have time to be careful about it."
 
-The old man’s gaze narrowed.
+He turned around to the cave. The pressure of his mana became so heavy that Torren had to take a step back.
 
-"Ritual," he repeated. "Describe it."
+"Stand clear!" the old man barked.
 
-Torren’s words tumbled out in clipped fragments as he fought to keep them precise. The others added what details they remembered: the blood-inscribed circle, the bound man at its center, the robed figures chanting, the pressure of mana building with each heartbeat.
+Finding the entrance too small for him, he struck the hillside with his mana and made a bigger one.
 
-"A Rank 6 stood at the heart of it," Mara said quietly. "And others of Rank 4 and above. They noticed our divination. Sent three cultists up. The Academy pair, Valen and Amber, stayed behind to hold them while we climbed out."
+---
 
-The old man’s expression did not change at the mention of another Rank 6. His eyes, however, sharpened further.
+At that moment, Valen and Amber were about fifty steps away from the exit.
 
-"Something related to convergence, you say?" he asked.
+"Master, something is about to hit us from above!" cried Iris. "It is as strong as a Rank 6! Please brace yourself!"
 
-"Yes," Mara said. "At least, that is what the Academy boy said."
+Valen had felt it as well. Grabbing Amber's arm, he pulled her close and turned his back to the ceiling. There was no time to think of anything clever. So he cast one barrier around them, then a second and a third, each as thick as his core could manage.
 
-The old man’s jaw tightened.
+Then the ceiling came down.
 
-"So we finally have it," he muttered. "The main ritual node."
+Rocks, earth and whole roots crashed onto the barriers. The first one shattered at once. The second one held longer and took most of the weight. Its runes flared up, but there were cracks all over it before it broke as well.
 
-A harsh grin cut across his face, fierce and almost young in its intensity.
+The third one held.
 
-"We have been chasing shadows for too long," he said. "False circles. Empty tunnels. And you children stumble into the true nest while searching for a single missing warrior."
+For a while, they could not see or hear anything. By the time the noise finally stopped, the tunnel was full of gray dust and smelled of torn roots. Valen opened the barrier slightly on one side, so that they would not have to breathe the dust in there with them. The last stones clattered to the floor. One of them, which was as big as his fist, bounced off the barrier and rolled up to his boot.
 
-He drew a deep breath. When he spoke again, his tone was all steel.
+Amber coughed, her eyes very wide. "What was that?"
 
-"Names afterward. If the ritual is in its critical phase, we are past the point of careful disruption."
+"I think that was our help," said Valen.
 
-He turned toward the cave.
+"That was help?"
 
-Mana surged.
+"It didn't feel like he wanted to kill us. I think he was only in a hurry."
 
-"Clear," he barked.
+Light was falling into the tunnel from above, so bright after the darkness that they had to blink. The entrance had become about five times as large as before. Several people were standing at the edge of it.
 
-He did not bother with finesse. The earth in front of the cave mouth heaved as if struck by an invisible hammer. Rocks tore free, roots snapped, and the half-collapsed entrance ripped open in a shower of dirt and stone.
+"There is somebody down there!" one of them shouted.
 
-The hillside groaned.
+A large old man was already crouching at the edge with one hand on his greatsword. In his other hand, there was enough mana to bring down the rest of the hill.
 
-Valen felt it coming before the stone moved.
+"Wait!" Mara ran forward with both hands in the air. "Please wait! These are the two students we told you about!"
 
-Pressure built above, a dense knot of mana gathering on the other side of the ceiling. Instinct, honed through two lives and supported by constant analysis, screamed in unison with Iris’s sharp warning in his mind.
+The old man stopped in the middle of his movement. It clearly cost him some effort, as his boots left two deep scratches in the stone. The mana in his hand slowly went out.
 
-Impact from above. Rank 6 or equivalent force. Brace, Master.
+Valen and Amber climbed out over the rubble. The old man looked at them, and then at the last pieces of the barrier, which were still fading in the air above a pile of rocks. There was not a single scratch on either of them.
 
-He moved without thinking.
+"You blocked that," he said with raised eyebrows.
 
-Valen seized Amber’s arm and pulled her in, turning his back toward the ceiling. Mana flooded into his hands and layered barriers formed around them in quick succession. Each one as think as his Mana Core could support. 
+"We survived it, sir," said Valen politely. "Most of the hill missed us."
 
-Amber’s breath hitched as she felt the constructs snap into place.
+The old man gave a short, loud laugh. But he became serious again just as quickly. "We will talk about it later. What about the ritual?"
 
-Then the world above them detonated.
+"It was still going on when we left, and I don't think it will take them much longer. The circle is connected to all three Convergences. There is already so much energy in there that it is looking for a way out." After a glance at Torren, Valen lowered his voice. "I am afraid that the sacrifice has already been made."
 
-The tunnel ceiling screamed as it tore open. A wall of debris crashed down, stone shards and packed earth and splintered roots hammering into the layered barrier.
+Torren had heard it anyway. Without a word, he sat down on a rock and stared at the bronze compass in his hand. Mara put her arm around his shoulders.
 
-The first shield flared and shattered, its structure dispersing in an instant. The second flexed, runes flaring along its surface, taking the brunt of the impact. Cracks spiderwebbed across it.
+"Then we are almost out of time," growled the old man. "Stay up here, all of you. If you go back down there now, I will only have more bodies to carry."
 
-The third layer held.
+He jumped into the hole, and a cold gust of wind followed him down into the dark.
 
-Dust blasted inward, filling the passage with choking grit and the raw smell of torn earth. For a heartbeat, everything was noise and pressure and grey haze.
+---
 
-Then the force passed.
+The Rank 6 ritualist stood at the edge of the circle in a robe soaked with sweat. The veins stood out on his forehead, and he was clenching his teeth. He had never held so much power in his life, and it was trying to get away from him.
 
-Valen dismissed the barred segments of the barrier, letting the dust flow around them instead of trapping it inside. Broken stone clattered to the floor around their feet. A fist-sized rock bounced harmlessly off the fading remnants of the last shield and rolled to a stop.
+The blood had left the grooves by now. It was flowing upward and forming runes in the air, which kept changing their shape. The light was not really mana anymore, either. High above, the pulses of the three Convergences were coming faster and faster. They had begun to overlap, and he could feel each of them behind his eyes.
 
-Amber coughed once, then steadied herself, eyes wide.
+"Hold it!" he shouted at his assistants. "We can't go back now! If anybody stops, we will all turn to ash!"
 
-"That was—"
+Although their hands were shaking, they kept pouring their mana into the circle.
 
-"An ally," Valen said.
+Then the circle was full.
 
-The overhead mass had not carried the flavor of hostile intent. Just an impatient Rank 6 doing demolition.
+A pillar of twisted light shot up from the middle of it. Instead of rising in a straight line, it bent here and there, as if it were following an old road that everybody else had forgotten. Where the light touched the stone, it simply moved aside instead of breaking. The pillar went through the ceiling, the mountain, and the air above the valley, and went even further than that.
 
-Light spilled down from above, harsh after the tunnel’s gloom.
+The sky cracked.
 
-At the newly widened mouth of the cave, someone shouted.
+The ritualist could see it through the hole over his head. From the point where the light had struck, black lines were spreading and branching. Something red, which looked like blood, was dripping out of them.
 
-"There! They are coming out!"
+After that, it became very still. Even the wind had stopped.
 
-The five adventurers had fired their signal and waited with their backs to the cave. The explosion nearly knocked them off their feet. When the dust cleared enough to see, two figures stood framed in the torn opening.
+A portal opened above the valley. It was an oval hole with frayed edges, completely dark inside. A second one opened in the west, and a third one in the east. Soon, they appeared everywhere between the three Convergences. Some were as small as a door, and some could have swallowed a tower.
 
-Amber’s Academy cloak was instantly recognizable. Valen’s grey attire and composed expression followed.
+The largest one opened last, right above the circle. Unlike the others, which had torn open, it unfolded slowly, one black layer after another, until he could finally see what was on the other side.
 
-Mara reacted first.
+It was an eye.
 
-"Hold!" she cried, raising both hands. "They are the Academy pair we mentioned!"
+It was larger than the entire valley, and he somehow knew that he was only seeing a small part of it. There were dull colors moving in the white of the eye, with black lightning crawling through them. The iris was a ring of gold. It was made of many plates that slid over each other whenever the eye tried to focus. Around it turned thinner rings, covered with signs that nobody in this world could have read. In the middle was the pupil, but it was not black. There was simply nothing there, and the light that fell into it never came back.
 
-The old man had already shifted his stance, preparing to leap into the darkness. At Mara’s shout, he paused mid-motion, boots grinding shallow furrows into the stone.
+The eye stayed behind the portal, held on the other side by threads of some foreign energy. It only came as close as it could, like somebody who puts his face against a window.
 
-His eyes flicked from the adventurers to the two students below.
+"We have done it," whispered the ritualist. He was breathing heavily, and there were tears in his eyes. "The gaze of the Multi..."
 
-He had reflexively begun gathering mana for a secondary impact, an instinctive response to unexpected movement. Now he reined it in with visible effort.
+The eye was not listening to him. It looked at the circle. It looked at the people who were chanting, at the dead warrior in his chains, and at the cracks in the stone. The golden ring became slightly narrower.
 
-His gaze settled on Valen.
+One of the assistants disappeared.
 
-For a heartbeat, the old man saw only a young mage in worn but neat Academy gear, calm despite the dust and chaos. Then he registered the barrier fragments still fading around them, the precise structure of the shield remnants, the fact that both students stood without a scratch despite having a mountain’s worth of stone dropped on their heads.
+There was no spell, and there was no sound. He had been standing there, and now he was not. No blood or ashes were left behind.
 
-His brows rose.
+The chanting stopped. The others stared at the empty place in the circle.
 
-"You blocked that," he said.
+"Hold it!" roared the ritualist, who had to force himself to look away from the sky. "Whoever loses his nerve in front of that gaze will die! You knew that when you took the oath!"
 
-Valen met his gaze evenly.
+After a moment, they took up the chant again. But they were no longer in unison, and one of them was crying.
 
-"We survived it," he answered. "The mountain did most of the work."
+---
 
-Not denial, not false modesty. Just a redirection of focus.
+On the slope, everybody had stopped talking.
 
-The old man snorted once, a sharp, amused sound.
+Valen had felt it before he saw it. The mana in the air had changed, and something heavy had settled on the whole valley from above. When he looked up, there were black cracks all over the sky, and a strange light was coming through between them. And in the middle of it was the eye.
 
-"Later," he said. His attention cut away without lingering. "Ritual?"
+"What is that?" asked Torren. He had stood up again, and all the color had gone out of his face.
 
-"Still active," Valen said. "They were seconds from the tipping point when we left. The circle is anchored to all three Convergences. They have already sacrificed one core component. The energy is looking for a path."
+Nobody could answer him.
 
-"Then we are almost out of time," the old man growled.
-
-He bent his knees.
-
-"Stay up here," he said, more command than suggestion. "If you go back down now, you will only add to the body count."
-
-He launched himself downward, vanishing into the tunnel in a blur of motion. The pressure of his mana swept past like a cold wind.
-
-Stone shuddered in his wake.
-
-The Rank 6 ritualist stood at the ritual’s edge, robes plastered to his frame by sweat. Veins bulged at his temples. His jaw clenched so hard the muscles in his neck stood out like cables.
-
-The array beneath his feet blazed with a light that was no longer entirely mana. The blood that traced its lines had stopped behaving like any known liquid. It flowed upward and outward, suspended in patterns that defied gravity, forming twisting, shifting runes in the air.
-
-The Convergences above screamed, their rhythm no longer stable. The pulses came faster, overlapping, feeding into the ritual.
-
-The ritualist felt the change as a spike of pressure behind his eyes.
-
-"Hold!" he snarled at the surviving assistants. "We are past retreat. Any break now, and we are all ash."
-
-They clung to their positions, hands shaking as they forced mana into the ritual magic circle.
-
-The array reached critical saturation.
-
-Then the energy moved.
-
-It did not simply rise. It tore.
-
-A pillar of distorted light speared upward, not along a straight line, but along a path that felt old, worn into reality by some forgotten precedent. Stone did not shatter as it passed; it twisted aside, the world itself making way to avoid direct contact.
-
-The pillar broke through the cavern’s ceiling, through the mountain’s flesh, through the air above the valley.
-
-Then it reached further.
-
-Reality cracked.
-
-The sky above the valley split along invisible seams.
-
-Lines of darkness spread outward from the point where the ritual’s spear met the world’s skin. They etched themselves across the firmament, branching and curling, forming a jagged lattice that made the heavens look like thin glass struck by a hammer.
-
-From each line, thin rivulets of blood dripped.
-
-The air went still.
-
-For a heartbeat, nothing happened.
-
-Then the first portal opened.
-
-It tore itself into existence above the valley floor. The edges were not clean. They frayed and wavered.
-
-Within the oval of darkness, nothing could be seen at first. No distant landscape. No foreign sky. Just black.
-
-A second tear yawned open to the west. A third flickered into being to the east. More followed, scattered around the triangle formed by the three Convergences, some small as doorways, others vast enough to swallow towers.
-
-The largest portal formed directly above the ritual line connecting all three.
-
-It did not rip open so much as unfold, revealing layer after layer of blackness that retreated just enough to show what lay beyond.
-
-Something leaned close.
-
-An eye stared through.
-
-It was not merely large. It was scale-breaking. The visible portion alone dwarfed the valley, yet some stubborn part of the mind insisted that what they saw was still only a fragment, a single facet of a larger structure that remained firmly anchored in its own realm.
-
-Colors churned in what should have been the sclera, a swirling, muted storm that hurt to look at too long. Lightning of absolute black crawled through it, splitting and recombining in patterns that suggested intent, not randomness.
-
-The iris was a ring of molten gold, segmented into plates that moved independently, shrinking and expanding as the gaze focused. Around that main ring, thinner circles rotated at varying speeds, inscribed with symbols too complex to parse at a glance.
-
-The pupil was a void.
-
-Not darkness. Absence. Light that struck it did not bounce back. Mana that brushed its edge did not return.
-
-The eye did not cross fully into this world.
-
-Filaments of alien energy anchored its edges to the other side, threads extending backward into the unseen. It hovered just beyond the boundary, pressed close enough for its gaze to flood through, but careful not to allow more of its bulk to pass.
-
-The Rank 6 ritualist stared up, chest heaving.
-
-"We... have done it," he whispered. There was awe in his voice now, and terror. "The gaze of the Multi—"
-
-The eye did not seem impressed.
-
-It shifted, its focus sliding over the ritual circle, the chanting cultists, the bound corpse of the sacrificed warrior, the cracking stone.
-
-For an instant, its gaze sharpened.
-
-Then, with no visible spell and no theatrical gesture, one of the lesser ritualists simply ceased to exist.
-
-One breath he was there. The next, there was nothing. No ash. No blood.
-
-The remaining cultists faltered.
-
-The Rank 6 snapped his head down, forcing his voice steady.
-
-"Hold!" he roared. "Do not break! To falter under that gaze is to die. You knew this when you took the oath."
-
-They flinched, but the chant resumed, more ragged now, threads of panic woven into each syllable.
-
-Above, the smaller portals pulsed.
-
-Something began to push through.
-
-From one tear, a horned figure stepped, its body a black silhouette limned in dull crimson. Its limbs were too long, joints bending just a fraction past what human anatomy allowed. Its fingers ended in claws that dripped a plasma-like glow.
-
-From another portal, a cluster of insectoid creatures spilled out, chitin glistening as if perpetually wet. Their eyes were facets of onyx. Their wings did not flap; they flickered, leaving afterimages in the air like torn pieces of space.
-
-A third tear vomited forth a crawling mass that defied easy categorization: limbs and mouths and eyes arranged according to a logic that had never heard of symmetry.
-
-Partial invasion.
-
-Enough to wound. Enough to test.
-
-The eye watched.
-
-On the slope outside the cave, the adventurers and the Academy pair felt the shift almost simultaneously.
-
-The air changed flavor. Mana twisted. A weight settled on the valley, pressing down from above.
-
-Torren stared upward, jaw slack.
-
-"What... is that?" he breathed.
-
-The sky was no longer a simple vault of cloud and color. Cracks marred its surface. Dark lines like ink in water spread from a point above the valley’s heart. Between those fractures, foreign light seeped through.
-
-And at the center of it all, the eye hung, gazing down.
-
-Amber’s hand found the hilt of her saber without conscious thought. Her knuckles were white, but her posture remained straight. Her pupils had shrunk to pinpricks.
+Amber's hand had found the hilt of her saber. She was standing as straight as always, but her knuckles were white.
 
 "It is looking at us," she whispered.
 
-"At the valley," Valen corrected. "We are not important enough as individuals."
+"I think it is looking at the valley," said Valen. "We are too small for it."
 
-The observation did not make the sensation less uncomfortable.
+He had meant to calm her down. But when he heard himself say it, it did not sound very comforting.
 
-Valen could feel the difference between the Convergence’s chaotic pressure and this new presence. Chaos mana was wild, unfocused, like a storm without a will. The gaze from beyond, by contrast, was measured.
+It felt different from the Convergences. Their Chaos Energy was wild, like a storm, and a storm did not want anything from anybody. The eye did. It was looking them over quite patiently, one group after another. *It is counting us,* thought Valen, and a chill ran down his back. *It wants to know how strong we are.*
 
-Assessment phase, he thought. Measuring resistance, cataloging assets. Efficient.
+"Master, that thing does not see like we do," said Iris in a very small voice. "I tried to calculate what it can see from there, and all of my models are failing."
 
-On the edges of his perception, Iris hissed softly.
+*Then please stop looking at it,* thought Valen. *We have enough problems down here.*
 
-That thing’s vantage point is... strange, Master. It does not perceive space the way we do. My attempts to model its sight-lines are failing.
+Below them, something was coming out of the smaller portals. The first one was a black figure with horns and a dull red glow around it. Its arms and legs were too long, and its claws were dripping with something that glowed. From another portal came a swarm of wet-looking insects. Their wings flickered instead of beating, and each time, the insects were suddenly somewhere else. Out of the third one crawled a heap of limbs, mouths and eyes, which looked as if somebody had put it together without a plan.
 
-Do not look back at it too deeply, Valen replied. We have enough problems on this side.
+There was a loud crack behind them. The old man had jumped out of the hole again, splitting the rock where he landed. His grin was gone.
 
-The Guild State representative burst out of the cave mouth an instant later in a blur of movement, landing hard enough to crack the stone.
+"I was too late," he said. "The ritual has broken through. The path is not wide enough for all of them, but they can send their scouts."
 
-His face was set in a grim scowl now, all earlier fierce excitement burned away by what he had seen below.
+"Can it be closed?" asked Amber.
 
-"Too late," he grated. "The ritual has punched through. The path is open enough for them to send scouts."
+"It can, if you have enough Rank 6s, the right arrays and plenty of time. Or you need somebody from the high ranks." He shook his head. "We don't have any of that today. For now, we can only hold." He pointed at the valley with his chin. "So go. They will form a front line down there, with you or without you, and you will have a better chance if you are standing behind it."
 
-He glanced up at the largest portal. His lips peeled back from his teeth in something that was not quite a snarl and not quite a smile.
+Torren put the compass away and tightened the strap of his sword. "Thank you for what you did," he said to Valen and Amber. Following that, the five of them ran down the slope towards the grasslands, where people were already gathering. The old man had overtaken them before they reached the first trees.
 
-"Can it be closed?" Amber asked.
+After watching them leave, Valen turned to Amber, who was still staring at the eye. For a moment, her mana had been flickering, but now it was steady again.
 
-His jaw tightened.
+"We should go down there as well," he said.
 
-"With enough Rank 6s, prepared arrays, and time, or a high Ranker" he said. "We have none of those in the measure needed. For now, we hold."
+Amber turned to him. "Do you have a better plan than running?"
 
-He jerked his chin toward the valley below.
+"I don't have a plan. But I know a faster way." He turned around and crouched down in front of her. "Please get on."
 
-"Move. The front line will form whether you stand in it or not. Better to do so where you have some chance to survive."
+She stared at his back and let out a short laugh. "Again? This is becoming a habit."
 
-The five adventurers had already started running, boots thudding against the grass, weapons bouncing at their sides. They angled down the slope toward the broader grasslands where forces were gathering.
+But she climbed up without any more discussion, put her arms around his shoulders and held on tightly. She was already much better at it than the first time.
 
-Valen watched them go for a heartbeat.
+With both feet firmly on the ground, Valen cast his spell. A thick column of stone shot up beneath him and threw them into the air.
 
-He glanced at Amber.
+The wind tore at their cloaks, and the slope fell away below them. Once they could not go any higher, he gathered the wind under them like a cushion. It slowed them down and carried them forward, until they landed softly enough for him to simply continue running. On his next step, another column rose under his foot. This one was tilted towards the valley, so they flew even further.
 
-Her gaze was still drawn to the eye above, but her breathing had steadied. Her aura, which had threatened to flare wild for a moment, now settled into a tight, controlled burn.
+Up with earth, down with wind, a few steps in between, and then again. It was not elegant, but it worked. The trees rushed by on both sides. Amber's grip tightened once before she got used to it. She stayed silent until they were down.
 
-"We are going down," he said.
+On foot, it would have taken them ten times as long. Valen let the last column sink back into the ground and set her down on the grass. She landed on her feet, and her hand went straight back to her saber.
 
-She blinked, refocusing on him.
+"I will say this for you, lazy Ashford," she said. "You really hate walking."
 
-"You have a better plan?" she asked.
+Then both of them looked up, and she forgot about teasing him.
 
-"No," he said. "Only a faster way."
+There was an army on the grasslands.
 
-He turned his back to the valley and crouched.
+Most of it was made up of adventurers. Although their armor and weapons did not match at all, they were standing in proper lines, without any pushing or shouting. These were people who had been close to death before and had come back to work on the next day. The banners of a dozen different guilds were hanging over their heads.
 
-"On," he said simply.
+The Academy was standing in between. The students in their gray cloaks had gathered around the older ones, who had colored trim on theirs, and there was an instructor every fifty steps or so. A few people had so much mana that Valen could feel them from here. *Those must be the visiting elders,* he thought.
 
-Amber stared at him for a moment, then huffed out a short, almost disbelieving breath.
+In the middle of them stood Instructor Aelindra. Her silver-blue hair was tied back, and the end of her staff rested on the ground beside her. While everybody around her kept glancing at the sky, she was looking at the monsters on the other side of the field, as calm as she was in her lectures.
 
-"Again?" she muttered. "This is becoming a habit."
+It helped. The students near her were standing a lot straighter than the others.
 
-She climbed onto his back with more efficiency than the first time, arms locking around his shoulders, legs tightening at his waist. Her weight settled into place.
+*She knows that they are all watching her,* thought Valen. *If she looks afraid, they will be afraid as well.*
 
-Valen planted his feet.
+The old man had already joined the commanders behind the front line and was talking to them in short sentences. Runners set off in both directions, and the lines began to move closer together.
 
-Earth mana surged.
-
-He drove power downward into the slope beneath them. The ground responded, a thick column of stone heaving itself upward like a rising platform. It launched them with a jolt, sending both into the air.
-
-Wind tore at cloak and hair. The slope dropped away beneath their feet.
-
-At the peak of their arc, the world seemed to hang for a heartbeat.
-
-Valen twisted his wrist.
-
-Wind mana gathered around them, not in a broad blast, but in a controlled cushion. Air thickened beneath their falling bodies, slowing their descent and redirecting it subtly forward.
-
-They touched earth again in a running step rather than an impact.
-
-Valen did not stop.
-
-Another stone pillar erupted beneath his feet on the next stride, angled this time to hurl them further down the slope. Each column rose and fell in sequence, forming a rough stair of raw earth and rock.
-
-The scenery blurred.
-
-Amber’s grip tightened once, then steadied. She did not waste breath on commentary.
-
-Wind cushions, earth launches, brief contact, repeat.
-
-Crude, but effective.
-
-In a handful of heartbeats, they had crossed the distance that would have taken the adventurer party ten times as long on foot. Valen dismissed the last column and let the ground under his boots return to its natural state as they reached the flatter grasslands.
-
-He straightened, lowering Amber back to the ground.
-
-She landed lightly, knees bending to absorb the motion, hand immediately settling on her saber again.
-
-The field before them was no longer empty.
-
-An army had gathered.
-
-Guild adventurers formed the bulk of the lines: ranks of armored men and women, weapons bared, faces set. Their gear varied wildly in style and quality, but the way they stood in formation told its own story. These were not green novices. They were accustomed to standing on the edge of death.
-
-Banners fluttered weakly in the disturbed air, each bearing symbols of different guild branches and independent companies. Colors and emblems mingled, but the line they formed was solid.
-
-Interspersed among them stood the Academy contingent.
-
-Students in grey cloaks clustered around more experienced figures in colored trim. Instructors occupied nodal positions along the line, their mana signatures distinct and heavy. A few individuals carried presences that pressed even against Valen’s senses; those would be visiting elders or high-ranking combat faculty.
-
-At their center stood Instructor Aelindra.
-
-Valen recognized the set of her shoulders even from a distance. Her white hair was bound back, her staff grounded at her side, not raised yet but ready. Her gaze was fixed on the oncoming threat, not the eye above.
-
-Her expression was calm. Not peaceful. Focused.
-
-She knows fear will spread fast enough without seeing it in her, Valen thought. Reasonable choice.
-
-The Guild State representative had already taken position near the forward command cluster, speaking in curt fragments to other high-ranked individuals. Orders flowed outward. Runners dashed along the rear lines. Hands moved in practiced signals.
-
-Behind them, the mountain rumbled again.
+Valen and Amber found a place among the gray cloaks. Behind them, the mountain rumbled again.

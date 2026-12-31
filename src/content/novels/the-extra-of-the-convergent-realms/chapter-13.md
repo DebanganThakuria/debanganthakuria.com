@@ -5,202 +5,174 @@ chapterTitle: "The Hidden? Library"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The cooking automaton brought out lunch with mechanical precision, brass arms moving in smooth, preprogrammed arcs. Steam rose from ceramic dishes as the construct set them on the table with careful deliberation: never spilling, never hesitating.
+The automaton served them lunch. Its brass arms moved smoothly as it put one steaming dish after another on the table without spilling a single drop.
 
-Valen's guests watched with obvious fascination.
+Valen's guests forgot to pick up their spoons. He could understand it well enough, because automatons had only been around for about ten years, and most people had never seen one up close.
 
-Automaton magic is still barely a decade old, Valen reflected, observing their reactions. To them, this is cutting-edge sorcery.
+For centuries, artificers had mostly made things that did not move, like pots that heated themselves and swords that never became dull. The only exception was golems. But a golem was basically a puppet, whose creator had to feed it mana and tell it what to do at every moment. Eventually, somebody had a better idea. They first taught the movements to the automaton, just like they would teach a golem. After that, they burned those movements into it with Ancient Praxian runes, so it could repeat them by itself.
 
-The field had exploded in recent years. Where traditional artificers had spent centuries perfecting static enchantments (self-heating cookware, ever-sharp blades, luminous crystals), the new generation pursued something far more ambitious: true autonomous constructs capable of independent action.
+Last year, the Academy had even founded an Automaton Division, and Rock was one of its first researchers. *It won't be long before one of them invents the car,* thought Valen.
 
-Maybe it's not far away when they'll stumble upon cars, Valen mused.
+"This is incredible," said Marcus, who had bent down to look under the serving tray. "How does it know what to do? Does it have a memory, like we do?"
 
-The breakthrough had come from reconceptualizing ancient golem research. Traditional golems required constant magical input from their creator, functioning essentially as remote-controlled puppets animated by raw mana. They were powerful but inflexible, capable only of following direct commands in real-time.
+"It has runes burned into its control core," Valen explained. "They send out a little mana to find out what is around it, and then the core decides what to do next." As a former engineering student, he had more or less understood it after looking at it for a while.
 
-Automatons took a different approach entirely. Instead of channeling mana through the construct, artificers first taught them like golems, then burned the movements directly into enchanted circuitry using Ancient Praxian runes. The result was machines that could execute complex sequences independently, adapting to their environment within predefined parameters.
+Raylan listened in silence. But he kept looking at the kitchen door through which the automaton had disappeared.
 
-Last year, the Academy had officially established the Automaton Division within the Artificer Department. Rock was among the first generation of specialized researchers, according to him.
+*He is already thinking about how to build one,* thought Valen. *He is smarter than the novel made him look.*
 
-And his cooking construct is already more sophisticated than most I saw in the market, Valen noted, watching the automaton return to the kitchen with empty serving trays. The movement optimization alone represents months of refinement work.
+"Are we going to eat, or is this an artificer class?" asked Amber.
 
-"This is incredible," Marcus said, examining the dishes with obvious interest. "How does it remember what to do? Does it have memory like us?"
+Everybody laughed, and after that, it became much easier to talk.
 
-"Runescript burned into its control core," Valen explained. "The runes pulse mana in calculated intervals based on ambient feedback, and the next action is decided by the control core." It was easy for him to understand the automaton's workings at a glance, given his engineering background.
+It was strange how quickly it went. An hour ago, they had been ready to fight each other, and now Elara was passing the bread to Amber. Amber did most of the talking and asked questions that nobody else would have dared to ask. Elara was quiet, but whenever she said something, it was worth listening to. Marcus was very good at changing the subject before anybody could get upset. While he was at it, he also found out quite a lot about everybody.
 
-Raylan said nothing, but Valen caught the protagonist studying the kitchen doorway where the automaton had disappeared. Observant, Valen cataloged. Already thinking of how he'll build one. He's smarter than the novel's narration sometimes suggests.
+As for Raylan, he only spoke when he was asked something. He would think about it first and then give exactly the right answer. In between, he was watching everybody at the table.
 
-Amber broke the analytical silence with characteristic directness. "So are we eating or conducting an artificer class?"
+*He is doing the same thing as me,* Valen noticed. *The novel never mentioned that.*
 
-That earned scattered laughter, and the tension dissolved.
+It reminded him of his old classes. There was always one who took the lead, one who had all the notes, and one who said nothing for an hour and then solved the problem. Valen used to be the one who sat in the back and watched them. Apparently, that had not changed. But he was enjoying himself, and the automaton had made a very good stew.
 
-Strange, Valen thought as the conversation flowed around him, how quickly young people bond over shared experiences.
+"By the way," said Amber, reaching for a second helping, "I don't think you have recognized me. I am Princess Amber Lumis. The fifteenth princess, to be exact."
 
-The dynamic had established itself naturally. Amber led with sharp wit and challenging questions. She's like the ones who carry the group through confidence and charisma. Elara responded with thoughtful observations that revealed surprising depth beneath her quiet demeanor. Marcus played diplomat, steering conversations away from potential conflicts while advancing his own subtle information gathering. He's like the one who has all the answers, keeps notes and tabs when needed.
+Three spoons stopped in the air.
 
-And Raylan... Raylan spoke only when directly addressed, answering with careful precision. Like the ones who are good at what they do and drop the correct solution at the exact moment when it's required. Not just calculating, Valen noted. Watching everyone the way I watch them. The novel never mentioned this side of him. But then, novels rarely capture the full complexity of their protagonists.
+"You are a princess?" asked Elara, her voice going up quite a bit.
 
-And here I am, Valen thought wryly, reverting to my old patterns. The stoic observer. Some habits transcend lifetimes.
+"The fifteenth one," said Amber, as if that made it better. "There are so many people before me that it hardly matters. But I am telling you because of Cassian. You defeated him today, and he is the twelfth prince. He and Alex are really in the line of succession, not like me. One day, you might wake up and hear that Alexander Von Lumis is the new Emperor."
 
-Still, despite his natural reserve, the conversation held genuine warmth. These were people finding common ground after conflict: tentative, but real. I can't imagine the situation if this had gone otherwise.
+All the color went out of Raylan's face. He had hit a prince. In fact, he had hit him in three separate rounds.
 
-The moment of revelation came halfway through the meal.
+"Is he going to have me arrested?" he asked.
 
-"By the way," Amber said casually, reaching for another serving, "you guys seem not to recognize me. I'm Princess Amber Lumis. Fifteenth princess, technically, though the title means less than you'd think."
+"Cassian? No. He will only want a rematch," said Amber, taking some more stew.
 
-Three sets of spoons froze mid-air.
+Valen cleared his throat. "Then I should introduce myself properly as well. I am Valentine Ashford, but most people call me Valen. I am Marcus's cousin, and Duke Ashford is my grandfather."
 
-"You—you're a princess?" Elara's voice climbed half an octave.
+"Oh. Nice to meet you," said Elara politely.
 
-"The fifteenth one," Amber repeated, as if that somehow made it less significant. "Far enough from succession that I might as well be common nobility. But yes."
+"Ashfords are not exactly rare around here," said Marcus with a shrug. "Grandfather has... a lot of grandchildren. Some of our older cousins have already made a name for themselves in the south."
 
-She paused, expression turning more serious. "The reason I mention this is because the one you defeated today is Cassian Lumis, the twelfth prince. He and Prince Alex are in the succession line. They're not like me. Maybe one day you'll wake up and hear that Alex, Alexander Von Lumis, has become the new Emperor."
+And that was all. Nobody dropped a spoon for him.
 
-Raylan's expression cycled through surprise, calculation, and careful neutrality in rapid succession. Politics, Valen interpreted. He's recategorizing the entire confrontation through a different lens now.
+*Well, I am only a side character,* thought Valen, who took no offense. *They already have an Ashford, and they don't need a second one.*
 
-"I should introduce myself properly as well," Valen added mildly, clearing his throat. "Valentine Ashford, though most call me Valen. Cousin to Marcus, grandson of Duke Ashford."
+After lunch, the guests thanked him and left one after another, as all of them still had things to do. Amber was the last to go. Stopping at the door, she looked at him once more, and there was a faint golden light in her eyes again.
 
-The revelation landed with considerably less impact.
+During the meal, Marcus had told her how Valen had beaten nearly all of his cousins with nothing but Air Bullets. She had listened very carefully and become a good deal more polite after that.
 
-Marcus offered a slight shrug, dripping with sarcasm. "Ashford family isn't exactly rare around here. Grandfather has... ahem... many grandchildren. Our elder cousins have already made names for themselves in the chaotic south."
+"I don't think I should fight you today," she said with a smile. "I will learn a few new spells first. Then I will challenge you properly."
 
-Side characters don't command attention, Valen thought without bitterness. The protagonist trio already has their Ashford connection through Marcus. I'm redundant in the narrative.
+*She does not just charge ahead because she is proud,* thought Valen. *She thinks about it first. That makes her a lot more dangerous.*
 
-After lunch, the guests politely excused themselves: schedules to keep, preparations to make, the social dance of new acquaintances testing boundaries.
+"I am looking forward to it," he said. To his surprise, he really was.
 
-Amber lingered at the doorway, her amber eyes carrying that telltale golden gleam as she studied Valen one last time.
+---
 
-She'd dropped her bossy attitude after hearing from Marcus how Valen had defeated almost all the Ashfords using continuous Air Bullets.
+When the door had closed behind her, Valen let out a long breath and leaned against it.
 
-"Maybe I'm not your opponent today." Her smile carried equal parts challenge and respect. "But I'll learn some new spells first before I challenge you properly."
+"That was exhausting."
 
-Valen smiled. She's not someone who acts on emotions. She recognizes the strategic disadvantage and chooses to address it rather than charge ahead on pride alone.
+"But it went very well, Master!" said Iris cheerfully. "You are now on friendly terms with the protagonist and his party. That is very valuable insurance."
 
-"I look forward to it," he said, and meant it.
+"I almost had a heart attack when I realized which side I was standing on."
 
-When the door finally closed behind his guests, Valen allowed himself a long exhale.
+"Hehehe. But you handled it beautifully. It is much safer to be a mediator than to be the arrogant noble who gets slapped in the face in chapter fifteen."
 
-"That was exhausting," he muttered.
+Valen had to smile. "That's true. Now let's go and get those textbooks before the library closes."
 
-"But successful, Master!" Iris's cheerful voice chimed in his mind. "You've established friendly relations with the main protagonist's party. That's valuable insurance."
+"Yes! I cannot wait to study the Ancient Praxian runes, Master. The grammar! The compound forms! There are rules for how they can be combined, and I want to know all of them!"
 
-"Insurance that nearly gave me a heart attack when I realized I'd walked into a canonical scene on the wrong side."
+"You are really enjoying this, aren't you?"
 
-"Hehehe. But you handled it beautifully. Neutral mediator is much safer than 'antagonist noble who gets face-slapped in chapter fifteen.'"
+"Of course! Knowledge is delicious."
 
-Despite himself, Valen smiled. "Fair point. Now, let's collect those textbooks before the tower closes."
+Valen looked at her as she floated beside him down the road. In his past life, Iris had been a very good program, which answered his questions and reminded him to sleep. She had never told him that something was delicious. But since then, she had been alone with her thoughts for more than fifteen years, and she had kept on learning the entire time. Maybe she had become something more along the way.
 
-"Yes! I cannot wait to analyze Ancient Praxian runes properly. The encoding patterns, the grammatical structures, the compound formation rules—"
+*Good for her,* he thought. She had carried him through the darkest years of his old life. If anybody deserved it, she did.
 
-"You're enjoying this."
+---
 
-"Of course! Knowledge is delicious, Master."
+The sun was already low when they reached the tower. The crowds had disappeared, as most of the new students had picked up their books in the morning.
 
-She's changed, Valen realized, not for the first time. Sixteen years of continuous learning, adapting, growing. The Iris from my previous life was sophisticated software. This Iris... displays something approaching genuine personality. Pseudo-consciousness emerging from complexity, maybe. Or perhaps something more.
+The library, which began on the first floor, was nothing like the grand hall below. The ceiling was so low that a tall person could touch the beams. The shelves stood close together and at odd angles, as if a new one had been put in whenever there was no space left. Some of them were locked behind glass, while others were open to everybody. Dust was dancing in the light from the narrow windows, and the old floorboards creaked with every step. It smelled of dry paper and leather.
 
-Good for her, he thought warmly. She carried me through the darkest years of my past life. If she's evolving toward true sentience, I'd count that a blessing, not a curse.
+Faintly glowing runes ran along the beams to protect the books from decay. Looking closer, Valen saw that there were older runes underneath them, and even older ones under those. Some of them must have been there since before the Academy existed.
 
-The afternoon sun had mellowed to golden amber when Valen entered the tower. The morning's crowds had thinned significantly; most new students had already collected their required texts.
+*I could live here,* he thought.
 
-The first floor presented a stark contrast to the grand hall below.
+"Master," whispered Iris, although only he could hear her. "According to the novel, Raylan will find his lifespan-stealing spell somewhere on these shelves. It is in a book about shamanic magic from the eastern territories."
 
-Where the ground level spoke of bureaucratic efficiency (high ceilings, organized counters, clear signage), the library proper embraced controlled chaos. The ceiling dropped low enough that taller visitors might brush the aged beams. Bookshelves packed the space in dense configurations that suggested organic growth rather than deliberate planning. Some were sealed behind glass panels. Others stood open, their contents accessible to any curious hand.
+"If it is just a book in a library, then we can read it as well," Valen whispered back.
 
-The air itself carried weight: dry paper and aged leather, certainly, but also something less tangible. A thickness to the atmosphere, like walking through concentrated time.
+There was still a line at the front desk, where the students had to sign for their books, so he decided to have a look around first. He walked to the very back, where hardly anybody ever went. The books there were old and faded, and full of theories that modern mages considered useless.
 
-Dust motes drifted through slanted light from narrow windows, each particle carrying the golden glow of late afternoon. The floorboards creaked with the particular voice of century-old wood, announcing each footstep to the silent shelves.
+*This is exactly where I would hide something valuable.*
 
-This place remembers, Valen thought, running his fingers along a shelf's edge. Every spell researched here, every discovery recorded, every student who walked these aisles. It's all soaked into the walls.
+"We should copy everything eventually, Master," said Iris, looking at the shelves like a child in a candy store. "The entire library! Then I can compare all the books with each other. I am sure that we would find things that nobody has ever noticed."
 
-Ancient preservation runes glowed faintly along the ceiling beams: maintenance enchantments keeping the books from decay while somehow preserving the atmosphere of age. The magic here predated the Academy itself, layered protection built on protection, runes carved over runes in archaeological strata of scholarly obsession.
+"That will take a while," said Valen. "But I like it. Let's start with the basics and work our way up."
 
-"Master," Iris whispered, her voice carrying unusual reverence. "According to the novel, Raylan discovers his lifespan-stealing spell hidden somewhere in these shelves. A book of shamanic magic from the eastern territories."
+After a few minutes, he found a book with a crumbling leather cover. The title was barely readable: *Collections of Shamanic Magic from the Eastern Territories.*
 
-"Which means it's not protagonist-exclusive," Valen replied softly, navigating between two shelf units. "If it's just a book, we can read it too."
+"That is the one!" said Iris. "The spell is on page forty-seven, between the fertility rituals and the harvest blessings."
 
-A line of students still waited at the front desk: the sign-out process for borrowing books from the library. Valen registered mentally that he'd need to queue eventually, but first... reconnaissance.
+Valen opened the book very carefully. The pages inside were in surprisingly good condition. "A shaman needs a patron deity," he read in a low voice. "He does not control the mana himself. He makes an offering to the deity, and the deity does it for him."
 
-He drifted toward the rear of the space where fewer students ventured. The books here were older, their spines cracked and faded. Antiquated spell theories that modern mages dismissed as inefficient. Historical curiosities rather than practical resources.
+"Correct. But Raylan is going to find a loophole," said Iris. "He will use that special Soul Crystal as the channel, and he will put himself in place of the deity. So the offering goes to him. It is heresy, strictly speaking, but it is also brilliant."
 
-Perfect, Valen thought. This is exactly where you'd hide something valuable in plain sight.
+"We know a lot more about soul channels than he does," said Valen thoughtfully. "Maybe we could do something even better with it. But we would have to understand the runes first."
 
-"Master, we should copy everything eventually," Iris said, excitement bleeding through her usual composure. "Build a complete repository of magical knowledge. Then we can cross-reference, identify patterns, maybe even develop new applications that traditional mages overlook."
+"Exactly, Master! So the next thing we need is a dictionary."
 
-"Ambitious. But I like it." Valen pulled a particularly ancient tome from a shelf, examining the spine. "Start with foundations, expand systematically. Then master everything."
+Putting the book back, he walked further into the maze of shelves. The dictionary was easy to find, as it had a stone pedestal all to itself. It was as thick as the width of his hand and bound in dark leather, and most of the gold had come off the spine. *Master Aelindra's Compilation of Ancient Praxian Runes*, it said.
 
-"Hehehe. Exactly!"
+"Master Aelindra," read Valen. "Isn't she the elf who will teach us the fundamentals tomorrow?"
 
-After several minutes of searching, Valen's fingers closed on a book with a decaying leather cover, its title barely legible: Collections of Shamanic Magic from the Eastern Territories.
+"Yes! In the novel, this is how they meet. Raylan asks her some clever questions about runes during the lecture, and she is so impressed that she takes him as her personal student."
 
-"This is it," Iris confirmed. "The lifespan-stealing spell is documented on page forty-seven, hidden among fertility rituals, harvest blessings, and other sacrificial ritual magic."
+"And then he gets to learn all the advanced spells years before everybody else." Valen picked up the book and nearly dropped it again, because it weighed as much as a small child. He carried it to an empty desk and opened it.
 
-Valen carefully opened the tome, mindful of its fragility. The pages inside were surprisingly well-preserved. More protective runework, probably.
+At the sight of the first page, he forgot what he was going to say.
 
-"Shamanic magic requires a patron deity," he murmured, reading the introduction. "The practitioner channels power through a divine intermediary rather than directly manipulating mana. That's the fundamental difference from traditional spellcasting."
+There were one hundred and eight fundamental runes. Each of them was drawn beautifully, with the order of the strokes, the pronunciation, and everything that it could mean. After that came the compound runes, which were made by combining the basic ones according to strict rules. There were one thousand and twenty-four of them.
 
-"Correct. But Raylan will exploit a loophole: using his special Soul Crystal as the conduit and redirecting the 'offering' to himself as the deity. It's technically heretical, but functionally brilliant."
+*This is how you talk to mana,* he thought. *Every spell and every enchantment in this world is written with these.*
 
-"And we can improve on this," Valen said slowly, ideas already forming. "If we develop proper control over soul channel mechanics, we could potentially adapt shamanic frameworks without the usual limitations. But that requires..."
+"How long would you need to record all of it?" he asked.
 
-"Ancient Praxian runes," Iris finished. "We need to understand the fundamental encoding first. Which brings us to—"
+"About forty-seven minutes, Master. I will need some more time afterward to analyze it. But we have to do it here. I overheard the lady at the desk, and this book may not leave the library."
 
-"The dictionary."
+"And how long is the line?"
 
-Valen replaced the shamanic text carefully and moved deeper into the stacks. The book Iris described would be hard to miss: a massive compilation of runework that few students bothered with.
+"At the current speed, it will take them another thirty-two minutes to finish."
 
-He found it three shelves back: Master Aelindra's Compilation of Ancient Praxian Runes, standing on a large pedestal of its own.
+"Then we don't have to hurry. It is much better than standing in line," said Valen. He turned the pages one after another, looking at each of them just long enough for Iris to record it.
 
-The tome was enormous, easily hand-width thick and bound in dark leather that had somehow resisted centuries of handling. Gold leaf decorated the spine, though age had flaked much of it away.
+"Oh Master, this is wonderful! Look at rune forty-three! It is almost the same as rune twelve, but if you turn it upside down..."
 
-"Master Aelindra," Valen read aloud. "Isn't that the elf instructor teaching fundamentals tomorrow?"
+"Slow down, Iris. There are more than a thousand of them left."
 
-"Yes! In the novel, this becomes the connection point. Raylan demonstrates unusual competence in Ancient Praxian runes, impresses her with intelligent questions during the lecture, and eventually becomes her personal student."
+Nobody paid any attention to him. To anybody who walked past, he was just a student who was looking for something in a dictionary and could not find it.
 
-"Which gives him access to advanced spells years ahead of the standard curriculum." Valen hefted the heavy book, feeling its weight. "Knowledge is power, and privileged access to knowledge is exponential power."
+By the time they reached the last page, the light in the windows had turned orange.
 
-He found an empty reading desk and opened the compilation.
+"I have everything!" Iris announced. "It is one thousand one hundred and thirty-two runes altogether. I have already found seventeen combinations that look very simple, but I think we can do something special with them."
 
-The first page alone made his breath catch.
+"Excellent." Closing the book, Valen carried it back to its pedestal, and this time he bent his knees. "Then we can start with Dream Learning tonight. I would like to know at least the basic ones before the lecture."
 
-One hundred and eight fundamental runes, each meticulously illustrated with stroke order, pronunciation guides, and semantic fields. Below that, compound runes: one thousand and twenty-four documented variations formed by combining basic elements according to specific grammatical rules.
+"Should we copy the shamanic book as well?"
 
-This is the alphabet of reality manipulation, Valen thought, awe cutting through his usual analytical distance. The language that tells mana how to behave. Every spell, every enchantment, every magical construct ultimately reduces to these symbols.
+"Yes. And as many of these old ones as we can," said Valen, looking around at the shelves. "Most mages say that the old spells are useless, because they need too much mana. But when did we ever have too little mana?"
 
-"Iris, how long to record the entire thing?"
+For everybody else, it was a serious problem. When two mages fought, the one who ran out of mana first usually lost. Although there were potions for it, they took a while to work, and no opponent was going to wait politely until they did.
 
-"At optimal scanning speed? Approximately forty-seven minutes for complete visual recording, plus additional processing time for analysis. But Master, we can't remove this book; it's restricted to library use only according to the front desk rules I overheard."
+"So there may be some powerful spells here that everybody has forgotten about, only because they are too expensive," said Iris. Her eyes were sparkling. "Oh Master, this is going to be so much fun!"
 
-Valen glanced toward the front of the library. The student queue had shortened considerably.
+"Yes," said Valen with a wide smile. "I think so too."
 
-"Estimate time until the line clears completely?"
+When he finally came to the front desk, the line was gone. Only a tired-looking woman was still there, sorting some papers.
 
-"Based on current processing speed... thirty-two minutes until the last student finishes."
+"Good evening," said Valen. "I am here for my textbooks."
 
-"Perfect. We have time." Valen began carefully turning pages, exposing each one to his field of vision for exactly three seconds, enough for Iris to capture complete visual data. "Start recording. We'll copy this entire compilation, then return it to the shelf. No one needs to know we've acquired a complete mental copy."
-
-"Recording initiated! Oh Master, this is wonderful! Look at rune forty-three—"
-
-"Pace yourself. We have over a thousand runes to document."
-
-They fell into comfortable rhythm: turn page, pause, turn page. To any casual observer, Valen simply appeared to be a diligent student conducting research.
-
-This is the advantage Iris provides, Valen reflected as rune after rune burned into permanent digital memory. Perfect recall. Instant cross-referencing. Pattern recognition across data sets too large for human cognition. The original novel's protagonist had to painstakingly memorize this information through conventional study. I'm building a searchable database in under an hour.
-
-The afternoon light shifted toward evening gold by the time they finished.
-
-"Recording complete!" Iris announced triumphantly. "All one thousand one hundred thirty-two runes documented with complete notation. Cross-referencing has already begun. I'm identifying at least seventeen compound patterns that seem simple at a glance but can be exploited."
-
-"Excellent." Valen closed the massive tome and hefted it back to its shelf. "That gives us a significant head start. We can begin Dream Learning sessions tonight, build foundational fluency before the first lecture even begins."
-
-"Should we also copy the shamanic magic text?"
-
-"Yes. And..." Valen scanned the surrounding shelves with new appreciation. "As many of these 'obsolete' texts as possible. Modern mages dismiss them as inefficient, but that just means they consume more mana. And when have we ever lacked that?"
-
-Mana capacity is the most important factor during battles between mages, Valen reflected. Although potions that restore mana exist, they don't work instantly. And in a real battle, an instant can be deadly.
-
-"We could discover techniques everyone else has overlooked," Iris finished gleefully. "Oh Master, this is going to be fun."
-
-Valen allowed himself a rare full smile. "Yes. I think it will be."
-
-The library had nearly emptied by the time he made his way to the front desk. The queue was gone, leaving only a tired-looking administrator sorting through paperwork.
-
-Time to officially collect his textbooks and join the ranks of proper Academy students.
+She looked at the clock, and then at him. "Of course you are," she said.

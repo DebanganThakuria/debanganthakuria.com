@@ -5,266 +5,202 @@ chapterTitle: "Beneath the Valley"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-Terminal C drifted through the valley's northern edge, a translucent wisp no larger than a sparrow, invisible to mundane sight. The Iris spirit construct moved with methodical precision, scanning terrain features with the cold efficiency of a machine.
+Iris had given names to her four spirits. She called them Terminal A, Terminal B, Terminal C and Terminal D, because it made her feel very professional.
 
-A shallow ditch caught its attention, not for what was visible, but for what should have been there and wasn't.
+At the moment, Terminal C was searching the northern edge of a small valley. It was a see-through wisp, no larger than a sparrow, which only people with a gift for such things could have seen. After floating over bushes and boulders for a while, it stopped above a shallow ditch.
 
-The spirit descended, vision analyzers cataloging every detail: disturbed soil patterns inconsistent with natural erosion, stone fragments bearing tool marks too regular for weather, vegetation stripped away and replanted poorly.
+At first glance, it was a perfectly ordinary ditch, and that was what bothered Iris. Rain did not leave the earth in such neat heaps. Some of the stones had marks on them from a tool, and the bushes had been pulled out and planted again by somebody who was clearly not a gardener. When she put it all together, she got the shape of a cave entrance. It had partly collapsed, and the rest had been hidden on purpose.
 
-Conclusion: artificial construction. Concealment attempted. Success rate: minimal.
+---
 
-Iris's analytical processes constructed a three-dimensional model of the disturbance, overlaying it against the natural geography. The alterations formed a clear pattern: a cave entrance, partially collapsed, then deliberately obscured.
+Up in the hills, Valen stopped in the middle of a step.
 
-She extended her mana-sensing radius. Nothing. No extraordinary signatures. No active wards. Either abandoned, or protected by methods sophisticated enough to evade the basic detection of the constructs.
+"What is it?" asked Amber at once.
 
-Back in the northern hills, Valen paused mid-step, attention shifting inward as Terminal C's feed merged with his awareness.
+"Just a moment, please," said Valen, who was looking at the ditch through Terminal C. Whoever had done this had been in a great hurry, or they had not been very good at it. It could also have been both.
 
-Amber noticed immediately. "What is it?"
+"There is no ward on it, Master, and I cannot feel any mana signatures," said Iris. "So it is either abandoned, or it is protected by something that I cannot detect. We should have a look inside."
 
-"A moment," Valen murmured, eyes distant.
+*Go ahead,* thought Valen. *But come back as soon as it looks dangerous.*
 
-Through Iris's perception, he studied the concealed entrance. The crude attempt at hiding it suggested either urgency or incompetence. Possibly both.
+The little spirit dove into the gap between the stones. This was the most useful thing about spirits. They could simply pass through earth and rock, unless there was a strong ward on it or too much foreign mana in it. Only water was a problem for them, which was why rivers and lakes kept many ghosts away.
 
-"Master, we should check inside," Iris's voice chimed in his mind, crisp and efficient.
+Behind the entrance, a narrow passage led steeply down. It was completely dark in there. Fortunately, Terminal C could see mana, so it had no need for a lamp to draw its map.
 
-"Proceed," Valen said quietly. "Maintain continuous feed. Withdraw at first sign of danger."
+"This part is natural, Master," Iris reported. "It is limestone, and the water has opened it up over the last three or four centuries. I do not think that anybody dug it. They probably found it and made use of it."
 
-The spirit construct dove through the narrow gap between stones, passing through earth and rock as easily as air. One of the few advantages spirits possessed: solid matter posed little obstacle, unless heavily warded or saturated with opposing mana.
+Valen had started walking again, nodding to Amber now and then, so that it would look like they were having a conversation. At that moment, a new mark lit up on the map in his mind.
 
-Water, however, was different. Water disrupted spiritual cohesion, which was why rivers and lakes often served as natural barriers against certain supernatural threats.
+"Terminal A has found something as well," said Iris. "There are five young adventurers. They are walking straight towards the cave."
 
-The cave beyond the entrance was narrow, sloping downward at a steep angle. No light penetrated this deep. Terminal C navigated by mana-sight alone, mapping the passage with each meter traveled.
+Since all of her spirits were connected to her through soul channels, whatever one of them saw, the others knew a moment later.
 
-Natural formation, Iris reported. Limestone erosion patterns consistent with underground water flow. Age: approximately three to four centuries. Human modification: minimal. Likely discovered and repurposed rather than excavated.
+"We have to change our plans," Valen told Amber. "Let's go to the northeast."
 
-Valen's mind processed the information rapidly while his body continued walking beside Amber, maintaining the appearance of casual conversation.
+Amber's hand went to her saber. "Is there trouble?"
 
-Suddenly, the mental map shared among Iris's network lit up with new markers.
+"Maybe. Or it is an opportunity," said Valen, turning off the path. "There is something over there that we should have a look at."
 
-This is Terminal A. A group of young adventurers, five total, heading directly toward your location, Terminal C.
+In the meantime, Terminal C had gone deeper. The passage became wider and opened into a chamber. The air there was cold and stale, as if it had not been disturbed for a very long time.
 
-Information flowed between the four spirit constructs and the main Iris at speeds approaching thought itself, transmitted through the soul-link network that connected them.
+"I can feel some old mana here," said Iris, who sounded excited now. "It is necromantic! There are some Draugr, Master, and some ghosts that are moving around freely. I count between twelve and fifteen of them altogether, from Rank 1 to Rank 3."
 
-Valen's eyes sharpened. "Change of plans. We are heading northeast."
+That was good news. If a ghost was moving around freely, it meant that its soul was not bound to anything, so he could catch it and give it to Iris. With each one that she absorbed, she became more capable. As for the Draugr, they were basically corpses that could walk. They were slow, and they always did the same thing.
 
-Amber's hand drifted toward her saber. "Trouble?"
+"Amber," he said casually, "do you know of any burial grounds in Dawn Forest?"
 
-"Potentially. Or opportunity." He adjusted course, angling toward the concealed cave. "There is something worth investigating in that direction."
+She gave him a look that was half curious and half suspicious. "No. I have never heard of one. Why do you ask?"
 
-Terminal C pressed deeper. The passage widened into a chamber, and here the air changed: colder, stale, carrying the faint mineral tang of undisturbed stone.
+"That's great. Then we have discovered an ancient burial ground, and nobody can charge us with grave robbing."
 
-And something else.
+"Why would anybody charge us with... Valen, what are you planning?"
 
-Detecting residual mana signatures, Iris reported, her analytical tone sharpening with interest. Necromantic imprint. Classification... analyzing... Draugr-type constructs and free-roaming specters. Estimated count: twelve to fifteen entities. Ranks: ranging from 1 to 3.
+---
 
-Valen’s pulse quickened slightly, not from fear, but anticipation.
+Ten minutes later, they reached the cave. Amber walked around the ditch once, studying the stones and the sad little bushes.
 
-Ghosts. Free-roaming specters meant unbound souls, perfect for capture and later consumption by Iris. Each ghost absorbed expanded her capabilities.
+"Somebody wanted to hide this," she said. "The bushes have not even dried up yet, so it can't have been long ago."
 
-And Draugr were essentially animated corpses. Predictable. Slow. Vulnerable to the right countermeasures.
+"And they did not do it very well," said Valen. He knelt down and touched the loose earth. "I would like to know why they did it, though. Did they want to keep other people out, or did they want to keep something in?"
 
-"Amber," he said, voice carefully neutral. "Do you know of any burial grounds in the Dawn Forest?"
+Amber's hand went to her saber again. "That is a very unpleasant question."
 
-Her expression shifted, curiosity mixing with wariness. "None that I know of, or heard of. Why?"
+"I know. I don't like it either."
 
-"Great. That means we have discovered some ancient burial ground. We will not be charged with grave robbing."
+Just then, five people came out of the trees, three men and two women, all of them around twenty or slightly younger. Judging by their leather armor and simple, sturdy weapons, they were from a guild and not from the Academy. The one in front was a tall young man with a sword on his back. When he saw Valen and Amber, he froze. Then he noticed their gray cloaks, and suddenly he looked very hopeful.
 
-They reached the cave entrance ten minutes later. Amber studied the poorly concealed opening with a practiced eye, noting the same telltale signs Iris had cataloged earlier.
+"Are you students of the Academy?" he called out.
 
-"Someone tried to hide this," she observed. "Recently, judging by the vegetation."
+Amber straightened her back. It took her very little effort to sound like a princess. "We are," she said. "How can we help you?"
 
-"Recently and poorly," Valen agreed. He knelt beside the entrance, fingers brushing disturbed soil. "The question is whether they were hiding the entrance from outsiders, or hiding something inside from escaping."
+The young man hurried over to them, followed by the others. From up close, Valen could see that they were exhausted. They had dark circles under their eyes and dirt on their faces, and their weapons had not been oiled for days.
 
-Amber's hand settled on her saber hilt. "That is a deeply unpleasant question."
+"My name is Torren," said the young man quickly. "We are from the Ironvale Guild, in the northeastern Vale. We have been tracking... We need help. Please."
 
-"The unpleasant ones are usually the relevant ones."
+"Slow down," said Amber kindly. "Whom have you been tracking?"
 
-Movement caught their attention: five figures emerging from the tree line, young adventurers by their gear and bearing. Three men, two women, all in their late teens or early twenties. Leather armor, practical weapons, the kind of equipment that spoke of guild affiliation rather than Academy training.
+Torren swallowed. "A senior member of our guild. His name is Henrik. He is a Rank 3 warrior, and he has been with Ironvale for eight years. Three days ago, he disappeared during a contract not far from here. At first, we thought that a monster had got him. But then we found some strange traces. And there is this."
 
-The one in front, a tall young man with a sword strapped across his back, froze when he spotted Valen and Amber.
+He took a small bronze compass out of his pouch and held it out to them. It did not point north. After spinning around wildly, the needle stopped and pointed at the cave behind Valen.
 
-His eyes immediately locked onto Amber's Academy gray cloak, then Valen's, and his expression shifted through recognition, uncertainty, and finally desperate hope.
+"That's a spirit tracker," said Valen, who had read about them in the library. "You bound a piece of his spiritual signature to it before he left."
 
-"You are Academy students?" he called out, voice tight with stress.
+Torren nodded. "Our guild always does that in dangerous regions. It led us here. But we have been walking around this hill for an hour, because we could not decide if we should go in. All of us are at Rank 1, except for our mage, and she has only just reached Rank 2."
 
-Amber straightened, adopting the posture of someone accustomed to being addressed respectfully. "We are. State your business."
+One of the women stepped forward. She was rather short, with old burn scars on her forearms, as many people had who worked with fire magic. "I'm Mara," she said. "The mana in that cave feels wrong. It feels rotten. If Henrik is down there, then he is dead, or something is holding him that we can't fight."
 
-The young man hurried forward, his companions following. Up close, Valen noted the signs of exhaustion: dark circles under eyes, dirt-streaked faces, gear that hadn't been properly maintained in days.
+*I'm afraid that it could be both,* thought Valen, but he kept it to himself.
 
-Desperate, then. Not merely determined.
+Amber looked at him. He was still thinking about it. If a Rank 3 warrior had not come out of that cave, it was a lot more dangerous than he had thought. On the other hand, these people were obviously telling the truth, and they looked like they had not slept since it happened.
 
-"My name is Torren," the young man said quickly. "We are from the Ironvale Guild, out of the north-eastern Vale. We have been tracking... we need help. Please."
+"We will help you," said Amber, before he could say anything.
 
-"Slow down," Amber said, voice firm but not unkind. "Tracking what?"
+Valen had no objections. He would have said the same thing, only a bit later.
 
-Torren swallowed hard. "Our senior guild member. His name is Henrik, Rank 3 warrior, been with Ironvale for eight years. Three days ago, he went missing during a contract near here. We thought maybe a monster got him, but then we found unusual traces... And this."
+All the tension went out of Torren's shoulders. "Thank you," he said. "Thank you so much! We have some supplies. There are healing potions, and antidotes, and a few simple wards..."
 
-He pulled a small object from his belt pouch: a bronze compass, but instead of pointing north, the needle swung wildly before settling in the direction of the cave entrance behind Valen.
+"Please keep them," said Valen. "You may need them yourselves, and we have brought everything we need."
 
-"Spirit tracker," Valen murmured, recognition clicking. "You bound part of his spiritual signature before the mission."
+That was not entirely true. But they had a complete map of the first chamber, which was worth more than a few potions.
 
-Torren nodded quickly. "Standard guild protocol for dangerous regions. The tracker has been leading us here, to this cave. But we have been sitting outside for an hour trying to decide if we should go in. None of us are above Rank 1 except our mage, and she is only early Rank 2."
+---
 
-One of the women (shorter, with burn scars along her forearms that marked her as someone who worked with fire magic) stepped forward. "The mana coming from that cave feels wrong. Decrepit. If Henrik is down there, he is either dead or being held by something we cannot fight."
+They went down one after another. Torren's group walked in front with their enchanted lanterns, whose yellow light flickered over the damp walls. Valen was the last. He said that he would watch their backs, which was a good reason to be out of sight while Iris was scouting ahead.
 
-Actually, Valen thought, he is likely both.
+With every step, it became colder, until they could see their own breath. The passage narrowed once more before it finally let them out into the first chamber.
 
-Amber glanced at Valen, a silent question in her eyes.
+It was just as Iris had described it, a burial chamber so old that the world had forgotten about it. Along the walls stood stone coffins, whose lids were cracked or had been pushed aside. There were bones all over the floor. Some of them were still wearing what was left of their armor.
 
-He kept his expression carefully neutral, but internally, his mind raced through calculations.
+Between the coffins, seven figures were standing with a cold blue light in their eyes.
 
-But their desperation was real. The spirit tracker did not lie. And if there was a Rank 3 warrior down there, alive or dead, that changed the threat assessment.
+"Draugr!" said Torren. He cursed and reached for his sword.
 
-"We will help you," Amber said, before Valen could speak.
+All seven of them turned around at the same time, as they could feel that somebody warm had come in. Slowly but without stopping, they walked towards the group.
 
-He did not argue. The decision was tactically sound, even if her motivation was more compassionate than his.
+"Get into formation!" shouted Torren. "Mara, get your fire ready! Jens, Kalla, take the sides!"
 
-Torren's relief was visible. "Thank you. We have some supplies: healing potions, antidotes, basic wards—"
+The five of them moved quickly, and it was clear that they had practiced it. But Valen could also see that they were afraid. A single Draugr was only at Rank 1. Seven of them in such a small room, against four tired Rank 1 fighters and a mage who had just reached Rank 2, was a different story. He did not like their chances.
 
-"Save them," Valen interrupted. "You will need those resources for yourselves. We have sufficient preparation."
+Then he felt a strong pull on the Spirit Channel. Amber, who had stepped forward, was drawing mana from him, and she was not being modest about it. A golden light gathered around her hands. Her eyes widened, as even she had not expected to get this much of it.
 
-That was not strictly true, but what they did have was far more valuable: Iris's complete mental map of the cave system.
+She looked back at him. *Don't hold back,* he thought. Apparently, she could read it on his face, because she smiled.
 
-They descended single-file, Torren's group lighting the way with enchanted lanterns that cast flickering yellow light across damp stone walls. Valen walked at the rear, ostensibly watching their backs but actually allowing Iris's constructs to scout ahead undisturbed.
+"Stand back, please," she told the others.
 
-The temperature dropped as they moved deeper. Breath misted in the air. The passage narrowed, then opened into the first chamber.
+Golden light poured out of her hands and filled the whole chamber.
 
-Terminal C had been accurate. A burial chamber, ancient and forgotten. Stone sarcophagi lined the walls, their lids cracked or shoved aside. Old bones lay scattered across the floor, many still wearing the corroded remnants of armor and grave goods.
+It hit the first three Draugr like a hammer. The spell purified whatever it touched, and the rotten flesh simply fell off their bones. The blue lights in their eyes flickered and went out. The adventurers stood there with their mouths open. For them, a fight with a few Draugr was a long and miserable job, where one had to count one's mana and hit them again and again until they stayed down. They had never seen anybody get rid of half of them with one spell.
 
-And standing among them, seven shambling figures with eyes that burned with cold blue light.
+Amber was not finished.
 
-Draugr.
+"Bind," she said, stretching out her hand.
 
-The lead adventurer cursed, sword rasping free of its sheath.
+Chains of golden light came out of the air and wrapped themselves around the other four. The Draugr struggled, their jaws opening and closing without a sound. But the chains only became tighter, until the old bones began to crack. Amber flicked her fingers. All four of them came apart at the joints and fell down in a heap of bones and armor.
 
-The undead turned as one, sensing living warmth, and began their slow, inexorable advance.
+After that, it was quiet, except for some water that was dripping further down. It had all gone so quickly that Torren's sword was still halfway in its sheath. Mara had forgotten to cast her spell, and the flames in her hand went out by themselves. Jens and Kalla looked like they had forgotten to breathe.
 
-"Formation!" Torren barked. "Mara, prepare suppression spells! Jens, Kalla, flank positions!"
+Amber shook the last sparks from her fingers.
 
-They moved with trained efficiency, but Valen could see the fear in their movements. The Draugr were Rank 1 threats individually, but seven of them in a confined space against five exhausted Rank 1 fighters and one Rank 2 mage?
+"Well," she said, "that was almost disappointing."
 
-Poor odds.
+The adventurers exchanged some looks. They were not stupid, and they had obviously come to the conclusion that this had to be the power of some bloodline.
 
-Amber stepped forward, mana already gathering around her hands in a golden shimmer, pulling mana from Valen through the Spirit Channel like a torrent.
+"That was only the standard purification and binding sequence," said Amber, looking them straight in the eyes. "Everybody learns it at the Academy."
 
-Amber's eyes widened slightly as she felt the sheer volume of energy now at her disposal.
+Valen had to study the floor for a moment.
 
-Do not hold back, she could read his thoughts. Her smile was sharp and bright.
+"Standard?" said Torren. "But that was..."
 
-"Stand back," she said simply.
+Mara poked him in the ribs with her elbow. "Thank you very much," she said, bowing her head. "We are really grateful."
 
-Golden light erupted from her hands.
+"You can thank us when we have found your senior," said Amber, who was already looking into the darkness on the other side. "This is only the entrance."
 
-Golden radiance poured out from Amber and flooded the chamber.
+Valen walked over to the bones and had a closer look. There was no guild symbol on any of the armor, and the weapons were nothing but rust. These people must have belonged to some older civilization.
 
-Blinding light hammered into the advancing Draugr. The nearest three staggered as if struck by invisible hammers, charred bone and rotted flesh sloughing away under the spell's purifying force. The cold blue flames in their eye sockets sputtered and dimmed.
+However, it was still colder in here than it should have been, and that had nothing to do with the Draugr.
 
-The adventurers froze mid-formation, staring.
-
-For them, Rank 1 Draugr were grinding, attrition-based enemies: slow, relentless, difficult to put down without careful teamwork and strictly managed mana. Watching one young mage erase half the group with a single spell broke something in their expectations.
-
-Amber did not stop.
-
-"Bind," she whispered, extending her hand.
-
-Golden chains of condensed light burst from the air itself, wrapping around the remaining Draugr's limbs and torsos. The undead struggled, jaws working soundlessly, but the bindings only tightened. Cracks spread through desiccated flesh and brittle bone.
-
-She flicked her fingers sharply.
-
-The Draugr came apart at the joints, collapsing into inert heaps of bone and armor.
-
-The entire exchange took less than five heartbeats.
-
-Silence fell.
-
-Only the soft hiss of fading mana and the faint drip of water from somewhere deeper in the cave remained.
-
-Torren's sword hovered uselessly halfway out of its sheath. Mara, the scarred mage, kept her spell half-formed for a breath longer before the gathered fire dispersed around her in a harmless shimmer. Jens and Kalla looked as though they had forgotten how to breathe.
-
-Amber exhaled slowly, shaking residual sparks from her hands.
-
-"Well," she said, voice steady. "That was almost disappointing." The Spirit Channel hummed faintly between them, the echo of that momentary excess slowly fading.
-
-The adventurers' eyes slowly shifted between themselves.
-
-They were not entirely foolish. This had to be a bloodline power.
-
-Amber met their gazes calmly, face betraying nothing. "That was a standard Academy purification and binding sequence."
-
-Valen's lips twitched.
-
-Adequate.
-
-Torren finally dragged air into his lungs. "Standard—"
-
-Mara elbowed him sharply. "Regardless," she said quickly, bowing her head slightly. "We are... grateful."
-
-"Save your thanks for when we find your missing senior," Amber replied, eyes already drifting deeper into the chamber. "This is only the entrance."
-
-Valen stepped past the piles of shattered bone, scanning the chamber with clinical detachment. The Draugr's armor carried no guild symbols. Their weapons were rusted beyond use. Likely remnants of an older civilization.
-
-But the air still carried a faint spiritual chill that had nothing to do with Draugr.
-
-Spirits present, Iris reported in his mind. Residual souls. Four distinct signatures in this chamber. More below.
+"There are four ghosts in this room, Master," Iris whispered. "And there are more of them further down."
 
 Valen raised his hand.
 
-"Spirit Ward," he murmured.
+"Spirit Ward," he said.
 
-A faint, translucent circle of runes blossomed in the air before him, etched in pale blue light. Lines interlocked, forming a pattern that Iris had refined to the edge of efficiency through countless simulations.
+A pale blue circle of runes appeared in the air in front of him. Iris had improved this spell in thousands of simulations, until every single line in it had a reason to be there. Next, Valen reached into his cloak and took out some small glass balls, about the size of marbles. The same circle was engraved on each of them. In a shop, they would have cost a lot of money. But Valen had made them in his room in the evenings, as he had plenty of mana and nothing else to do with it.
 
-He plucked something from within his cloak: smooth glass spheres no bigger than marbles, each one etched with a smaller version of the same runic pattern.
+He flicked the first marble into the air. After floating there for an instant, it shot forward and stopped in a place that looked completely empty. There was a thin wail. The runes on the marble spun around and pulled a bluish mist into it, until the glass looked like it had been breathed on from the inside.
 
-Under normal circumstances, these would have been considered expensive specialty tools. For Valen, they were simply another use of his idle time and endless mana.
+The second marble flew to a broken coffin, and the third one went into a dark corner. The last one had to chase its ghost halfway around the chamber. Each time, there was a short struggle and a wail that broke off in the middle, and then it was over.
 
-He flicked the first marble forward. It floated, then snapped to a point in midair where nothing visible stood.
+"I will eat them later," said Iris happily. "They may remember something useful about this place."
 
-A thin wail, more emotion than sound, echoed through the chamber.
+*But leave out the bad parts, please,* thought Valen. *I don't want us to have nightmares.*
 
-The marble flared once, runes spinning, then dimmed as a faint, bluish mist was drawn into it. The sphere's interior clouded, as if someone had breathed fog into glass.
+"Understood, Master."
 
-One spirit contained.
+He put the four marbles back into his inner pocket. The others had not seen any ghosts. All they had seen was a student who threw marbles at nothing, and the marbles had screamed.
 
-The second marble flew to a point above a broken sarcophagus. The third drifted toward a shadowed corner. Each time, the same pattern: momentary resistance, a half-formed cry, then containment.
+"What kind of a spell was that?" asked Torren finally. Although he was clearly impressed, he had also taken a small step back.
 
-To the adventurers, it looked like some esoteric Academy technique that plucked ghosts out of empty air. They could not see the spectral shapes that Iris highlighted in Valen's perception.
+"It is only the standard containment procedure," said Valen. If it had worked for Amber, it should work for him as well. "Everybody learns it at the Academy. If you leave ghosts lying around, they start to hold grudges."
 
-To Valen, it was resource collection.
+"And then they haunt people," added Amber very seriously. "You don't want a haunted latrine. It is terrible for morale."
 
-I will devour them later, Iris said, cheerful as ever. Their memories might hold something useful about this place.
+One of the younger adventurers snorted. He tried to stop himself, but it was too late, and soon the others were smiling as well.
 
-Filter out anything traumatizing, Valen replied. There is no need to feed on nightmares before bed.
+On the far side of the chamber, a staircase led down into the dark. It had been cut straight into the rock. The steps were smooth and round at the edges, so people must have used them for centuries. This was more than some small burial pit. It was the entrance to a whole tomb.
 
-Understood, Master.
+"What does your tracker say?" Valen asked.
 
-When the last sphere dimmed, Valen tucked the marbles back into an inner pocket. On the surface, it looked like nothing more than a quick precaution. In reality, they had just claimed four additional spirit units for Iris's evolving system.
+Torren held up the bronze compass. Since they had come in, the needle had been pointing more or less downward. Now it was pointing at the stairs.
 
-Torren watched the process with a mixture of awe and unease.
+"Deeper," he said, and the smiles disappeared. "He is still somewhere below us."
 
-"What... was that spell?" he asked finally.
+"Is he alive?" asked Amber.
 
-"Standard Academy containment protocol," Valen said again, voice bland. "Leaving spirits to wander only invites future complications. They tend to accumulate grudges."
+Torren stayed silent. It was Mara who answered for him. "The tracker follows his spirit and not his body," she said quietly. "If he is dead, it will still lead us to him, until his spirit is gone as well."
 
-"And start haunting people," Amber added dryly. "You do not want haunted latrines. It ruins morale."
+Valen thought about it. "Then we should be prepared for anything," he said. "He may not be quite alive anymore. But he may not be quite dead either."
 
-That at least broke the tension. One of the younger adventurers snorted, then stifled it quickly.
+The five of them looked at each other. Nobody asked him what he meant by that.
 
-Valen's gaze drifted to the far side of the chamber.
-
-A stairway carved directly into the stone descended into deeper darkness. The steps were worn by centuries of use, edges smoothed and rounded. This was no minor burial pit. It was a proper tomb complex.
-
-"Your tracker?" he asked Torren.
-
-The young man checked the bronze device. The needle, which had been pointing generally downwards since they entered, now angled more sharply: toward the stairs.
-
-"Deeper," Torren confirmed, jaw tightening. "He is still below."
-
-"Alive?" Amber asked.
-
-Mara answered instead. "The tracker responds to spirit, not body. If he is dead, it will still point to his remains until the spirit decays."
-
-Valen nodded. "Then we proceed with the assumption that he is neither fully alive nor fully dead."
-
-The adventurers flinched at the implication.
-
-They descended.
+Torren held up his lantern, and they went down the stairs.

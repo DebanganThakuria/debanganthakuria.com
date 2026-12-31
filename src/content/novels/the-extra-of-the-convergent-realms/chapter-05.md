@@ -5,248 +5,200 @@ chapterTitle: "Marcus Ashford"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The competition format was straightforward: everyone duels everyone else. Six competitors meant five rounds total, with three matches in each round.
+The rules were simple enough. Everybody had to duel everybody else, so with six competitors there would be five rounds, with three matches in each.
 
-Valen had already won his first match against Roland with decisive efficiency. Now he settled in to observe the others, curious to see how his cousins fought when it actually mattered.
+Having already won his first match against Roland, Valen was in no hurry to fight again. So he watched the others from beside the rope, curious to see how his cousins fought when it actually mattered.
 
-"Second bout: Dan versus Celeste!"
+"The second bout, Celeste against Dan!" announced Theodore.
 
-Celeste had been training with swords since before she could properly walk, pushed into it by a mother who'd never achieved her own martial ambitions. The result was a spoiled personality wrapped around genuinely lethal skills, the kind of contradiction that made her simultaneously insufferable and impressive.
+Celeste had been training with swords since before she could walk properly. It was the idea of her mother, who had never achieved her own dreams as a warrior. As a result, Celeste had grown up rather spoiled, but she was also very good with a sword. It made her difficult to like and just as difficult to look down on.
 
-Dan had received a different kind of pressure. When Marcus disappeared, Dan's family line suddenly became the official heirs overnight. Every resource the Duke possessed had redirected toward him: the best instructors, unlimited training time, access to techniques usually reserved for the main line. The attention had made him arrogant, but it had also made him dangerous.
+Dan had grown up under a different kind of pressure. When Marcus disappeared, Dan's family suddenly became the official heirs, and all of the duke's resources went to him. He had the best instructors, trained as much as he wanted, and learned the techniques that were usually reserved for the main line. All this attention had made him arrogant, but it had also made him strong.
 
-Dan entered carrying a heater shield: triangular, roughly two feet tall, the Ashford wolf with stars crest emblazoned in silver against midnight blue. The metal surface had that telltale shimmer of enchantment, tiny runes etched along its border. In his other hand, he carried a bastard sword that could adapt to one-handed or two-handed grips depending on need.
+He entered the circle with a heater shield, a triangular one about two feet tall, with the wolf and stars of the Ashfords in silver on midnight blue. Judging by the tiny runes engraved along the edge, it was enchanted. In his other hand he had a bastard sword, which could be used with one hand or with both.
 
-Smart loadout, Valen thought. Defensive capability with flexibility.
+*That is a smart choice,* thought Valen. *He can defend himself, and he can still attack however he likes.*
 
-Celeste towered over most of her cousins at six feet tall, her growth spurt having hit early and hard. The longsword in her hands looked proportional rather than oversized: nearly five feet of steel that she wielded with the ease of long familiarity.
-
-"Begin!"
-
-Celeste charged immediately. No hesitation, no testing, just a straightforward overhead slash using gravity and momentum to add devastating force.
-
-Aggressive, Valen noted. Testing his defense right away to see if he'll crack under pressure.
-
-Dan's shield erupted with blue light. A translucent barrier projected outward: geometric hexagonal cells forming a hemisphere of contained mana about a foot from his body.
-
-The barrier caught Celeste completely off-guard. Her blade struck the magical defense and stopped dead, impact reverberating through the hexagonal pattern like ripples on water. Then the rebound effect kicked in: the barrier didn't just block, it reflected kinetic energy back at the attacker.
-
-Celeste stumbled backward, arms jarred by her own redirected force.
-
-Enchanted shield, Valen confirmed. Expensive. Probably a Rank 2 Core Crystal embedded in it.
-
-Dan didn't waste the opening. His bastard sword thrust forward toward her exposed ribs with textbook precision.
-
-But Celeste's eyes suddenly sharpened, that distinctive look of enhanced perception kicking in. She twisted away from the thrust and blocked his follow-up strike with movements that looked almost prescient.
-
-Her innate skill gained from the potion, Valen realized. Enhanced perception. Makes everything else seem slower.
-
-Celeste pressed her advantage, launching a flurry of strikes that forced Dan into pure defense. Each swing precisely angled to exploit gaps in his guard.
-
-Then Dan's posture shifted subtly. His movements carried more force, more speed. When Celeste tried to circle him, he matched her repositioning effortlessly.
-
-Dual buff, Valen observed. Strength and agility from his potion. The Duke invested so heavily in him.
-
-The fight's outcome became clear. Dan could block everything Celeste threw at him while his superior strength disrupted her stance with every counter. She couldn't create distance, couldn't outlast him, couldn't break through his defense.
-
-After one particularly brutal exchange that nearly tore the sword from her hands, Celeste stepped back.
-
-"I yield."
-
-The crowd erupted in cheers for Dan's victory. Valen noticed the pattern: servants and retainers all celebrated the main heir's line with practiced enthusiasm. Politics and bloodlines, same everywhere.
-
-"Third bout: Marcus versus Lydia!"
-
-Finally, Valen thought, attention sharpening. The interesting one.
-
-Marcus had disappeared early, presumed dead, then reappeared a year ago without his sister and with skills no noble training could explain. The novel had mentioned him as someone important, someone who'd eventually ally with the protagonist.
-
-But if he has protagonist-like abilities, why does he lose here and have to take the entrance exam? Valen wondered.
-
-Lydia's parents called encouragements from the stands; they'd remained at the estate managing it unlike Valen's own. She entered with visible confidence, staff in hand, the Core Crystal at its tip catching afternoon light.
-
-Valen didn't know her well. Different wings of the estate, paths crossing mainly at formal dinners. But from inherited memories, he knew she'd never joined the casual cruelty some cousins directed at Marcus after his return.
-
-One of the decent ones, he thought.
-
-Marcus entered opposite her, moving with economical grace. Twin daggers at his waist, positioned for quick ambidextrous draw.
-
-For a moment, neither moved.
-
-Then Lydia spoke, loud enough to carry. "Marcus."
-
-He waited.
-
-"I was friends with your sister. Elena was kind to me when others weren't." Her voice softened. "I'm sorry for what happened to her."
-
-Something flickered across Marcus's expression: old grief, carefully controlled. The kind you learned to carry because letting it out would be worse.
-
-"I know this is just a competition," Lydia continued, "but I want you to fight seriously. For her sake. She would have wanted to see you at your best."
-
-"She would have," Marcus agreed quietly. "So I'll show you what I learned to survive."
-
-"Thank you. Don't hold back. I won't."
-
-Interesting, Valen observed. Acknowledging the dead before violence. Some people still maintain rituals even when nobody's watching.
-
-Theodore announced: "Begin!"
-
-Marcus exploded into motion, his enhanced agility making him a blur. He closed half the distance in a heartbeat.
-
-But Lydia was ready. Her staff swept through a pattern, and a shimmering barrier materialized: spherical, encompassing her completely. Unlike Dan's fixed shield, this one moved with her, responding to her will.
-
-Adaptive defense, Valen noted. Harder to counter than a static barrier.
-
-Marcus's daggers struck from two angles simultaneously, testing for weaknesses. The barrier rippled but held.
-
-Lydia didn't waste time. Fire Bullets began launching from her staff: compressed spheres of flame shooting toward Marcus like missiles.
-
-Resource management problem now, Valen thought. Can he break through before exhaustion hits? Can she maintain offense and defense long enough?
-
-Marcus dodged three bullets with inhuman agility. The fourth grazed his shoulder. The fifth caught him square in the side as he committed to a desperate lunge.
-
-The smell of burned cloth and flesh filled the arena. Marcus stumbled, speed faltering.
-
-"I forfeit."
-
-Healers rushed forward. Valen watched them work: diagnostic spells, cooling salves, the practiced efficiency of people who'd treated combat injuries countless times.
-
-Round Two matched Valen against Marcus.
-
-They faced each other across the arena. Marcus's burn had been healed, but Valen noticed the faint stiffness in his movements: body remembering trauma even after magical intervention.
-
-Pain leaves echoes, Valen thought. Interesting.
+Celeste stood across from him. At six feet, she was taller than most of her cousins, so her longsword looked just right in her hands, although it was nearly five feet long.
 
 "Begin!"
 
-Valen raised his hand and fired. Air bullets in steady rhythm, maintaining distance, exploiting range advantage.
+Celeste charged at once and brought her sword down from above with her full weight behind it.
 
-Marcus dodged the first few with enhanced agility, movements almost too fast to track properly.
+*She wants to see if he will crack,* thought Valen.
 
-But the arena was only so large, and dodging required stamina. Valen kept him moving, never allowing time to close distance or catch breath.
+Dan's shield lit up in blue. About a foot in front of him appeared a translucent barrier, made up of small hexagons that fit together like a honeycomb. Celeste's blade hit it and stopped dead. Following that, the barrier threw the force of the blow right back at her, which sent her stumbling backward with both arms shaking.
 
-The seventh bullet clipped Marcus's shoulder. The eighth caught his thigh. By the fifteenth, he'd been hit in five places and was breathing hard.
+*So it does not only block, it also reflects,* thought Valen. *That must have been expensive. There is probably a Rank 2 Core Crystal inside it.*
 
-"I yield."
+Dan used the opening at once and thrust his sword at her ribs.
 
-Strange, Valen thought as Marcus headed to the healers. No foresight ability. Why not?
+But then Celeste's eyes sharpened. Twisting out of the way, she blocked his next strike as well, as though she had known about it beforehand.
 
-"The novel mentioned it requires significant life essence," Iris chimed in. "He likely only uses it for genuine life-or-death situations. Competitions with healers standing by doesn't qualify."
+"That is the innate skill she got from her potion," Iris explained. "It is called enhanced perception. Everything looks slower to her now."
 
-Makes sense.
+Celeste pressed forward with a flurry of strikes, each of them aimed at a gap in his guard. For a while, Dan could only defend. But soon he became faster, and his blows became heavier as well. When Celeste tried to circle around him, he simply turned with her.
 
-Round Three: Valen versus Dan.
+*He has two buffs,* Valen realized. *Strength and agility, from a single potion. Grandfather really did not spare any gold on him.*
 
-Dan entered with visible confidence, his enchanted shield gleaming. Valen had watched it stop Celeste's sword strikes without strain.
+After that, it was only a matter of time. Dan could block everything she threw at him, and each of his counters nearly knocked her off her feet. She could neither outlast him nor break through that shield. When the next exchange almost tore the sword out of her hands, Celeste stepped back.
 
-Enchanted artifacts run on embedded Core Crystals, Valen recalled. Separate mana supply from the user. He can block indefinitely without depleting himself.
+"I yield," she said through her teeth.
+
+The crowd cheered loudly for Dan. Valen noticed that the servants and the retainers all cheered as hard as they could. After all, Dan was the future heir, and it did not hurt to be on his good side.
+
+"The third bout, Marcus against Lydia!"
+
+*Finally,* thought Valen, moving closer to the rope.
+
+This was the one he had been waiting for. In the novel, Marcus would become an important ally of the protagonist. *But if he is that strong, why does he lose today and end up in the entrance exam?*
+
+"Good luck, Lydia!" her parents called out from the stands. Unlike Valen's parents, they lived on the estate, as they helped to manage it.
+
+Lydia waved back at them and entered the circle with her staff, the Soul Crystal at its tip glowing in the sunlight. Valen hardly knew her, as they lived in different wings and mostly met at formal dinners. But as far as he could remember, she had never joined the others when they made fun of Marcus.
+
+*One of the decent ones,* he thought.
+
+Marcus came in from the other side with a dagger on each hip. At first, both of them stood still.
+
+"Marcus," said Lydia, loud enough for everybody to hear.
+
+Marcus waited.
+
+"I was friends with your sister. Elena was kind to me when the others were not." Her voice became softer. "I am sorry for what happened to her."
+
+It took Marcus some time to answer. He had clearly not expected to hear that name today.
+
+"I know that this is only a competition," Lydia continued, "but I want you to fight me seriously. She would have liked to see you at your best."
+
+"She would have," Marcus agreed quietly. "All right. I will show you what I learned out there."
+
+"Thank you. Please don't hold back. I won't either."
+
+The whole crowd had become quiet, and even Dan kept his jokes to himself.
+
+"Begin!" said Theodore.
+
+Marcus shot forward so fast that he became a blur. But Lydia, who was ready for him, swept her staff in a circle, and a shimmering barrier closed around her from all sides. Unlike the one from Dan's shield, it moved with her wherever she went.
+
+Marcus struck it from two sides at once with his daggers. The barrier rippled, but it held.
+
+Before he could try again, Fire Bullets, which were small balls of compressed flame, shot out of Lydia's staff one after another. Marcus dodged the first three of them, but the fourth one grazed his shoulder. Giving up on dodging, he lunged straight at her, and the fifth one hit him in the side.
+
+There was a smell of burned cloth and skin. Marcus stumbled, and his speed was gone.
+
+"I forfeit," he said, holding his side.
+
+The healers ran up to him and treated the burn with a cooling salve and a spell. They had clearly done this many times before. Within a few minutes, he was back on his feet.
+
+---
+
+In the second round, Valen had to fight Marcus.
+
+Although the burn was healed by now, Marcus was still moving rather stiffly. *So a spell can close a wound, but the body still remembers it,* thought Valen. *I should not get burned, then.*
 
 "Begin!"
 
-Valen fired. Dan raised his shield. The barrier absorbed each air bullet effortlessly while he walked forward, closing distance behind impenetrable defense.
+Valen raised his hand and opened fire. Without trying anything clever, he just kept his distance and fired one Air Bullet after another in a steady rhythm.
 
-This is hopeless, Valen admitted with surprising calm. Could fire for an hour and not breach that barrier. Meanwhile he gets closer every second.
+Marcus dodged the first few of them so quickly that Valen could hardly follow him. However, the circle was only so large, and dodging was tiring. Valen kept him running and never gave him enough time to come close or to catch his breath.
 
-When Dan entered striking range, sword raised, Valen stepped back and raised his hands.
+The seventh bullet clipped his shoulder, and the eighth one hit his thigh. By the fifteenth, Marcus had been hit in five places and was breathing hard.
 
-"I yield."
+"I yield," he said, giving Valen a small bow before he walked back to the healers.
 
-No point taking an actual hit for pride's sake. This wasn't life or death, just a competition. Better to concede gracefully than get injured pointlessly.
+*That's strange,* thought Valen. *He did not use his foresight at all. Why not?*
 
-The crowd seemed less impressed by his pragmatic retreat, but Valen found he didn't particularly care what they thought. They weren't the ones who'd have been on the receiving end of that sword.
+"According to the novel, it costs him a lot of life essence," said Iris. "He most likely saves it for when his life is in danger. He would not waste it on a competition with healers standing by."
 
-Round Four: Valen versus Lydia.
+*That makes sense. I am glad he didn't think I was worth it.*
 
-Lydia activated her barrier immediately, the same adaptive defense that had stopped Marcus's daggers.
+In the third round, it was Dan's turn. He walked into the circle with a confident smile and tapped his shield with his sword.
 
-Different from Dan's shield, Valen observed. This one's powered by her own mana. Finite resource.
-
-He began firing, watching the barrier absorb each impact.
-
-Lydia responded with Fire Bullets, trying to force him into evasion.
-
-But her fire bullets came individually, each one requiring concentration to conjure and aim. Between attacks were gaps. Plenty of time to sidestep and continue firing.
-
-Continuous fire versus intermittent fire, Valen noted clinically. Attrition favors the continuous source.
-
-The barrier shattered on the twenty-first air bullet, dissipating into blue motes. Lydia started casting another but the next air bullet struck her shoulder before it could form.
-
-"I yield!"
-
-Round Five: Valen versus Celeste.
-
-She entered with visible determination, clearly hoping to redeem her earlier loss. Her longsword caught the light as she took her stance.
+Valen had been thinking about that shield since the first round. As an enchanted artifact ran on its own Core Crystal, blocking cost Dan no mana at all. He could stand there and block until dinner.
 
 "Begin!"
 
-Celeste activated enhanced perception immediately. The world probably seemed to slow around her: each individual air bullet visible, trajectory calculable.
+Valen fired anyway, just to be sure. The bullets burst on the barrier one after another, while Dan simply kept walking towards him.
 
-She can see them coming, Valen observed. But seeing and avoiding are different problems.
+*This is hopeless,* Valen admitted, surprised by how calm he was about it. *I could fire at it for an hour. Unfortunately, he will be here in about four seconds.*
 
-She dodged the first five with grace that looked choreographed. The sixth through tenth required increasingly desperate movements as her positioning options narrowed.
-
-The eleventh caught her arm, a glancing hit that disrupted her balance.
-
-After that it cascaded. Each hit made dodging the next one harder. Her enhanced perception showed her exactly what was about to hit her but couldn't make her body fast enough to avoid everything.
-
-"I yield!"
-
-Enhanced perception without unlimited stamina, Valen noted. Knowing what's coming doesn't matter if you can't respond indefinitely.
-
-The final match: Dan versus Marcus.
-
-Stakes were clear. If Marcus won, Roland would face the entrance exam. If Marcus lost, he would.
-
-The crowd noise increased as both entered. Dan radiated confidence: shield and sword ready, every advantage on his side. Marcus looked focused and calm, expression of someone who'd survived far worse than competition matches.
-
-This is where the novel's timeline becomes real, Valen realized. Marcus losing here, taking the entrance exam, meeting the protagonist there.
-
-"Final bout: Dan versus Marcus! Begin!"
-
-Dan started with words rather than weapons. "Should have stayed lost in those ruins, wild boy. At least there you wouldn't embarrass the family in front of everyone."
-
-Marcus didn't respond verbally. Just activated his enhanced agility and closed distance explosively.
-
-Dan's barrier flared to life. His dual-enhancement activated. Strength and speed together, backed by impenetrable defense.
-
-Every advantage, Valen observed dispassionately. Better equipment, better ability, home crowd. This should be quick.
-
-Marcus's daggers tested the barrier from multiple angles: precise, calculated strikes looking for any weakness. Each one deflected harmlessly. When he tried circling, Dan matched his movement, keeping the barrier between them.
-
-"Is this really all you learned out there?" Dan taunted. "I expected more from someone who supposedly survived monsters."
-
-Trying to provoke emotional mistakes. Valen noted. Classic. 
-
-But Marcus stayed focused. His attacks remained precise rather than wild, testing response times and coverage patterns.
-
-Then Dan shifted from pure defense to mixing in sword strikes. Forcing Marcus to dodge while dealing with the barrier preventing counterattacks.
-
-Unsustainable resource drain, Valen thought. Marcus burns stamina at triple Dan's rate.
-
-Nothing changed. Marcus fought with impressive skill, but his enhanced agility began failing as exhaustion set in. Dodges became slower, strikes less precise.
-
-Dan's overhead swing forced Marcus into a desperate backward leap. He landed poorly, balance compromised.
-
-Dan's shield slammed forward, magical barrier striking Marcus's chest and driving him to the ground.
-
-"Yield," Dan commanded, standing over him with sword raised.
-
-Marcus hesitated, pride warring with pragmatism, then chose wisely.
+When Dan raised his sword, Valen stepped back and raised both his hands.
 
 "I yield."
 
-The crowd erupted. Valen watched Marcus accept a healer's help standing, expression carefully neutral despite obvious disappointment.
+"You are not even going to try?" asked Dan, who was still holding the sword over his head.
 
-And that's how it happens, Valen thought. Marcus loses. Takes the exam. Meets the protagonist. The novel's timeline proceeds exactly as written.
+"I did try. It is a very good shield," said Valen politely.
 
-Grand Warrior Theodore announced the final results:
+Dan, who did not seem to know what to do with that, lowered his sword. The crowd was not impressed either. But they were not the ones who would have been hit, so Valen was hardly worried about it.
 
-"Dan: five victories. Valentine: four victories. Lydia: three victories. Celeste: two victories.  Roland: one victory. Marcus: zero victories."
+In the fourth round, he faced Lydia. She put up her barrier immediately, the same one that had stopped Marcus.
 
-The pronouncement hung in the air.
+*This one is different from Dan's shield,* thought Valen. *She is powering it with her own mana, so it has to run out at some point.*
 
-"Therefore, Marcus will undergo the Academy's standard entrance examination. The remaining five have earned direct admission through family recommendation."
+As he began to fire, Lydia answered with her Fire Bullets. But she could only make them one at a time and had to concentrate on each of them. That left Valen, whose own fire had no gaps at all, plenty of time to step aside and continue.
 
-Valen watched the reactions. Dan basking in victory. Celeste disappointed but resigned. Roland relieved he wasn't last. Lydia sympathetic toward Marcus. Marcus himself showing nothing.
+On the twenty-first bullet, the barrier shattered into blue sparks. Lydia started to cast another one, but the next bullet hit her on the shoulder before she could finish.
 
-Five days until the Academy term begins, Valen thought.
+"I yield!" she said, rubbing her shoulder. "That was well done, Valentine. How do you keep it up for so long?"
+
+"I ask myself the same thing," said Valen.
+
+In the fifth and last round, he had to fight Celeste. She looked very determined, as she wanted to make up for her loss to Dan.
+
+"Begin!"
+
+She used her enhanced perception from the very start. To her, the bullets must have looked slow enough to count, as she dodged the first five of them so gracefully that some people clapped. The next five were harder, since she was running out of places to go. The eleventh one hit her arm and threw her off balance.
+
+After that, every hit made the next one more difficult to dodge. She could see exactly where each bullet was going, but she could not make her body any faster, and Valen was not getting tired.
+
+"I yield!" she finally shouted. "Stop it! I yield!"
+
+"Sorry," said Valen, lowering his finger.
+
+---
+
+The last match was between Dan and Marcus.
+
+Everybody knew what it meant. Marcus had not won a single match, while Roland had won one. If Marcus won now, the two of them would be tied. If he lost, he would have to take the entrance exam.
+
+The noise from the stands grew louder as they walked in. With his shield and his sword ready, Dan was plainly enjoying himself. Marcus was as calm as ever. He looked like somebody who had been through much worse than this, which was probably true.
+
+*This is where the novel really begins,* Valen realized. *Marcus loses here, he takes the exam, and he meets the protagonist there.*
+
+"The final bout, Dan against Marcus! Begin!"
+
+"You should have stayed lost in those ruins, wild boy," said Dan, loud enough for the stands to hear. "At least you would not be embarrassing the family there."
+
+Instead of answering, Marcus rushed forward, and Dan's barrier flared up to meet him.
+
+The daggers struck it from the left, from the right, and then from below. Each strike was precise, as he was looking for a weak spot, but there did not seem to be any. When he tried to get around the shield, Dan turned with him, just as he had done with Celeste.
+
+"Is this really all you learned out there?" said Dan. "I expected more from somebody who fought monsters."
+
+Marcus stayed silent and calm. He just kept looking for a gap.
+
+Before long, Dan began to attack as well. Now Marcus had to dodge the sword, while the barrier still kept him from hitting back. He was using up his strength about three times as fast as Dan was. Slowly, his dodges became later and his strikes became weaker.
+
+Dan swung from above, forcing Marcus to leap back. He landed badly. Before he could find his balance, Dan rushed forward and slammed the shield into his chest, barrier and all. Marcus fell on his back.
+
+"Yield," said Dan, standing over him with his sword raised.
+
+After one look at the sword, Marcus let go of his daggers.
+
+"I yield."
+
+The crowd erupted. Marcus politely thanked the healer who helped him up. He did not let it show, but Valen could tell that he was disappointed. He had wanted to win this one.
+
+*So it went exactly like in the novel,* thought Valen. He had known it all along, but he still felt sorry for him.
+
+Grand Warrior Theodore walked into the circle and announced the final results. "Dan has five victories. Valentine has four. Lydia has three, Celeste has two, and Roland has one. Marcus has none."
+
+The crowd became quiet again.
+
+"Therefore, Marcus will take the entrance examination of the Academy. The remaining five will be admitted directly on the recommendation of the family."
+
+Dan was waving at the stands. Roland looked like somebody had lifted a boulder off his chest. Celeste was still in a bad mood, while Lydia was looking at Marcus with sympathy. Marcus only nodded.
+
+Valen, meanwhile, was counting the days. There were only five left until the term began at the Academy.

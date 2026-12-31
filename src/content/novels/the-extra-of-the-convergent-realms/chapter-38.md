@@ -5,386 +5,308 @@ chapterTitle: "What Comes After"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The morning mist had not yet lifted when Valen arrived at the practice ground.
+The morning mist was still hanging between the trees when Valen arrived at the practice ground. It lay over the mossy old flagstones in a thin layer. By now, the leaves had changed their color completely, and a few of them were falling on the courtyard, although there was no wind at all.
 
-It clung to the older stones in thin, drifting layers, pooling between roots and settling over the moss-covered flagging. The leaves overhead had completed their turn overnight: full amber and rust now, barely holding on. A few had already let go, drifting down through still air to rest on the stone.
+Amber was already there, warming up in the middle of the courtyard with her saber in her hand. It was not quite the form that they taught at the Academy. She stood lower than she used to, took more time between the movements, and kept her feet further apart than in summer. For weeks, she had only tried to get along with her new muscles. Now she had begun to use them.
 
-Amber was already there.
+Noticing him at the gate, she stopped. Then she saw the staff.
 
-She stood at the centre of the courtyard with her saber drawn, moving through a warm-up form that was not quite the standard Academy sequence. Slower at the transitions. Lower in the stance. The footwork had changed since summer: wider, the weight distributed differently, the enhanced musculature from the mutation no longer something she was compensating for but something she was beginning to use.
+Valen was carrying it in his right hand. It was made of dark ashwood, with a pale focus stone at the top, and the runes along the shaft were still sharp and new.
 
-She noticed him come through the gate and stopped mid-motion.
+"You brought it," said Amber.
 
-Her eyes went to the staff.
+"You picked it."
 
-Valen carried it loosely in his right hand, dark ashwood, fitted with a pale runic focus stone at the crown, the engraving along the shaft still sharp and new. He planted it at his side and met her gaze.
+"I picked it because it suits you," she said, raising her saber again.
 
-"You brought it," she said.
-
-"You selected it."
-
-"I selected it because it suits you." She settled back into her stance.
-
-He took his position across from her, setting his feet at the angle Iris had long ago calculated as optimal for his casting geometry. The staff he held loosely, one hand resting near the lower third.
-
-Amber watched the grip.
-
-Then she came at him.
+Valen walked over and stood across from her. He put his feet exactly where Iris had told him to, as she had calculated the best angle for his spells a long time ago. He held the staff loosely by the lower part. Amber took one look at his grip and attacked.
 
 ---
 
-She opened with a diagonal cut toward his right shoulder: fast, controlled, not her full speed. He recognised the pattern: reading him, not finishing. His barrier snapped up on instinct, translucent and hexagonal, angled to meet the blade.
+She began with a slanting cut at his right shoulder. It was fast, but slower than what she was capable of, so she was only testing him. Valen's barrier appeared in front of the blade.
 
-She redirected rather than pushing through, letting the deflection carry her into a pivot. Her footwork was clean. The second strike came from the opposite angle before the first had fully resolved, and Valen shifted the barrier's geometry mid-form, not a flat plane but curved, a deflection surface that redirected her force sideways rather than absorbed it.
+Instead of pushing through it, Amber let the blade slide off, turned around with it, and struck again from the other side. With no time for a second barrier, Valen bent the first one until it was round instead of flat, and the saber slipped off to the side.
 
-The saber skidded off at an angle she hadn't expected.
+She had obviously not expected that. But she was already finding her balance again.
 
-Her weight was already adjusting.
+*She is faster than last week,* thought Valen. *She has really settled into Rank 2.*
 
-Faster than last week. She has fully settled into Rank 2.
+He pointed his staff at the ground and drew a short line across three of the flagstones. It was only an anchor for a Formation, rather than a whole one. Following that, he used Root Control through the gaps between the stones, and a low ridge of earth rose in front of her feet. Although it was too low to trip her, it would force her to go around it.
 
-He extended the staff toward the flagstones and drew a formation line across three stones in a single motion, not a full construct, just an anchor. Root Control threaded through the gap between them and sent a low ridge of displaced earth toward her feet. Not to trip. To redirect her line.
+Amber did not go around it. She jumped on top of it, used it to leap even higher, and brought her saber down on him with her whole weight behind it. The barrier held. However, Valen felt the blow in his mana channels, as if somebody had pressed all the air out of them.
 
-She stepped over it without breaking stride, pushed off the raised stone instead, and used the added height to drive a downward strike at his guard with her full body weight behind it.
+*I built that against her,* he thought, *and she used it as a stool.*
 
-The barrier held, but he felt the impact through his mana channels: a sharp compression, not painful but definite.
+He pushed back with a wave of force from the focus stone. It was the same principle as his Force Rune, only squeezed into a narrow cone by the staff. It should have thrown her across the courtyard. But Amber strengthened her entire body, went down low and caught it. She slid back two steps, her boots leaving pale scratches in the moss.
 
-She used the terrain I created. Turned my construct into her platform.
+They stood still and looked at each other.
 
-He pushed back with a force pulse through the focus stone, the same principle as the Force Rune, channelled through the staff and compressed into a narrow cone. She absorbed it with full body reinforcement, her stance dropping and widening as the force hit. She skidded back two steps across the flagging rather than being thrown, the heels of her boots leaving pale scrapes across the moss.
+Then the mist began to move. Without any gesture or spell that Valen could see, it flowed towards Amber from all sides and gathered around her sword arm. By the time she stepped forward, it had become a solid brace of water, which added its own weight to her strike.
 
-They looked at each other. In the space between exchanges, neither of them moved.
+This one was much heavier than all the others. Valen's barrier had two layers, and the outer one cracked along the edge. The second layer stopped the rest of it, but he had to take a step back.
 
-Then the water came.
+"That is new, Master!" said Iris in his mind. "She is using her water bloodline in a fight. It is still a little rough, and I do not think she planned it. But the idea is excellent."
 
-It happened quietly. Morning mist pulling inward, a thin sheet drawn from the air itself, coalescing around her saber arm without any visible gesture. It hardened into a brace at the moment she stepped forward, adding mass and momentum to the strike.
+Amber was just as surprised as he was. She glanced at her arm, where the water was already turning back into mist.
 
-Valen's barrier caught the blow.
+Taking the opportunity, Valen pushed his staff into a gap between two flagstones and cast three spells at the same time. Earth, roots and force rose up around her on all sides, like a cage without a roof. He had no real intention of catching her. He was curious about what she would do when she had no more space.
 
-The impact was significantly heavier than anything in the previous exchange. One of the outer plates cracked along its edge before the second layer absorbed the remainder.
+She did not even try to break through it. Her legs lit up with lightning, and she jumped straight up and over the whole thing, with quite some room to spare. She was already attacking when she came down on the other side. This time, there was a thin sheet of water around her other arm as well.
 
-He took a step back.
+The strike came from an angle that he had not thought of at all. Fortunately, Valen managed to put up his barrier again. It held, but only just.
 
-New development, Iris noted in his mind, already running numbers. She is integrating the water bloodline into her combat form. Instinctively, not formally. The control is rough but the application instinct is correct.
+After that, they stood two steps apart and caught their breath. The mist had become thinner while they were fighting, and the sun was coming through the branches. Somewhere behind the courtyard, a bird called once.
 
-Amber herself looked faintly surprised. She glanced at her arm where the brace had been, the mist already dispersing back into the air, leaving nothing behind.
+Amber put her saber back into its sheath. She was not giving up. Valen knew the difference by now. She had simply had enough for one morning.
 
-Valen used the moment.
+"You are getting better with the water," he said. "You should tell your instructor in Warrior Arts about it."
 
-He drove the staff into a crack between flagstones and released three spells simultaneously (earth, root, force), a layered construct that rose around her position like a partial cage. Not to trap. To pressure. To see what she did when the space shrank.
-
-She didn't try to break through.
-
-She went up.
-
-A burst of lightning reinforcement carried her straight into the air, clearing the top of the construct with room to spare. She came down on the other side already in motion: saber leading, footwork adjusted for the landing angle, another thin sheet of water forming along her off-arm as a secondary brace.
-
-The strike hit his reformed barrier at a completely different angle than he had predicted.
-
-He held it. Just.
-
-They stood two paces apart, both slightly more still than before. The mist around them had thinned while they worked, morning light strengthening through the canopy above. Somewhere on the far side of the courtyard, a bird called once and went quiet.
-
-Amber sheathed her saber.
-
-Not concession. He had learned to read the difference. Simply sufficient.
-
-"You have become more comfortable with the water bloodline," he said. "You should tell your Warrior Arts instructor."
-
-"I do not have one yet."
+"I don't have an instructor in Warrior Arts."
 
 "After this afternoon, you will."
 
-She rolled her shoulders and reached for the water flask at her belt. "You modified the barrier geometry."
+Amber rolled her shoulders and reached for the flask on her belt. "You changed your barrier. It was not round before."
 
-"Two nights ago."
+"I did that two nights ago."
 
 "It still cracked."
 
-"Yes." A pause. "You surprised me with the water."
+"Yes," Valen admitted. "You surprised me with the water."
 
-She considered that for a moment, not gloating, just marking it. He appreciated the distinction.
+Amber took a sip and nodded. She did not gloat about it, which he appreciated.
 
 ---
 
-They were cooling down at the courtyard's edge when the gate opened again and all three of them came through.
+They were still cooling down at the edge of the courtyard when the gate opened again. Raylan came in first, with Elara right behind him. Marcus, who came last with his hands in his pockets, seemed to be thinking about something else. All of them were wearing their training clothes.
 
-Raylan first, as usual, then Elara, then Marcus trailing slightly behind with his hands in his pockets and the particular expression he wore when he was already thinking about something else. Training clothes, clearly heading for the same purpose Amber and Valen were finishing.
+"Good morning! You started early," said Elara, looking at Amber's messy braid and the scratches on the ground.
 
-"You started early," Elara said, taking in Amber's slightly dishevelled braid and the pale scrape marks on the flagstones.
+"Good morning. The results come out today," said Amber. "I needed something to do with my hands."
 
-"Results are this afternoon," Amber replied. "I needed something to do with my hands."
+"Same here," said Marcus. Valen suspected that he had already been training for two hours somewhere else before he came here.
 
-"Same," Marcus said. Given what Valen knew of his abilities, he had probably already spent two hours running pattern drills before arriving here.
+Raylan was looking at the staff. "Ashwood," he said. "Is that one of the rewards for Dawn Forest?"
 
-Raylan looked at the staff in Valen's hand with the same quality of attention he brought to most things, not prolonged, but complete. "Ashwood," he said. "Dawn Forest reward selection?"
+"Yes," said Valen.
 
-"Yes."
+"It's good wood. The grain holds the runes well." At that point, Raylan noticed the flagstone where the wave of force had landed. There were fine cracks in it, which only took him a moment to read. "Is that a modified Compression Rune?"
 
-"Good material. The grain structure holds formation-carving well." His gaze moved to the cracked flagstone where the force pulse had landed, reading the spread pattern with the ease of someone who understood what he was looking at. "Modified Compression Rune?"
+"I sent it through the focus stone. The cone is narrower, so it hits harder at a distance."
 
-"Focus-channelled. Narrower cone, higher penetration at range."
+Raylan nodded and left it at that.
 
-Raylan nodded once, adding the data point somewhere internal. He does not miss much. And he does not pretend to.
+*He hardly misses anything,* thought Valen. *And he does not pretend that he does.*
 
-Elara had already crossed to where Amber was stretching and dropped into an easy crouch beside her, resuming their usual manner of conversation as though it had simply been paused.
+Elara had already gone over to Amber, who was stretching her legs, and crouched down beside her. The two of them always talked as if they were in the middle of a conversation.
 
-"How did you pull moisture from the air?" she asked, apparently having watched more of the spar than her timing suggested. "I saw the water brace. You were not carrying a water source."
+"How did you pull the water out of the air?" asked Elara. Apparently, she had been watching for longer than they had thought. "I saw that brace on your arm. You did not have any water with you."
 
-Amber looked at her arm. "I am not entirely sure yet."
+Amber turned her arm over. "I am not entirely sure yet," she admitted.
 
-"Atmospheric Condensation," Elara said, with the focused expression of someone categorising rather than impressed. "There is a technique in the Water Specialisation texts: drawing ambient moisture directly rather than projecting from a stored source. Third-level spells. You did it instinctively."
+"I think it is called Atmospheric Condensation. I read about it in the books on water magic. You take the moisture directly out of the air, so you don't have to bring your own," Elara explained. "But that is a third-level spell! And you did it by instinct."
 
-"It happened mid-exchange. I was not thinking about it."
+"It just happened in the middle of the fight. I was not thinking about it."
 
-"That is usually how bloodline abilities surface properly." Elara glanced at Valen. "Did you know she could do that?"
+"That is how it usually goes with bloodlines." Elara turned to Valen. "Did you know that she could do that?"
 
-"I knew she was developing it. I did not know the specific application."
+"I knew that she was practicing," said Valen. "I did not know that she was going to hit me with it."
 
 "So she surprised you."
 
-Valen smiled.
+Valen only smiled. Amber kept on stretching in silence, but she was clearly very pleased with herself.
 
-Amber did not visibly react, but the set of her jaw shifted fractionally, the particular quality of satisfaction she did not intend to announce.
+Marcus sat down on the low stone wall at the edge of the courtyard. From there, he watched Raylan, who had walked to the middle and begun to warm up.
 
-Marcus settled onto the low stone wall at the courtyard's edge, watching Raylan begin his solo warm-up form with the unhurried attention he gave to things he had already assessed and found acceptable.
+"So, the results," he said to nobody in particular. "Who is going to look at the board first?"
 
-"Results today," Marcus said, to nobody in particular. "Who goes first to the board."
+"Whoever gets there first," said Amber.
 
-"Whoever gets there first," Amber said.
+"Then I will go last. I don't like crowds."
 
-"I will go last. I do not like crowds."
+"You don't like most things, unless they are useful," said Elara.
 
-"You dislike most things that are not useful," Elara told him.
+"I am efficient. That does not mean that I dislike people."
 
-"That is efficiency, not misanthropy."
+"Marcus," said Raylan, without stopping his exercise, "this morning, you explained to me for forty minutes that the mess hall serves breakfast in the wrong order."
 
-"Marcus," Raylan said, from the centre of the courtyard without breaking his form, "you spent forty minutes this morning explaining to me why the mess hall's breakfast sequencing was structurally inefficient."
+"It does."
 
-"It is."
+"You called the cook a criminal."
 
-"That is misanthropy."
+"I said that the porridge should come first," said Marcus with dignity.
 
-Amber made a sound that was almost a laugh, genuinely unguarded, the kind that escaped before she could decide whether to allow it.
+Amber burst out laughing before she could stop herself, and Elara joined in.
 
-This, Valen thought, watching the five of them in the early light. This is what the novel never showed. Not the battles or the politics or the ranked power levels. Just this.
+Leaning on his staff, Valen looked at the four of them in the morning light. The novel had been full of battles and politics, and it had always told him who had reached which rank. But it had never shown him anything like this. They were just five people who had gotten up too early and were making fun of each other.
 
-He found he had no analytical label for what that observation produced in him.
+He could not have said what it was called, but it was a good feeling.
 
 ---
 
-The staff had been her choice.
+The staff had been Amber's idea.
 
-He remembered standing in the Academy's reward distribution hall five days after the Dawn Forest mission had been formally processed: a long room on the tower's third floor, glass-fronted cases lining the walls, a quiet administrator guiding them through options by contribution tier. Their tier was high enough that the choices were genuinely interesting.
+Five days after the Academy had finished the paperwork for the Dawn Forest mission, they had been invited to pick their rewards. The reward hall was a long room on the third floor of the tower, with glass cases along the walls. A quiet administrator showed them which cases they were allowed to choose from, depending on how much they had contributed. As it turned out, they had contributed enough for the interesting ones.
 
-Amber had moved through the cases with the same methodical focus she brought to everything. She had paused at the staff without announcement.
+Amber went from one case to the next and examined everything very carefully, until she stopped in front of the staff.
 
-"This one," she had said, without looking at him.
+"This one," she said without turning around.
 
-"I do not use a staff."
+"I don't use a staff," said Valen.
 
-"You use your hands like casting instruments and your constructs as extensions of yourself. A focus stone extends the precision of everything you already do." She had finally looked at him, brief and level. "You are thinking about what you are now. I am thinking about what you will be."
+"You use your hands like other mages use a staff, and you use your constructs like a part of your body. With a focus stone, you could do all of that much more precisely." Now she looked at him. "You are thinking about what you are today. I am thinking about what you are going to be."
 
-He had accepted it without further argument.
+Valen could not find anything wrong with that, so he took the staff.
 
-He had found the amulet in four minutes: a flat disc of pale stone, formation-carved with a passive detection array that Iris assessed as: corruption detection, early-stage, moderate sensitivity radius, continuous passive activation. A secondary rune on the reverse face held an emergency healing array, active on intent. It would not stop an attack. What it would do was ensure she was never again taken by corruption before either of them knew it was happening.
+After that, he picked something as well, which took him four minutes. It was an amulet, a flat disc of pale stone with fine runes carved into it. Iris had a look at it and told him that it could detect corruption at an early stage and at a moderate distance. It was always active, without the wearer having to do anything. On the back, there was another rune with an emergency healing array, which would start as soon as somebody wanted it to.
 
-He had held it out to her at the case.
+It would not protect anybody from a sword. But if corruption ever came near Amber again, both of them would know about it before it could take hold of her.
 
-She had looked at it. Then at him.
+So he had held it out to her.
 
-"It detects corruption," she had said.
+Amber had looked at the amulet, and then at him. "It detects corruption," she said.
 
 "Yes."
 
-She had taken it and put it on without asking him to explain further.
+Without any further questions, she took it out of his hand and put it on right there in the reward hall.
 
-She was wearing it now, just visible at her collar as she and Elara talked. The pale stone caught the morning light.
-
----
-
-They went to the results board together.
-
-The board had drawn most of the cohort. Students clustered in overlapping groups, some very still, some already moving away with expressions that answered the question before anyone could ask it. Valen read the posted list in the time it took to scan three lines.
-
-His name was at the top.
-
-He stepped back without expression and waited.
-
-Raylan found his own name and stood quietly for a moment. Second place, by a margin he had almost certainly calculated before the results were ever posted. He turned from the board with the composure of someone who had prepared their reaction in advance.
-
-His eyes found Valen's across the crowd.
-
-The look lasted perhaps two seconds. Not hostile. Not congratulatory. The particular acknowledgment of two people who had each noticed something about the other that neither intended to name aloud yet.
-
-Valen held the look until Raylan moved on.
-
-He knows it was deliberate, Iris said.
-
-Yes, Valen agreed. He would.
-
-Amber was third. She stood at the board for slightly longer, reading the margin between herself and second with the careful attention of someone taking an accurate measurement. Then she turned away with the expression of someone who had met their own standard precisely, neither more nor less than what she had calculated was possible given everything the past months had contained.
-
-"Four points," she said when she reached him.
-
-"Three disciplines studied formally, four months of field work instead of dedicated exam preparation," Valen replied. "Third place is not a consolation result."
-
-"I know that," she said, mildly.
-
-Elara had placed sixteenth, which she received with genuine equanimity and a small note in her book. Marcus had placed twelfth.
-
-"Twelfth," Amber said to him.
-
-"I passed," Marcus replied.
-
-"You could have placed higher."
-
-"I passed the threshold required to access the campus network and choose a department. Every point above that threshold is effort that did not go toward something else."
-
-Amber stared at him for a moment. "That is genuinely the most efficient thing I have ever heard. I despise it."
-
-Marcus appeared faintly gratified.
+She was wearing it now as well. While she was talking to Elara, Valen could see the pale stone at her collar, with the morning sun shining on it.
 
 ---
 
-The department registration desk opened at midday.
+Later that morning, all five of them walked to the results board together.
 
-They processed their selections in loose sequence, drifting through the queue in a way that was not quite together but not quite separate either. The same ink-stained administrator handled each form with increasing evidence of a difficult morning.
+Almost all the new students were there, and one hardly had to ask how it had gone for them. Some were standing very still, while others were already walking away with a face that said everything.
 
-Valen's three-department submission had landed first, and the stamp had come down with the particular force of a man registering a personal grievance.
+Valen did not have to read much of the list. His name was in the first line. He stepped back and waited for the others.
 
-"Three departments," the administrator had said, in the tone of someone confirming an unfortunate diagnosis.
+Raylan was second. He read the board without any surprise. He had probably calculated the result days ago, including the distance between them. When he turned around, he looked for Valen in the crowd.
 
-"Potioncraft, Formation Studies, and Artificer," Valen confirmed. "They are the same subject at different scales."
+It lasted for about two seconds. He was not angry, and he was not congratulating him either. It was more like they had both noticed something about each other, and neither of them was going to say it out loud. Valen looked back at him until Raylan walked on.
 
-The administrator had not asked him to elaborate. The stamp came down.
+"He knows that you did it on purpose, Master," said Iris.
 
-Amber, watching from beside him, said nothing until they were outside. "He stamped it like it had personally offended him."
+*Yes,* thought Valen. *Of course he does.*
 
-"Is that why you chose three? To burden the administration?"
+Amber was third. She stayed at the board longer than the others, as she wanted to know exactly how many points were missing. When she came back, she seemed neither happy nor disappointed. It had been a difficult summer, and she had reached exactly the place that she had set for herself.
 
-"I chose three because they are the same subject at different scales. Potions are artificer-work with materials. Formations are artificer-work in space. Artificer is both, made permanent and autonomous."
+"Four points," she said.
 
-She considered this. "Explain it to me properly later."
+"You only studied three of the subjects properly. And while everybody else was preparing for the exam, you were out in the field, fighting," said Valen. "Third place is nothing to be sad about."
 
-"When you have time to listen properly."
+"I know that," said Amber mildly.
 
-She went back inside to register her own selection (Combat Magic and Warrior Arts dual path) and emerged with the expression of someone who had been told the workload was significant and had found this motivating rather than discouraging.
+Elara was sixteenth. Perfectly happy with it, she wrote it down in her little book. Marcus was twelfth.
 
-Elara had chosen Healing Magic, Botanical Studies and Warrior Arts, which surprised nobody who had watched her work in the field. Marcus had chosen Combat Magic, Warrior Arts, and Potioncraft.
+"Twelfth," said Amber to him.
 
-Amber looked at Marcus. "Potioncraft."
+"I passed," said Marcus.
 
-"Field medicine," Marcus said. "And other applications."
+"You could have done better than that."
 
-The way he said other applications closed the subject without inviting further questions. Amber accepted this with the expression of someone who had correctly identified the subtext and decided it was plausible.
+"I needed enough points to use the gates and to choose a department, and I have them. Every point after that would have been a waste of time. I had other things to do."
 
-Then Raylan came out.
+Amber stared at him. "That is the most efficient thing I have ever heard," she said. "I hate it."
 
-"Four," Raylan said simply, rejoining them.
-
-"Four departments!" Elara exclaimed.
-
-"Combat Magic, Warrior Arts, Formation Studies, and Necromancy."
-
-The word settled over the group with a particular weight. Nobody spoke immediately.
-
-Necromancy, Valen thought. The ghost. The lich beneath Dawn Forest. His goal of curing corruption, which sits at the boundary between life and death. He had not been surprised by the choice, exactly. More by how cleanly it fit, looking back.
-
-"The administrator," Marcus said, after a moment, "is going to need to lie down after this."
-
-From inside the tower, faintly, a stamp came down. Then a second time, as though once had not been sufficient.
-
-Amber pressed her lips together. Elara looked at the middle distance with the careful expression of someone choosing not to laugh.
-
-They stood outside the tower in the weak autumn sunlight: five students who had just formally committed to different paths through the same world. The afternoon light had gone golden and sideways.
-
-"Southwest," Raylan said. Not a question.
-
-"Stormhold Campus," Valen confirmed. "After the term break."
-
-Something moved behind Raylan's expression. He was quiet for a moment in a way that had weight to it.
-
-Stormhold was his home region. Whatever his unfinished business was, whatever the ghost's last wishes had required of him in Dawn Forest, the Southwest territory was where his story had started. Valen did not know what Raylan had resolved there or what remained unresolved. He had not asked.
-
-Our paths will cross again, he thought. And past Stormhold, I have no map for any of it.
-
-"Safe travels to us," Elara said, with the directness she brought to most things.
-
-"Same," Marcus said, looking at Valen specifically. The word carried more weight than it contained.
-
-Valen accepted it with a nod.
+Marcus looked rather flattered.
 
 ---
 
-Four days later, the five of them stood at the gate hub beneath the administrative tower.
+The registration desk for the departments opened at noon.
 
-The underground chamber was larger than Rock's passing description had suggested: a vaulted space of old stone, lit by mana lamps in steady blue-white, five gate arches arranged at even intervals around the circular floor. Each arch breathed in its own slow rhythm, runic sequences pulsing in steady cycles, the air carrying the faint metallic taste that gathered wherever large formations ran continuously.
+There was a long line in front of it, so they went in one after another, whenever there was a gap. The same administrator was sitting there for all of them. He had ink on his fingers and on one of his cheeks, and he was obviously having a bad day.
 
-Most of the students moving through were heading north or east. The southwest gate had a shorter queue.
+Valen was the first of them. He put his form on the desk, and the administrator read it. Then he read it again.
 
-Amber stood beside him, pack across one shoulder, saber at her hip, hair braided back for travel. The amulet sat at her collar, pale against her travel clothes. She looked at the gate with the expression she wore when preparing for something, not fear, just the particular quality of attention she gave to unfamiliar ground.
+"Three departments," he said, like a healer who has bad news for the family.
 
-"Have you used one before?" Valen asked.
+"Yes, please. Potioncraft, Formation Studies and Artificer," said Valen politely. "They are really the same subject, only at different sizes."
 
-"Yes. My mother travelled extensively for her work. I went with her often."
+The administrator did not ask him what he meant by that. He took his stamp and brought it down on the paper so hard that the inkwell jumped.
 
-"And the sensation?"
+Amber, who had been standing next to him the whole time, waited until they were outside.
 
-She considered. "Like stepping through a held breath. Over before you notice it."
+"He stamped it like you had insulted his mother," she said. "Is that why you chose three? To give him more work?"
 
-The queue moved. The gate administrator checked their tokens and delivered the transit instructions in the flat tone of someone who had said them several hundred times: step through together, do not pause mid-threshold, mana core at neutral baseline.
+"No, I meant what I said. A potion is artificer's work, only with ingredients. A Formation is artificer's work, only spread out over a room or a field. And an artificer puts both of them into one thing, so that it lasts and works by itself."
 
-Valen looked at the arch ahead of him.
+Amber thought about it. "You will have to explain that to me properly sometime."
 
-Through the aperture was not quite darkness, more like the absence of here. The held moment between one location and another. Beyond it: Stormhold. Duke Ashford's territory.
+"I will, when you have time to listen properly."
 
-Everything past this point is unknown, Iris said.
+She made a face at him and went back inside to register as well. She had chosen Combat Magic and Warrior Arts. When she came out again, she told him that the administrator had warned her about the enormous amount of work. She seemed to be looking forward to it.
 
-Yes, Valen agreed. Finally.
+Elara had chosen Healing Magic, Botanical Studies and Warrior Arts. It was hardly a surprise, as all of them had seen her work in the forest. Marcus had chosen Combat Magic, Warrior Arts and Potioncraft.
 
-"Ready?" Amber said.
+"Potioncraft?" Amber asked him.
 
-"Yes."
+"It's for field medicine," said Marcus. "And for other things."
 
-They stepped through together.
+He did not explain what the other things were. After a look at him, Amber seemed to decide that she did not want to know.
 
-The world folded once and opened differently.
+Raylan was the last one to come out.
 
-New stone underfoot: rougher, darker. New air, immediately and unmistakably unlike anything the HQ campus had offered: thick, warm despite the season, carrying the green weight of living things growing in great quantities without pause. The smell reached him first: wet earth and bark and something flowering that he could not immediately name, undercut by the mineral sharpness of stone that had been rained on continuously for centuries.
+"Four," he said.
 
-Then the sound.
+"Four departments!" exclaimed Elara.
 
-The forest around was not quiet. It breathed: insects in layered frequencies, the distant call of something large and unhurried moving through canopy, water running somewhere below the path. 
+"Combat Magic, Warrior Arts, Formation Studies and Necromancy."
 
-Alive, Iris noted, already cataloguing as her constructs spread around.
+At the last word, everybody fell silent.
 
-Above the treeline, the sky was heavy.
+*Necromancy,* thought Valen. But he was not really surprised. There was the ghost that Raylan carried around with him, and there was the lich under Dawn Forest. Besides, he had come to the Academy to find a cure for corrupted people, who were somewhere between life and death. It all fit together rather well.
 
-The clouds sat low and vast, a single unbroken mass the colour of old pewter moving in from the west with a deliberateness that was almost architectural. The air between the canopy and the cloud base had the particular stillness of something being compressed. Every sound carried further than it should. The hairs along his forearms rose, not from cold but from the faint, continuous charge threading through the atmosphere.
+"I think that administrator will have to lie down after this," said Marcus finally.
 
-Electrical potential building, Iris said. A significant storm system. Perhaps two hours until it breaks.
+From inside the tower, they heard a stamp coming down. A moment later, they heard it a second time, as if once had not been enough for him.
 
-Valen looked at the canopy: enormous trees, the trunks wide enough that three people could not encircle them, their roots rising from the forest floor in great arching buttresses before plunging back into earth. Vines traced every surface. Moss covered what the vines did not.
+Amber pressed her lips together, while Elara was looking very hard at a tree so that she would not start laughing.
 
-He turned to Amber. She was looking up at the clouds.
+By the time everybody was done, it was already late in the afternoon, and the autumn sun had become golden. The five of them had officially chosen their departments now, and each of them was going to follow a different path.
 
-"You have been here before many times, right?" he said.
+"So you are going to the Southwest," said Raylan.
 
-"Not that many." She lowered her gaze to the tree line. "My mother had business in the Ashford territories. I remember the storms."
+"Yes, to the Stormhold Campus," said Valen. "After the term break."
 
-A low thunder moved through the forest.
+Raylan became quiet. He looked like he was about to say something, but then he did not.
 
-Amber glanced at him sideways. "Your family's territory."
+Stormhold was where he had grown up. The ghost had asked him for something in Dawn Forest, and he had some business of his own that he never talked about. Valen did not know what Raylan had left behind in the Southwest, or how much of it was still waiting for him there. He had not asked him about it.
 
-"So I am told."
+*We will meet again, one way or another,* thought Valen. *But I have no map for what comes after Stormhold.*
 
-"It suits you, I think."
+"Then safe travels to all of us," said Elara in her direct way.
 
-Am I that gloomy, Valen thought.
+"Same to you," said Marcus. But he was looking at Valen when he said it, and he sounded a lot more serious than usual.
 
-He picked up his pack, looked for the path, and stepped forward.
+Valen nodded to him.
 
-Behind them, the gate arch breathed its slow rhythm and spewed out the rest of the new students.
+---
 
-A storm was coming.
+Four days later, all five of them stood in front of the gates under the main tower.
+
+Rock's automaton had mentioned them once, but Valen had not expected them to be so big. They were in a round underground hall with a vaulted ceiling of old stone, lit by the steady bluish-white light of mana lamps. Five stone arches stood in a circle, all at the same distance from each other. The runes on them became brighter and darker again in a slow rhythm, and each arch had its own. There was a faint taste of metal in the air, as there always was around a large Formation that never stopped running.
+
+Most of the students were waiting for the gates to the north and the east. The line for the southwest was shorter.
+
+Amber stood next to him with her pack over one shoulder and her saber on her belt. She had braided her hair tightly for the journey, and the amulet was at her collar. Although she was watching the gate very closely, she did not seem afraid of it.
+
+"Have you ever used one of these?" asked Valen.
+
+"Yes. My mother traveled a lot for her work, and I often went with her."
+
+"What does it feel like?"
+
+Amber had to think first. "It's like holding your breath for one step. It's over before you notice it."
+
+The line moved forward. The administrator at the gate looked at their tokens and recited the instructions, like somebody who had already said them several hundred times. "Step through together. Do not stop in the middle. Keep your mana core calm. Next, please."
+
+Valen looked at the arch. It was not really dark inside. It was more as if there was simply nothing there, neither this place nor the other one. On the other side was Stormhold, the territory of Duke Ashford. It was the land of his own family, and he had never seen it.
+
+"From here on, everything is unknown, Master," said Iris.
+
+*Yes,* thought Valen. *Finally.*
+
+"Ready?" asked Amber.
+
+"Ready," said Valen.
+
+They stepped through together. The world folded up once, and then it opened again somewhere else.

@@ -5,284 +5,220 @@ chapterTitle: "Necromancer's Gift"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-After the competition ended, there was a grand feast. The spectators busied themselves with the food: roasted meats, glazed vegetables, sweet pastries that filled the air with cinnamon and honey. The atmosphere shifted from competitive tension to celebratory relief.
+After the competition, there was a grand feast. The servants brought out roasted meat, glazed vegetables and sweet pastries that smelled of cinnamon and honey. Having shouted all day, the spectators were very hungry, and soon everybody was too busy eating to talk about the duels.
 
-However, in one corner away from the festivities, Grand Warrior Theodore gathered the six competitors.
+Meanwhile, in a quiet corner away from the tables, Grand Warrior Theodore gathered the six competitors.
 
-His weathered face carried the same intensity it had during the matches, though something softer lurked beneath: pride, perhaps, or satisfaction at a job completed. "My teaching ends here. You have all grown well. Now, it is time to face the bigger world outside."
+"My teaching ends here," he said. His face was as stern as ever, but his voice was softer than usual. "You have all grown well. Now it is time for you to face the bigger world outside."
 
-"Thank you, Grand Warrior," everybody said in unison, bowing respectfully.
+"Thank you, Grand Warrior," they said together and bowed.
 
-Theodore produced a leather pouch from his belt. "I will give you a few gifts. Do not have high expectations. I am giving these from my own pocket, not the Duke's treasury."
+Theodore took a leather pouch from his belt. "I have a few gifts for you. Do not expect too much. I am paying for these from my own pocket, and not from the duke's treasury."
 
-He reached into the pouch and withdrew six crystals that caught the afternoon light with chaotic, swirling colors. "Each of you will receive a Chaos Crystal. It is a must-have if you are leaving the city perimeter. As for the reason, you will learn about that in the Academy."
+From the pouch, he took out six crystals. Different colors swirled around inside them, none of which stayed the same for long. "First, each of you will receive a Chaos Crystal. You must have one if you are leaving the city. You will learn the reason at the Academy."
 
-Valen accepted his crystal, noting its weight and the way the colors seemed to move independently of the light. Like trapped storms, he thought. The novel mentioned these but never described the actual appearance.
+Valen took his crystal and held it up to the light. The colors moved by themselves, like a small storm trapped in glass. *The novel mentioned these,* he thought, *but it never said what they looked like.*
 
 "Now then. Marcus, come forward."
 
 "Yes, Grand Warrior."
 
-Theodore's expression softened slightly, the closest thing to sympathy Valen had seen from him. "Although you couldn't defeat your siblings, you are strong in your own way." He pulled a dagger from his pouch. Except the pouch was barely large enough to hold coins, yet a full-sized weapon emerged as if the leather container had no actual dimensions. "Here, have this dagger made from the bones of a Woodland Dragon. It has been enchanted with the Lesser Life Absorption spell. Every strike you make will absorb life essence from your enemies, healing your wounds as you fight."
+"You could not defeat your cousins today, but you are strong in your own way," said Theodore. Reaching into the pouch again, which was barely large enough for a handful of coins, he pulled out a full-sized dagger. "Take this. It is made from the bone of a Woodland Dragon, and it is enchanted with Lesser Life Absorption. Every time you strike an enemy, it will absorb some of his life essence and heal your own wounds."
 
-Is that... Valen's attention locked onto the pouch with barely concealed fascination. A legendary spatial pouch? The novel mentioned them costing as much as an arm and a limb. He's just... casually using one.
+*Is that a spatial pouch?* Valen could not take his eyes off it. *In the novel, they cost an arm and a leg. And he keeps it on his belt like a coin purse!*
 
-"Thank you, Grand Warrior. I will remember your teachings."
+"Thank you, Grand Warrior. I will remember your teachings," said Marcus, taking the dagger with both hands.
 
-"Good." Theodore turned his attention. "Roland. You are not good with that sword. Stop forcing it. You should follow your heart and practice hand-to-hand combat. Your build and temperament favor close quarters brutality, not finesse." 
+"Good. Roland, you are not good with that sword, so stop forcing it," said Theodore. "Practice hand-to-hand combat instead. It is what you really want to do, and you have the build for it." He gave him a pair of gauntlets with a blue-silver sheen. "These are forged from Dragon Steel and enchanted with the Shock spell. Whoever you hit will freeze for a moment, which is just long enough to hit him again."
 
-He produced gauntlets that gleamed with a blue-silver sheen. "Here, take these. Forged from Dragon Steel and enchanted with the Shock spell. Your opponents will freeze momentarily as you hit them, just long enough for your follow-up strike."
+Roland was visibly relieved. Apparently, he had been waiting for years for somebody to tell him to put down the sword. "Thank you, Grand Warrior! I will remember your teachings."
 
-Roland accepted them with visible relief, as if he'd been waiting for permission to abandon the sword. "Thank you, Grand Warrior. I will remember your teachings."
+"Celeste. Your technique is excellent, but you do not last long enough under pressure." Theodore took out a vial with a thick red liquid. "You will grow stronger by yourself as you climb the ranks. But for now, drink this. It will strengthen your bones and muscles."
 
-"Celeste. You need to work on durability and recovery. Your technique is excellent, but you fold under sustained pressure." He produced a vial containing thick red liquid. "Although your strength will naturally increase as you climb the ranks, for now, drink this potion. It will strengthen your bones and muscles, giving you the foundation to withstand longer battles."
+"Thank you, Grand Warrior. I will remember your teachings," said Celeste, who held the vial very carefully.
 
-Celeste accepted the vial carefully, cradling it like something precious. "Thank you, Grand Warrior. I will remember your teachings."
-
-"Lydia, you need greater mana capacity. Your control and technique are sound, but you run dry too quickly." Another vial appeared, this one filled with liquid that shimmered between silver and pale blue. "A Spirit Strengthening potion. As your spirit strengthens, your mana pool will expand proportionally."
+"Lydia, there is nothing wrong with your control. You simply run out of mana too quickly." Her vial was filled with something that shimmered between silver and pale blue. "This is a Spirit Strengthening potion. As your spirit becomes stronger, you will be able to hold more mana."
 
 "Thank you, Grand Warrior. I will remember your teachings."
 
-Theodore's gaze settled on Valen next, and his expression shifted to something approaching curiosity. "Valentine. Ah! Were you using a Soul Crystal during the matches?"
+When it was Valen's turn, Theodore seemed rather curious. "Valentine. Were you using a Soul Crystal during the matches?"
 
-Valen felt the others' attention snap toward him with sudden intensity.
+All the others turned to him at once.
 
-"Yes, Grand Warrior."
+"Yes, Grand Warrior," said Valen. There was no point in denying it.
 
-"Hmm..." Theodore studied him for a long moment, eyes calculating. "With your Mana Sharing spell along with a Soul Crystal possessing significant mana capacity, achieving that sustained casting becomes theoretically possible." He paused, then added almost thoughtfully, "But I suspect you inherently have a larger mana pool as well. Which means your spirit is stronger than typical for your rank."
+"Hmm." Theodore studied him closely. "If the crystal has enough mana of its own, and you use it together with your Mana Sharing, then it is possible to keep on casting for that long. In theory." He stroked his chin. "But I suspect that you also have a larger mana pool than the others. That would mean your spirit is stronger than usual for your rank."
 
-The observation hung in the air. Valen noticed Dan's expression sour slightly: another advantage he hadn't anticipated from his cousin. Celeste looked thoughtful. Marcus's face remained carefully neutral, but his eyes sharpened with interest.
+*He came up with the explanation all by himself, exactly like Iris said,* thought Valen.
 
-"I do not presume to know what you truly need," Theodore continued. "So why don't you tell me what you want?"
+Dan was not happy to hear it. In contrast, Marcus listened with interest.
 
-The directness caught Valen off-guard. Most authority figures told you what you needed rather than asking. Unusual, he thought. Testing my self-awareness? Or genuinely curious?
+"I will not pretend that I know what you need," Theodore continued. "So tell me yourself. What do you want?"
 
-"I want more Soul Crystals, Grand Warrior."
+Although the question was unexpected, Valen did not have to think about it for long. "I would like more Soul Crystals, Grand Warrior."
 
-Theodore's eyebrows climbed slightly: surprise or approval, difficult to tell. He looked at Valen for several seconds, expression unreadable, then started fishing through his spatial pouch.
+Theodore raised his eyebrows and rummaged in his pouch. "At your level, you can only use Rank 1 Soul Crystals safely. Anything stronger could overwhelm your spirit." He took out a boot, considered it, and put it back. "I do not have many that would suit you. Hmm, let me see. Ah, here. Take these three."
 
-"At your level you can safely use Rank 1 Soul Crystals only. Anything higher risks overwhelming your spirit." He continued rummaging, producing and rejecting various objects too quickly to identify. "I do not have many appropriate ones. Hmm... let us see. Here, take these three."
-
-Three dark crystals appeared in Theodore's palm, each one notably different from the goblin crystal Valen already possessed. These were darker, almost black, with shadows that moved wrong inside them.
-
-Something's off about these, Valen observed, accepting them carefully.
+He dropped three crystals into Valen's hand. Compared to the one he had bought from the guard, they were much darker. In fact, they were almost black, and there was something wrong with the way the shadows moved inside them. But it would have been rude to say so.
 
 "Thank you, Grand Warrior. I will remember your teachings."
 
-"Dan." Theodore turned to his final student. "You have followed the teachings well. Your performance today demonstrated the results of dedicated training and proper resource allocation. However, this is just the beginning. Never stop your growth; the moment you believe you have reached the peak is the moment your decline begins."
+"Dan," said Theodore, turning to the last one. "You have followed my teachings well, and today everybody could see it. But this is only the beginning. The day you believe that you have reached the top is the day you begin to fall." He took out an ornate gold locket on a heavy chain. "This is enchanted with healing magic. It can save your life in an emergency, so use it wisely."
 
-He produced an ornate gold locket on a heavy chain. "Take this. It has been enchanted with healing properties. In dire situations, it can save your life. Use it wisely."
+Dan put it around his neck right away and straightened his back. "Thank you, Grand Warrior. I will remember your teachings."
 
-Dan accepted the locket with visible pride, carefully fastening it around his neck. "Thank you, Grand Warrior. I will remember your teachings."
+Theodore looked at the six of them one last time.
 
-Theodore surveyed them all one final time, his weathered face carrying the expression of someone releasing trained hawks into the wild. "The Academy will test you in ways I could not. You will face opponents from across the Empire, each one carrying their family's hopes and techniques. Some of you will rise. Some will struggle. That is the nature of growth."
+"The Academy will test you in ways that I could not," he said. "You will meet people from all over the Empire, and each of them will carry the hopes of their own family. Some of you will rise and some of you will struggle. That is normal." He cleared his throat. "I am proud of all six of you. Now go and prepare for your journey."
 
-He paused, then added with surprising warmth, "I am proud of all six of you. Now go. Prepare for your journey."
-
----
-
-The day ended with everyone returning to their quarters. Servants began preparing for the upcoming departures, packing supplies and arranging transportation.
-
-Valen didn't linger to socialize. The three Soul Crystals practically burned in his pocket with possibility, and his curiosity had reached unbearable levels.
-
-Need to examine these, he thought, walking quickly toward his family line's mansion. Something about them feels significant.
-
-Inside his bedroom, he locked the door and activated the privacy wards his mother had installed years ago: simple enchantments that muffled sound and discouraged casual intrusion.
-
-He sat on his study desk and withdrew the three crystals, arranging them in a line on his palm. In the lamplight, they looked like drops of solidified shadow.
-
-"Iris, ready to begin the "taming" process?"
-
-"Prepared, Master. Initiating "standard" procedure."
-
-Valen cupped his hands around the first crystal, forming the sealed chamber technique he'd practiced before. Dropping all mental barriers, opening himself completely to whatever consciousness resided within.
-
-The soul channel formed smoothly, that familiar sensation of perfect connection.
-
-And then surprise jolted through him like lightning.
-
-A human soul.
-
-Not a monster. Not a Spirit Beast. A human consciousness, fragmented and diminished but unmistakably human. Roughly fifteen years old, the same age as Valen and his cousins.
-
-The realization sent chills across his skin. Someone our age died for this crystal to form. Someone who was fighting, training, trying to survive.
-
-"Master." Iris's voice cut through his spiraling thoughts, calm and professional. "I can handle it as usual. The consciousness is already heavily fragmented. Proceed?"
-
-Valen forced himself to focus. Already done. The person is already dead. Using the crystal honors their existence rather than wasting it.
-
-"Proceed."
-
-The familiar sensation of Iris's constructs rising to consume the invading consciousness. The human soul fought harder than the goblin had, desperation and fear making it resist with everything remaining.
-
-But fragmented and weakened, it stood no chance against Iris's mechanical efficiency.
-
-When the process completed, Valen sat in silence for several heartbeats, processing what he'd absorbed.
-
-"Master." Iris's voice carried unusual gentleness. "I have analyzed the remaining memories. This crystal came from a necromancer."
-
-Necromancer. The word carried weight: taboo and dark reputation, practitioners hunted across most civilized lands for obvious reasons.
-
-"The core contains only one spell: Bone Hardening. It can be cast on others but not on oneself. Necromancers typically use it on their skeletal minions, reinforcing undead constructs to withstand heavier combat."
-
-Valen examined the knowledge now integrated into his consciousness. The spell was simple but versatile: condensing bone structure, making it denser and more resistant to impact.
-
-Could be useful, he thought. Not just for necromancy. Emergency medical applications? Reinforcing broken bones? Preventing fractures during falls?
-
-"Let us continue with the second one."
-
-The process repeated. Another human soul, another necromancer.
-
-"This one contains Soul Extraction," Iris reported after consuming the consciousness. "After something has died and before the soul dissipates naturally, this spell can capture and extract it. The foundation of all necromantic practice."
-
-The third crystal followed the same pattern.
-
-"Spirit Restoration," Iris announced. "A captured soul alone cannot interact with the physical world. This spell uses mana to restore the spirit body, the intermediary form between pure soul and physical manifestation. Without this, extracted souls remain powerless."
-
-Valen sat in silence, the three crystals arranged before him like pieces of a puzzle.
-
-All three spells form a near complete system, he realized. Soul Extraction to capture. Spirit Body Restoration to give form. Bone Hardening to create physical vessels.
-
-"These are likely the foundation spells of necromancy," Iris confirmed. "With these three alone, someone could theoretically begin building an undead army. Capture souls from battlefields, restore their spirit forms, bind them into skeletal or corpse vessels hardened for combat."
-
-"Which means," Valen said slowly, "Theodore definitely didn't mean to give me these."
-
-The timing was too convenient. The Grand Warrior fishing through his spatial pouch, assuming he'd grabbed appropriate Rank 1 crystals without checking thoroughly.
-
-He probably has hundreds of items in that pouch, Valen thought. Easy to grab the wrong ones when you're distributing gifts to six people in succession.
+They stood there in silence, as none of them had ever heard him say that before.
 
 ---
 
-Meanwhile, somewhere outside the capital on a moonlit road, Grand Warrior Theodore rode his horse at an easy pace. His two squad members flanked him, veterans who'd served under him for decades.
+By nightfall, everybody had gone back to their own quarters. The servants were already busy packing for the journey.
 
-Theodore reached into his spatial pouch for dried meat, rummaging through the dimensional space with practiced ease.
+Valen had left the feast early. After eating two of the pastries, he had excused himself and walked back to his family's mansion as fast as he could without running. With three Soul Crystals in his pocket, he could not wait any longer.
 
-His hand closed around something unexpected. He withdrew three Rank 1 Soul Crystals, ordinary ones taken from common Spirit Beasts during a recent hunting expedition.
+He locked the door of his bedroom and activated the privacy wards. These simple enchantments had been installed by his mother years ago, so that nobody could hear what went on inside. Sitting down at his desk, he put the three crystals in a row, where they looked like drops of solid shadow in the lamplight.
 
-He stared at them for several seconds, consciousness slowly connecting implications.
+"Iris, are you ready to 'tame' them?"
 
-These should have gone to Valentine.
+"I am ready, Master. I will follow the 'standard' procedure," said Iris, drawing the quotation marks in the air with her tiny fingers.
 
-He rummaged again with growing urgency, checking the pouch's contents more carefully.
+Valen cupped his hands around the first crystal and lowered all his mental barriers, just like the last time. The soul channel formed smoothly.
 
-Which means the necromancer crystals...
+Then he flinched, because the soul on the other side was human.
 
-"Oh no." The words emerged quietly, but his expression shifted to genuine concern. "Did I give him the necromancer Soul Crystals?"
+It was not a monster or a Spirit Beast. Although most of it was already gone, there was no mistaking it. It had been a boy of about fifteen, the same age as Valen and his cousins.
 
-"Something wrong, Captain?" one of his squad members asked, noting the change in demeanor.
+Valen felt cold. *Somebody our age had to die for this crystal.*
 
-Theodore looked back toward the capital, now several hours behind them. The distance was substantial; returning would mean losing most of a day's travel, disrupting their mission timeline.
+"Master," said Iris gently. "The soul is already badly fragmented. I can handle it as usual. Should I proceed?"
 
-He sat in silence for a long moment, weighing options.
+Valen thought about it. The boy was dead, and nothing he did tonight could change that. Putting the crystal away in a drawer would not help anybody either.
 
-The boy is intelligent, Theodore reasoned. He'll understand the danger of using necromantic spells carelessly.
+"Proceed," he said quietly.
 
-"Sigh... We have already moved quite a distance. I will make it up to him the next time I meet him." He glanced back one final time, expression mixing regret with pragmatic acceptance. "I hope he understands the dangers."
+The octopuses rose from the floor of his mind once more. The human soul, which was desperate and very afraid, resisted much harder than the goblin had. But there was too little of it left. After a while, it was over.
 
-His squad members exchanged glances but said nothing, recognizing the captain's rare moment of uncertainty.
+Valen sat in silence for some time.
+
+"Master, I have analyzed the memories that remained," said Iris at last. "This crystal came from a necromancer."
+
+"A necromancer?"
+
+It was not a word one said out loud. Necromancy was taboo, and most civilized countries hunted down its practitioners.
+
+"There is only one spell in the core, which is called Bone Hardening," said Iris. "It can be cast on others, but not on oneself. Necromancers use it on their skeletons, so that they do not break as easily in a fight."
+
+Valen went through the knowledge that was now in his head. The spell was quite simple, as it only made bones denser and harder to break. *It could be useful for other things as well,* he thought. *Maybe it can hold a broken bone together until a healer arrives.*
+
+"Let's continue with the second one," he said.
+
+It was another human soul, and another necromancer.
+
+"This one contains Soul Extraction," Iris reported. "When something dies, its soul stays in the body for a short time before it disperses. With this spell, you can take it out and keep it. All necromancy begins with this."
+
+The third crystal was no different.
+
+"And this is Spirit Restoration. A soul by itself cannot do anything in the physical world, as it needs a spirit body around it. This spell uses mana to rebuild that spirit body."
+
+Valen looked at the three crystals on the desk. *One takes the soul, one gives it a spirit body, and one makes the skeleton stronger. It is almost a complete set.*
+
+"These are most likely the foundation spells of necromancy," said Iris. "With only these three, a person could begin to build an undead army."
+
+"Which means," said Valen slowly, "that Theodore definitely did not mean to give me these."
+
+He remembered how the Grand Warrior had been digging around in that pouch. Since there were probably hundreds of things in it, including at least one boot, it would be easy to take out the wrong crystals.
 
 ---
 
-Back in Valen's room, Valen's expression brightened as realization struck.
+Meanwhile, on a moonlit road several hours away from the capital, Grand Warrior Theodore was riding at an easy pace with two members of his squad, veterans who had served under him for decades.
 
-"Iris, can we use the Soul Extraction spell on one of the other Soul Crystals?"
+Feeling hungry, he reached into his spatial pouch for some dried meat. Instead, he pulled out three Rank 1 Soul Crystals. They were perfectly ordinary ones, taken from some common Spirit Beasts during a recent hunt.
 
-"Hmm..." Iris's voice carried thoughtful consideration. "That should be theoretically possible. The Soul Crystals are all linked to you via the soul channel, which means they share a common connection point. The soul within each crystal has inherent restrictions preventing it from leaving, embedded in the crystal's structure itself."
+Theodore stared at them for several seconds.
 
-She paused, processing implications. "But since you control the soul channel, you can force a soul out against those restrictions. The crystal body will fight the extraction, but your authority over the channel should override it."
+*These should have gone to Valentine.*
 
-"Great." Valen felt excitement building. "If that works, you can exist freely outside the Soul Crystals."
+He searched the pouch, slowly at first, and then not so slowly.
 
-"Woah!" Iris's chibi avatar practically vibrated with enthusiasm. "That would be amazing, Master!"
+"Oh no," he said. "Did I give him the necromancer Soul Crystals?"
 
-"Let us try. We should cast on the one containing the Bone Hardening spell."
+"Is something wrong, Captain?" asked one of his men.
 
-"Understood. Initiating extraction."
+Theodore looked back towards the capital. Returning now would cost them most of a day, and they were already expected elsewhere.
 
-Since all three necromancer Soul Crystals were linked to Valen via the soul channel, he could activate the Mana Sharing spell freely between them. Endless mana supply flowing through perfect connections.
+*The boy is intelligent,* he told himself. *He will understand that he cannot use spells like that carelessly.*
 
-Vast amounts of mana poured into the Soul Extraction spell, directed at the Bone Hardening crystal.
+"No, let us go on. We have already come quite far," he said with a sigh. "I will make it up to him the next time I see him. I just hope he understands the dangers."
+
+His men exchanged a look, but they knew better than to ask. Theodore ate his dried meat without enjoying it.
+
+---
+
+In his bedroom, Valen suddenly sat up straight.
+
+"Iris, can we use Soul Extraction on one of the other Soul Crystals?"
+
+"Hmm," said Iris, tapping her chin. "In theory, it should be possible. All your crystals are linked to you through the soul channels. The crystal does not let the soul inside it leave. But as the channel belongs to you, you may be able to pull it out anyway."
+
+"Great. If it works, you could move around outside the crystal."
+
+"Woah!" Iris was bouncing up and down in the air. "I could go outside? That would be amazing, Master!"
+
+"Let's try it, then. We can use the one with Bone Hardening, as we probably need it the least."
+
+"Understood. I will begin the extraction."
+
+Since all the crystals were connected to Valen, he could use Mana Link with every one of them, so there was no shortage of mana. They poured a vast amount of it into Soul Extraction and aimed it at the Bone Hardening crystal.
 
 Nothing happened.
 
-The soul remained locked inside, held by restrictions embedded deeper than simple magical bindings.
+"Let me see," said Iris, putting on her tiny glasses. "It is not a spell that holds the soul in place. It is the crystal itself. We would have to destroy it to get the soul out. But that is extremely risky, Master. If it fails, we will lose the crystal and everything in it."
 
-"Analyzing." Iris's voice sharpened with focus. "There appears to be a restriction placed by the crystal body itself: a fundamental property of Soul Crystal formation. The soul is trapped not by magic but by the crystal's physical structure."
+Valen looked at the small black crystal, which was probably worth more than everything else in the room. But then he looked at Iris, who had spent fifteen years inside somebody else's head.
 
-She paused, then added, "We will have to destroy the crystal to force the soul out. This is extremely risky. If the process fails, we will lose the Soul Crystal entirely."
+He closed his fist around it and squeezed until he felt the first crack.
 
-Valen looked down at the Bone Hardening crystal, weighing the risk against potential reward.
+"Master!" said Iris in surprise. "You are..."
 
-I'm willing to take that risk if it means Iris can exist freely.
+The crystal broke into pieces. The sharp edges cut into his palm, and blood ran down his wrist. Among the splinters was a tiny blob of light, so faint that he could barely see it, and it was already fading.
 
-His decision came quickly and without hesitation. He gripped the crystal firmly and squeezed, applying pressure until he felt the first crack spider across its surface.
+"The soul is dispersing!" cried Iris. "We have to keep it together! Please don't let go of Soul Extraction, Master. I will cast Spirit Restoration at the same time!"
 
-"Master..." Iris's voice carried surprise and something that might have been emotion. "You're..."
+They kept at it for hours. The mana flowed without a break, and very slowly, the light stopped fading. Valen's arm ached from holding the same position, and his eyes were burning as well, because he hardly dared to blink.
 
-The crystal fractured completely, breaking into jagged pieces that cut into his palm. Blood welled up, mixing with the crystal fragments.
-
-And something emerged: a tiny blob of ethereal light, barely visible, already beginning to dissipate.
-
-"The soul is dissipating!" Iris's alarm cut through. "We have to stabilize it immediately. We will have to keep pouring mana through the Soul Extraction spell!"
-
-"I am also casting the Spirit Restoration spell."
-
-Hours crawled past. Mana flowed endlessly through the soul channel, feeding the soul that desperately tried to hold the core together.
-
-Valen's arm ached from maintaining the hand position. His eyes burned from refusing to blink, watching the ethereal blob gradually stabilize.
-
-Worth it, he thought as midnight approached. Completely worth it if this succeeds.
+When the clock in the hall struck midnight, the blob was the size of a walnut. *It is growing,* he thought tiredly. *We just have to keep going.*
 
 ---
 
-As morning rays peaked over the horizon, painting his room in shades of gold and amber, the spirit had grown substantially.
+By the time the sun rose, a ghostly orb was floating above the desk. It was about as large as two fists and glowed softly from within, where the soul was hidden.
 
-What had been a tiny blob now resembled a large ghostly orb, roughly the size of both fists together, glowing with soft internal light. The soul had hidden somewhere deep inside, nowhere to be seen with normal sight.
+"The process is complete, Master," said Iris, who was trying to sound calm and could not quite manage it.
 
-"The process is completed, Master." Iris's voice carried satisfaction and barely restrained excitement.
+Smiling, Valen finally lowered his arm. He had been using his Breathing Technique all night to stay focused, and to his surprise, his spirit had become slightly stronger. So casting for an entire night was a good exercise, too.
 
-Valen allowed himself a smile. He had been practicing his breathing technique throughout the entire night, using the meditative focus to maintain concentration. Interestingly, he'd even felt some improvement in his own spirit strength.
+Suddenly, the orb changed its shape. It flowed like water, and a moment later, a ghostly cat was sitting on his desk.
 
-Unexpected benefit, he thought. Extended casting as strength training.
+"Master!" said Iris. Her voice came from inside his head and from the cat at the same time. "I can see what the cat sees! I can hear with its ears!" The cat turned around in a circle and looked at its own tail. "Master, I can go out and explore by myself! And I can show you everything I see!"
 
-The large ghostly orb suddenly shifted, form flowing like water, and transformed into a spectral cat.
+Valen had never heard her so happy before. *Even the protagonist does not have anything like this,* he thought. *Well, maybe he gets one later. He is the protagonist, after all.*
 
-"Master!" Iris's voice came simultaneously from his consciousness and from the ghost cat itself. "My terminal in that soul can see and hear what the ghost cat is seeing and hearing!"
+The cat dissolved and turned into an owl with enormous round eyes. "First, we should test how far the link can go," she said and flew out of the open window.
 
-The cat moved with fluid grace, ghostly tail swishing experimentally.
+As she climbed higher and higher into the morning sky, Valen felt the soul channel stretch. It was painless, rather like holding the string of a kite.
 
-"This... Master, Iris can now go and explore herself!" The excitement in her voice was uncharacteristic: genuine emotion breaking through her usual professional demeanor. "I will be able to show you everything I see and experience!"
+"It is about eight hundred meters, Master," Iris reported from above. "If I go any further, the channel will snap, and it would injure both of us."
 
-Valen's smile widened. Finally, he thought. A companion who can move independently and report back. The novel's protagonist never had something like this... Maybe he acquires something later. Valen corrected himself. After all he is the main protagonist.
+"Eight hundred meters should be enough for most situations," said Valen.
 
-Iris quickly transformed again, the cat dissolving and reforming into a ghostly owl with enormous round eyes.
+"Yes! In dangerous places, I can fly ahead and look for you. I can find ambushes and traps, and I can draw maps!" She came down again in wide spirals, which were not really necessary. This time, she ignored the window and flew straight through the wall. Turning into a small mouse, she scurried across the floor.
 
-"First we need to test the limits of the soul link," she announced, already moving toward his open window.
+"Can you touch things?" asked Valen, looking down at her.
 
-She flew out into the dawn air, wings beating silently, and began climbing toward the sky with increasing speed.
+"Let me try!" The mouse ran up the desk and tried to push a small book. Her paws went right through it, and she nearly fell in after them. "No, Master. I am only a spirit, so I cannot move anything. But I can still look and listen."
 
-In his room, Valen felt the soul channel stretch, extending like a taut rope. The sensation was unusual but not painful: awareness of distance and connection simultaneously.
+"You were always good at that," said Valen. "We will keep looking. Maybe there is a spell somewhere that will let you touch things."
 
-"The soul channel can extend up to roughly eight hundred meters," Iris reported after reaching maximum altitude. "Beyond that, the channel begins to strain. If I push further, it will snap like an overstretched rope. The backlash would likely damage both of us."
-
-"Eight hundred meters should be sufficient for most situations."
-
-"Yes!" Iris agreed enthusiastically, diving back down in a spiral pattern that spoke of pure joy. "In dangerous places, I can scout ahead for you. Check for ambushes, identify threats, map terrain, everything!"
-
-She phased through the window without needing to navigate around it (one advantage of spiritual rather than physical form) and transformed again. This time into a small ghostly mouse that scurried across his floor with evident delight.
-
-"We should test further," Valen suggested, watching her experiment with different forms.
-
-"Agreed! We should test whether I can maintain physical interaction or if I'm purely intangible in this form."
-
-The mouse attempted to push a small book across his desk. Her paws passed through it like smoke.
-
-"Purely spiritual, then," Iris concluded. "No direct physical manipulation. But I can still scout, observe, and report. The tactical advantages are substantial."
-
-Valen nodded, already thinking through applications. 
-
-"We will keep looking. Maybe there is a spell out there that can allow you to have physical interaction," he said quietly. 
-
-Iris smiled.
-
-She transformed one final time, into a ghostly butterfly hovering around him, wings opening and closing with delicate precision.
+Iris was quiet for a moment. Then she turned into a butterfly and settled on his injured hand, although neither of them could feel it.

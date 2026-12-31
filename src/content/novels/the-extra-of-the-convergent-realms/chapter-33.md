@@ -5,230 +5,178 @@ chapterTitle: "Corruption"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-Several monsters tried to catch Valen as he zipped through the forest with Amber on his back. They were reduced to charred remains before they could get close.
+With Amber on his back, Valen went through the forest as fast as he could. Several monsters tried to catch them on the way, but none of them came close. Lightning jumped from his free hand before he had even thought about it. If something reached for them with its claws, a stone spike came out of the ground. If it was a vine, it burned.
 
-Lightning arced from his free hand without conscious thought. Stone spikes erupted beneath grasping claws. Fire blossomed across reaching vines.
+He had opened the Spirit Channel as well and was feeding her mana the whole time. It was the only thing he could think of. But the fever stayed just as high. Her nails were digging into his shoulders, and it took him a while to notice that they had been much shorter in the morning.
 
-"Master," Iris whispered, voice worried, "you are very agitated. These situations demand a calm and rational mind."
+"Master," whispered Iris. She sounded worried. "You are very agitated. Please try to stay calm. She needs you to think clearly now."
 
-Valen remained silent, taking deep breaths as he moved. He had been casting spells faster than his Mana Core could properly regulate.
+Instead of answering, Valen took a few deep breaths. He knew that she was right. He had been casting spells faster than his Mana Core could handle them.
 
-Minutes later, they reached the Eastern Gate.
+A few minutes later, he saw the Eastern Gate in front of them. From there, he ran the rest of the way without the pillars. His legs were burning, so he had to keep healing them with a spell or they would have given out. At the gate, he held up both of their Academy IDs for the startled guard and did not wait for an answer.
 
-He cancelled his propulsion spell and ran the final stretch on foot, casting self-healing techniques to ease the burning pain in his legs. The muscles screamed from the strain of continuous high-speed movement, but the spells kept them functional.
+"The Infirmary is that way, Master!"
 
-At the entry gate, he flashed both their Academy IDs to the startled guard and ran inside without waiting for acknowledgment.
+He ran straight into the emergency ward and laid Amber down on the first empty bed that he saw.
 
-"Master, the Infirmary is that way," Iris guided him.
+Several apprentice healers came running. Valen told them everything as quickly as he could. They had been in Dawn Forest, where she had fought against Blights. The fever had come suddenly this morning, and she did not recognize anybody. He also showed them her nails, which had almost become claws by now.
 
-He burst directly into the emergency ward and lowered Amber onto an unoccupied bed.
+While one of the apprentices ran off to fetch a senior healer, the others drew a curtain around the bed and changed Amber's dirty traveling clothes for a clean white gown.
 
-Male and female apprentice healers came running. Valen explained the situation in clipped sentences: Dawn Forest, Blight exposure, sudden fever, delirium, increasing mutations.
+The senior healer came only a few moments later. He seemed to be in his forties, but his long hair, which he had tied back in a ponytail, was already white. He wore a spotless white robe over a woolen vest and a pair of comfortable trousers.
 
-A female apprentice ran to summon a senior healer.
+"He is a Rank 4, Master," said Iris.
 
-The rest helped remove Amber's travel-stained clothing and dressed her in a clean white gown.
+The man wasted no time on greetings. Taking Amber's wrist, he half closed his eyes and cast a spell, and thin threads of pale green light went into her skin. Amber turned her head from side to side. Her legs kept curling up and stretching out again. Even unconscious, she was in pain.
 
-Moments later, a senior healer entered wearing a pristine white mage robe over a comfortable woolen vest and trousers. The man looked to be in his forties, with long white hair tied back in a practical ponytail.
+The healer opened his eyes. "Did the two of you come from Dawn Forest?" he asked sharply. "Were you there for the incident at the Worm Outpost?"
 
-Iris analyzed his mana signature.
+"Yes," said Valen. "We were in the defense line, against the Blights and the demons."
 
-Rank 4.
+"Then she was wounded in the fighting, and the corruption got into her." The healer frowned. "Did nobody give you any Dispel Corruption Potions afterward?"
 
-The healer moved quickly to Amber's bedside and took her wrist. His eyes half-closed as he began casting, some diagnostic spell that sent threads of pale green light into her skin.
+Valen was taken aback. "No. Nobody gave us anything."
 
-Amber twisted on the bed, turning her head from side to side, legs curling and uncurling. Pain, even unconscious.
+He had not even known that there was such a potion. Had somebody made a mistake when they were handed out? Or had somebody made sure that Amber would not get one? He would have to find out about it, but it had to wait.
 
-The healer's eyes opened.
+"Fortunately, there is still time," said the healer. "She has a very strong life force, and it has been holding the corruption back."
 
-"Both of you are returning from Dawn Forest?" he asked sharply. "Did you participate in the Worm Outpost incident?"
+At that moment, Amber screamed.
 
-"Yes. We were on the defensive line, holding back Blights and demons."
+It did not sound like a human being. Her hair was growing before their eyes, and it was getting darker as it grew. Her teeth turned into fangs, and her nails became real claws. When she opened her eyes, they were blazing with golden light, much fiercer than the light Valen knew. Her muscles swelled up under her skin.
 
-"She was likely injured and corrupted during the fighting." The healer frowned. "Were you not provided with Dispel Corruption Potions afterward?"
+The healer pulled a whistle out of his robe and blew into it. Within a few seconds, several Rank 3 warriors rushed into the ward and held her down on the bed. Even they had to struggle to do it.
 
-Valen was taken aback.
+In the meantime, the healer had calmly picked up a metal syringe and was filling it with a dark purple potion. A senior apprentice, who had come in with him, prepared a second one with something else. They put both needles into Amber's arms at the same time.
 
-They had not received any such potions.
+The scream stopped at once. As her body went limp, the warriors carefully let go of her.
 
-Was it a distributor's mistake? Or intentionally withheld?
+After waiting until she was breathing evenly, the healer turned to Valen.
 
-He filed the question away for later investigation.
+"The corruption has reached her core," he said. "We have given her a sedative and the first dose of the Dispel Corruption Potion." He looked at Valen for a moment. "You are still sharing your mana with her. Please stop that."
 
-"Fortunately," the healer said, "there is still time. Her strong lifeforce has been holding it back."
+"I thought that it would help her."
 
-Suddenly, Amber screamed.
+"I know. But her own mana and her own life force have to push the corruption out. If you do it for her, it will keep coming back."
 
-It was not a human sound.
+Valen closed the Spirit Channel right away. It felt wrong to him, like letting go of her hand.
 
-Her hair grew wildly, lengthening and darkening. Her teeth sharpened into fangs. Her eyes blazed with unnatural golden light, brighter and fiercer than any warrior's aura glow. Her nails extended into claws, and her muscles swelled beneath her skin.
+"Will she be all right?" he asked.
 
-The healer pulled a whistle from his coat and blew a sharp, piercing note.
+"That depends on her," said the healer. He looked down at the claws and the teeth, and at the golden light that was still shining from under her eyelids. "She is a Lumis. And it seems that the corruption has awakened a second bloodline in her. It is most likely from her mother's side. Her life force is strong. I think it is strong enough to win this by itself."
 
-Within seconds, powerful Rank 3 warriors arrived and restrained her, holding her down against the bed as she thrashed.
+Following that, he gave his instructions to the apprentices. They were to check on her regularly, and he told them which signs they should watch out for.
 
-The healer moved with calm efficiency, preparing a metallic syringe and filling it with a dark purple potion. His close aide, a senior apprentice who had been trailing him, prepared a second syringe with a different substance.
+"Give her another dose in half a day, and no food," he finished. "I will come back before midnight. And please send word to the administration office."
 
-Both plunged their needles into Amber's arms simultaneously.
+With that, he left, together with the warriors and the senior apprentice.
 
-The moment the potion entered her bloodstream, Amber's screams cut off.
+"Do you want something to eat?" one of the other apprentices asked Valen.
 
-Her body went limp, muscles slackening as the sedative took hold.
+"No, thank you. I am not hungry," said Valen. "But a cup of tea would be nice."
 
-The healer watched her breathing even out, then turned to Valen.
+"Of course. Stay with her for now. She should wake up by tomorrow."
 
-"The corruption has reached her core," he said. "We have given her a sedative and an initial shot of Dispel Corruption Potion."
+Valen sat down on a stool next to her bed and closed his eyes for a while.
 
-He paused, studying Valen's expression.
+*She was wounded in the fighting,* the healer had said. Valen knew which wound it was. It was the deep one on her thigh, and she had not had it when he left.
 
-"Dispel your mana-sharing spell," the healer continued. "Let her own mana and lifeforce work toward removing the corruption. Otherwise, it will keep coming back. Her body must purge it itself."
+She had told him to go, and she had even made a joke out of it. But her eyes had been serious. He had seen that, and he had gone anyway.
 
-"Will she be safe?" Valen asked.
+It had been the right decision. He went through it twice, and it was still the right decision. But Raylan was walking home with a few scratches, and Amber was lying here with claws.
 
-"It depends." The healer looked down at Amber's mutated features: the claws, the sharpened teeth, the still-glowing eyes. "She is a Lumis. She has also awakened another bloodline, likely from her mother's side, as a side effect of the corruption. Her lifeforce is strong. Strong enough to fight this on her own."
+A quarter of an hour later, somebody brought him his tea.
 
-He issued commands to the apprentice healers stationed in the emergency ward: timing for additional doses, monitoring intervals, warning signs to watch for.
+He checked on Amber every few minutes. After about an hour, the fever went down, and her forehead was only warm. But the claws and the fangs were still there, and so was the faint light in her eyes.
 
-"Give her another shot in half a day. No food. I will return before midnight to check on her. Send word to the administration office."
+Later, he noticed that he was hungry after all. He still had a piece of roasted meat in his bag, which he had frozen with Ice Breath so that it would not go bad. After thawing it with a small flame, he ate it without tasting much of it. All around him, patients came and went, and the healers were hurrying from bed to bed. Valen paid no attention to them.
 
-With that, he left, the warriors and his personal apprentice following.
+---
 
-"Do you want any food?" one of the ward apprentices asked Valen.
+Raylan, Marcus and Elara arrived when it was getting dark. They had crossed the forest as fast as they could and had come here straight from the gate. All of them had cuts and bruises, and Raylan had burned his arm. But since they had drunk some healing potions, the wounds were already closing.
 
-"Not hungry," Valen replied calmly. "Maybe send a cup of tea."
+Valen told them what the healer had said. After that, Raylan left for the Mission Board to turn in their missions, while Elara went to her dorm to wash up. She promised to come back soon. Marcus sat down on the other side of the bed.
 
-"Very well. Look after her. She should wake by tomorrow."
+"You should go and wash up as well, Cousin Valen," he said after a while. "I can watch over her in the meantime."
 
-Valen sat down on a stool near her bed and closed his eyes to rest.
-
-A quarter hour later, someone brought his tea.
-
-He checked Amber every few minutes. After around an hour, her body stopped burning, though the mutations remained: claws, fangs, the faint glow in her eyes.
-
-When hunger finally made itself known, he pulled out a piece of roasted meat he had kept frozen with Ice Breath. He thawed it with a minor flame spell and ate in silence.
-
-Around him, the emergency ward moved with constant activity. Other patients came and went. Healers and apprentices ran between beds, managing injuries, mixing potions, casting diagnostics.
-
-Valen tuned it all out.
-
-During dusk, Raylan and his companions arrived in the ward.
-
-They had crossed the forest at their fastest speed and come here directly. Small injuries marked their arms and legs: cuts, bruises, minor burns. But after drinking a few healing potions, the wounds sealed quickly.
-
-Valen explained Amber's condition in brief, clinical terms.
-
-Raylan left to turn in their missions at the Mission Board. Elara departed to freshen up in her dorm, promising to return soon. Marcus stayed, settling into a seat on the other side of Amber's bed.
-
-"Cousin Valen," Marcus said after a while, "you should also go and freshen up. I can take over the watch."
-
-"I am fine. This period is crucial for her."
+"I'm fine, thank you. The next few hours are important for her."
 
 "Have you eaten anything?"
 
 "I thawed some frozen meat."
 
-"That is good."
+"That is good," said Marcus.
 
-They sat in silence for a time.
-
-Then Marcus spoke again, voice quieter.
+For some time, they sat in silence. When Marcus spoke again, his voice was lower than before.
 
 "Cousin Valen, you are strong."
 
-Valen glanced at him.
+Valen looked up. Marcus was watching him closely, and Valen had the uncomfortable feeling that he saw a lot more than he was supposed to.
 
-Marcus was looking at him with that unsettling, too-perceptive gaze, the kind that saw more than most people wanted to reveal.
+"The others may not have noticed it," Marcus continued, "but I can see it in your eyes. You have the eyes of somebody who is very sure of his own strength."
 
-"Others may not realize it," Marcus continued, "but I can see it in your eyes. Those are the eyes of someone who is extremely confident in their strength."
+Not knowing what to say to that, Valen kept silent.
 
-Valen said nothing.
+Marcus turned away and looked at the wall. "You know what happened to my family," he said. "They killed my mother, and they killed my sister. They even hurt my father, and he is their own blood."
 
-Marcus looked away, staring at the far wall.
+He said it calmly.
 
-"You know what happened to me," he said. "They killed my mother. They killed my sister. They even harmed my father, their own blood."
+"I was lucky. Somebody saved me. I was not wandering around in those ancient ruins all these years, like everybody thinks. I could have come home much earlier." He paused. "But I waited until they had changed the line of heirs."
 
-His voice did not waver.
+*So he stayed away on purpose,* thought Valen. *He let them believe that he was dead, and he only came back when he was not in their way anymore.*
 
-"Fortunately, I was saved by someone. I did not roam the ancient ruins. I could have returned earlier." He paused. "But I waited until the line of heirs was adjusted."
+"I am sorry about your mother and Elena," he said.
 
-Valen watched him carefully.
+Marcus nodded. "They are monsters," he said softly. "If you show them how strong you are, they will come for you as well."
 
-He stayed away deliberately. Let them think he was dead. Let the succession settle before returning.
+Valen thought about it. It was clearly a warning. Perhaps it was also an offer to stand together, or perhaps Marcus only wanted to see if he understood how dangerous it was.
 
-"They are monsters," Marcus said softly. "And they will target you as well, if you show your strength."
-
-Valen considered his response.
-
-He is warning me. Offering alliance, perhaps. Or testing to see if I understand the danger.
-
-"I appreciate the warning," Valen said finally. "But I have no interest in succession politics."
+"Thank you for telling me," he said finally. "But I am not interested in who becomes the next duke."
 
 "That will not matter to them."
 
-"Perhaps." Valen's tone remained calm. "But I am not easy to corner."
+"Maybe not. But I am not that easy to corner."
 
-Marcus studied him for a long moment, then nodded slowly.
+Marcus looked at him for a long time before he nodded slowly.
 
-"No," he said. "I do not think you are."
+"No," he said. "I don't think you are."
 
-Before either could say more, Amber stirred.
+Before either of them could say anything else, Amber moved.
 
-Valen immediately took her hand. Her skin was heating up again, temperature spiking.
+Valen took her hand at once. It was hot again and getting hotter. He pulled the emergency cord next to the bed, and an apprentice came running. By now, Amber was breathing in short, quick gasps. Her mana had flared up, and golden light was coming through her skin.
 
-He pulled the emergency cord beside the bed.
+After looking her over quickly, the apprentice filled a syringe with the Dispel Corruption Potion and injected it into Amber's arm.
 
-The apprentice healer came running.
+Valen kept holding her hand, claws and all, and stroked her knuckles with his thumb.
 
-Amber began to huff, short, sharp breaths. Her mana flared wildly, golden light bleeding through her skin.
+"You are safe," he said quietly. "You can rest now."
 
-The apprentice healer made quick observations, then prepared another syringe with the Dispel Corruption Potion and injected it into Amber's arm.
+Slowly, her breathing calmed down. After half an hour, she was fast asleep again.
 
-Valen held her hand, thumb brushing gently across her knuckles.
+The senior healer came back soon after that. He had said before midnight, but it was still early in the evening. He sent his green threads through her once more and wrote something into her file.
 
-"You are safe," he murmured, voice low. "Rest."
+"She is recovering," he said. "You don't need to worry."
 
-Her breathing gradually slowed.
+Valen thanked him, and the healer went on to his next patient. When Valen sat down again, he noticed that Marcus was looking at him.
 
-After around half an hour, she fell back into deep sleep.
-
-Sometime later, the senior healer from before returned and checked her again, his diagnostic spell weaving through her aura like pale green threads.
-
-"She is recovering," he said, writing observations into her file. "No need to worry."
-
-He left without further comment.
-
-Valen settled back into his seat.
-
-Marcus was watching him with an unreadable expression.
-
-"You care for her," Marcus said. Not a question.
+"You care about her," said Marcus. It was not really a question.
 
 Valen did not answer.
 
-After a while, Elara returned, freshly bathed and carrying a basket of food. She offered some to Valen, who accepted a piece of bread and dried fruit.
+Some time later, Elara returned with wet hair and a basket full of food. When she offered some of it to Valen, he took a piece of bread and some dried fruit and thanked her. Raylan came in shortly after her.
 
-Raylan arrived shortly after, mission delivered.
+"The clerk at the Mission Board asked about Amber," he said. "I told him that she is being treated here."
 
-"The Mission Board clerk asked about Amber," Raylan said. "I told them she is being treated here."
+"Good," said Valen. "Thank you."
 
-"Good," Valen replied.
+"It also seems that we will get some additional rewards, because we took part in the incident."
 
-"Apparently, there are additional rewards for us as we participated in the incident."
+Hearing that, Marcus and Elara both looked up. For the first time that day, they seemed almost happy.
 
-Marcus and Elara looked at him with excitement.
+After that, the four of them sat around the bed and waited. The candles in the ward had burned down, and the apprentices were walking very quietly between the rows of beds.
 
-The four of them settled into a quiet vigil around Amber's bed.
+Amber was breathing steadily. The light in her eyes grew weaker and weaker, until Valen could hardly see it anymore.
 
-Night deepened outside the windows.
+*She will be all right,* he told himself.
 
-The emergency ward's candles burned low, replaced by apprentices moving silently through the rows of beds.
-
-Amber's breathing remained steady.
-
-Valen watched the rise and fall of her chest, the faint glow fading gradually from her eyes, and allowed himself a slow exhale.
-
-She will be all right.
-
-He leaned back against the wall and closed his eyes, letting the sounds of the Infirmary wash over him.
-
-For now, there was nothing more to do but wait.
+He leaned back against the wall and closed his eyes. There was nothing left to do but wait. He was still holding her hand, and he decided to leave it like that.

@@ -5,352 +5,216 @@ chapterTitle: "Chaos Heir"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The valley did not truly fall silent, but there was a heartbeat where all sounds seemed to pull back, like breath drawn in before a scream.
+For a moment, it became almost quiet in the valley. People tightened their grip on their weapons, and somebody nearby was praying under his breath. Then the monsters screamed, and Blights and demons crashed into the front line together.
 
-Then the scream came.
+Steel struck against black plates, and spells burst everywhere. Although he was standing a good distance behind the front, Valen could feel the ground shaking under his boots.
 
-Blights and demons crashed against the defense line.
+The old man from the Guild State had left the line altogether. All alone, he had walked out in front of it, straight into the middle of the monsters. His greatsword swung from side to side in wide, calm strokes, each of which went through several bodies at once. The Blights burst into pieces. The flesh of the demons hissed and smoked wherever his blade had touched it. Even the ones he missed were crushed to the ground by the pressure behind his strikes, and the stone cracked under his feet with every step.
 
-Steel met chitin. Spells detonated. The grasslands shook under the weight of clashing forces.
+*He is not fencing,* thought Valen. *He is pushing back a flood. He probably learned that technique for exactly this kind of day.*
 
-At the forward edge of the chaos, the Guild State representative carved a path alone.
+It worked. The monsters had been pouring down from the torn mountainside, but now they had to go around him on both sides, which slowed them down a lot. It gave everybody else enough time to close their ranks and bring the wounded to the back.
 
-He waded into the tide of twisted beasts and otherworldly invaders like a boulder hurled into a river. His greatsword moved in wide, economical arcs, each swing carrying enough force to tear through multiple bodies at once. Blights exploded into chunks of bone and ichor. Demonic flesh hissed and smoked where his mana-infused blade passed.
+Unfortunately, the demons had noticed it as well.
 
-Every step he took broke something.
+Something new was coming through their ranks. Before he could see it, Valen felt its mana. It was heavy and foreign. But unlike the wild Chaos Energy, it was cold and full of malice and knew exactly where it wanted to go. The smaller creatures moved out of its way. The ones that were too slow were trampled under its hooves.
 
-Waves of pressure followed his strikes, crushing lesser creatures without needing to touch them. The air around him howled. Even the ground seemed to shy away from his footing, stone cracking under each impact.
+It walked upright and was three times as tall as a man. Its whole body was black muscle. Plates of dark bone, which looked like metal, stuck out of its shoulders and its back like blades. Two crooked horns grew out of its forehead, with a red glow along their edges. Its eyes burned steadily, and there was black fire on its arms.
 
-He is using barely-controlled area suppression, Valen noted from farther back in the line. Not an art refined for duels. An art meant to hold a shore against a flood.
+"That is a Rank 6 demon, Master," said Iris.
 
-The effect showed.
+Rolling its shoulders, the demon looked over the battlefield. When it saw the old man, it showed its teeth. It might have been a smile.
 
-Where the old man stood, the tide slowed. The demonic advance, so eager to pour down from the torn mountain slope, crashed against a single point and spilled sideways instead, forced to split around him. It bought the defenders time to form proper lines, to rearrange formations.
+The old man lowered his sword and turned towards it.
 
-But it could not last.
+"So one of you has decided to come to me," he said. "That saves me the walk."
 
-The pressure changed.
+The demon struck with its fist, which he met with his greatsword. The shock threw everything around them to the ground, Blights and demons alike, and tore the grass out of the earth in a large circle. At first, neither of them moved. Then they became so fast that Valen could not follow them anymore. He could only hear the blows and see the monsters scrambling to get away from them.
 
-A new presence rose from within the demonic ranks: a heavy weight of mana that did not belong to this world. The air around it twisted, not like Chaos mana’s wild turbulence, but with the focused malice of a predator sighting prey.
+*He can fight that thing,* thought Valen. *But now nobody is standing where he was.*
 
-The creatures near that presence shifted unconsciously, creating a clearing around it.
+The monsters had understood that, too. Coming around both sides of the duel, they ran down towards the defense line, as if they wanted to make up for all the time they had lost.
 
-A towering figure stepped forward.
+"Front ranks, brace!" shouted voices all along the line. "Shields up! Casters, prepare the first volley!"
 
-Unlike the twisted beasts around it, this one held itself upright with deliberate poise. It was easily three times the height of a man, its body a pillar of shadow-clad muscle. Plates of dark, metallic bone jutted from its shoulders and spine like blades. Two horns curled back from its brow, ridged and irregular, their edges glowing faintly with crimson light.
+Beside him, Amber breathed out slowly. There was a golden light around her hand, but her fingers were trembling. It took her a moment to make them stop.
 
-Its eyes were molten pits, steady and bright.
+"This is a lot more than I planned for," she said quietly.
 
-A Rank 6 Demon.
+"I know."
 
-It strode over the lesser creatures in its path, uncaring when Blights and semi-Blights were crushed under its hooves. Black fire licked along its arms as it rolled its shoulders once, assessing the battlefield.
+"I dragged you into this. You only wanted some peace and quiet." She kept her eyes on the monsters, but her voice had become softer. "If we survive, how do you want me to compensate you for it?"
 
-Then its gaze locked onto the old man holding the line.
+*She is about to fight an army of demons, and she is worried about her debts,* thought Valen.
 
-The corner of its mouth twisted, baring too-sharp teeth in something that might have been amusement.
+"Please don't say things like that before a battle," he said. "It brings bad luck. Besides, I'm not going to let you die before me."
 
-It stepped forward.
+Amber snorted. "You stupid, stubborn Ashford."
 
-The Guild State representative felt it coming. His sword lowered from its latest swing, point dipping just slightly as his attention shifted from the tide to the new threat.
+"I am only being practical. Whenever you are around, nobody looks at me. I was hoping to rely on that for the rest of our lives."
 
-"So," he muttered. "One of you decided to walk yourself into reach."
+Her shoulders shook, and it took him a moment to realize that she was laughing. When she drew her saber, her hand was completely steady.
 
-He took a step to meet it.
+---
 
-Their first clash shook the valley.
+They had been placed slightly behind the front, close enough to help, but far enough away that nothing could run them over at full speed. At least, that was the idea. It took less than a minute for the first Blight to break through to them.
 
-The demon’s fist crashed into the greatsword in a flare of dark and pale light. The impact blasted a raw shockwave outward, flattening Blights and demons alike in a ring around them. The ground buckled, grass torn away in a circular scar.
+It had once been a deer. It still had the long legs and the narrow head, but bone was growing through its skin everywhere, and its legs had more joints than they should have. Its antlers had turned into a crown of stone spikes, dripping with a mist that burned the grass. After jumping over a dead wolf, it lowered its head and charged at them.
 
-For a moment, both combatants held.
+Amber stepped forward, and the wind gathered around her blade. Instead of trying to stop the deer, she turned aside at the last moment, let it run past her and cut it open along its whole side. Dark blood splashed on the grass, and the deer stumbled.
 
-Then they vanished into motion: two meteors colliding and separating, their battle forcing open a gap in the demonic line as lesser creatures scrambled to avoid being crushed between them.
+Valen raised his hand. A short column of hard earth came out of the ground, exactly where the deer was going to put its foreleg down. The animal hit the column at full speed, and the leg broke. It rolled over and tried to get up again, but Amber was already there to bring her saber down on its neck.
 
-The problem was immediate.
+They both stepped aside, as the next ones were already coming.
 
-With the old man pulled into a duel, the choke point where he had held the tide no longer existed.
+One of them was a boar with slabs of rock on its back. Paying them no attention, it ran directly at a group of younger students, who had started to back away from it. If one of them ran now, the others would run as well.
 
-The line broke.
+Valen snapped his fingers. Several small pillars rose in front of the boar, no higher than its knees, and none of them were in the same line. It managed to get over the first two of them. At the third, it fell on its face and slid through the mud until it came to rest right in front of the students.
 
-Blights and demons surged around the edges of the duel, spilling down toward the main defense line with renewed frenzy. Their advance, momentarily stalled, now pressed forward with all the saved momentum.
+"Now!" Valen called to them.
 
-"Front ranks, brace!" voices roared along the formation. "Shields up! Casters, prepare first volley!"
+The girl in front flinched. Then she thrust out her hands, and a lance of fire went into the boar's side. That seemed to wake up the others. A boy hit it with a spike of stone, and somebody else cut its throat with a blade of wind. The boar twitched once more and lay still.
 
-Valen watched the shift with a faint tightening around his eyes.
+The students looked at the boar, and then at Valen, who had already turned away and was pretending to be busy.
 
-Amber, beside him, breathed out slowly. Even with her efforts to remain composed, the slight tremor in her fingers betrayed her tension. Golden mana flickered faintly around her hand, then steadied.
+*Let them think that they did it by themselves,* he thought. *They mostly did, and they will need the courage later.*
 
-"We are in deeper waters than I planned," Amber said quietly.
+"Something is coming from the right, Master," said Iris. "It is a demon in the early stage of Rank 3."
 
-Her lips pressed into a thin line.
+This one had a body like a human, but it ran on all fours, and its joints could bend in every direction. Its skin was so black that one could hardly see its shape. Along its arms and its spine, faint runes were crawling. When it hissed, its mouth opened from one ear to the other, showing several rows of small teeth.
 
-"I dragged you into this," Amber said.
+"I will get its attention," said Amber. "You watch for openings."
 
-It was not a dramatic confession, just a statement of fact. Her gaze remained fixed on the advancing tide, but her voice softened.
+"All right. Be careful with the arms."
 
-"If we survive," she added, "how do you want me to compensate you?"
+As she walked towards it, she let the golden mana flare up around her saber. The demon's head turned to her at once, and it pounced. Amber stepped out of the way and cut into one of its limbs. The black blood smoked where it fell on the ground.
 
-Because of course she thought in terms of debts and balances even now.
+The demon shrieked and swung another arm at her back. The runes on it lit up, and suddenly it was twice as fast as before.
 
-Valen’s mouth twitched.
+Valen had been waiting for something like that. The arm crashed into a slab of packed earth, which had risen behind Amber. The slab cracked, but it had taken all the speed out of the blow. Turning around, Amber cut the arm off at the elbow.
 
-"Do not raise flags," he said dryly. "As if I would allow you to die sooner than me."
+Without it, the demon lost its balance. She stabbed it in the chest three times, and each time, the wind burst out of her blade inside the wound. The runes flared up and went dark, and the demon collapsed.
 
-She snorted, tension easing by a fraction.
+Amber shook the blood off her saber and came back to stand beside him. "You see? I was careful," she said.
 
-"You stupid, stubborn Ashford," she muttered. 
+All along the line, it went on like this. In some places, it went well. In others, it did not. Valen could hear people crying out in pain, and a spell to his left went off much too early. Whenever a Blight broke through, it took too many people to bring it down. By now, there was so much smoke that he could barely see the instructors. The line was holding, but only just.
 
-"Merely logical," he replied. "It would be inconvenient if you died first. I plan to rely on your presence to divert attention for the rest of our lives."
+At that moment, he felt something behind him. A large amount of mana was gathering there, calm and orderly. It sank into the ground and spread out in every direction.
 
-Her shoulders shook once with a quiet, brief laugh.
+He turned his head. In the middle of the Academy's lines, Instructor Aelindra had planted her staff in the earth, and the crystal at its tip was shining in green.
 
-Then the first wave reached their portion of the line.
+"Formation: Verdant Rampart," she said, not very loudly.
 
-They had been placed slightly behind the true front: near enough to support, far enough to avoid being trampled by the heaviest impacts. It still meant that, within moments, creatures that should not exist were within killing distance.
+Green lines ran out from her staff and drew a large circle in the soil. Runes appeared along it, one after another. They were old ones, for growth and for binding, which fit into each other so perfectly that Valen forgot about the battle for a second.
 
-The first Blight that came for them had once been a deer.
+"Master, I counted more than two hundred runes," whispered Iris. "And she did not even look down!"
 
-Its twisted form still carried hints of that origin (long legs, a narrow head) but the resemblance ended there. Bone jutted through patches of skin, forming jagged armor. Extra joints bent the limbs in wrong directions. Its antlers had become a crown of branching, stone-like spikes dripping with faint, corrosive mist.
+Then the earth broke open. Thick roots came out of it and wound around each other, and bark grew over them. All around, the grass turned yellow and died, as the formation was taking its strength. Something large stood up in the middle of the roots. Two more rose next to it, and soon there was a whole row of them.
 
-It bounded over the shattered remains of a semi-Blight, landing with a crack of hooves. Its head dipped, antlers angling toward Valen and Amber.
+They were made of tree trunks and branches, and each of them was several times as tall as a man. Glowing moss was growing in the gaps like muscles. Slowly, they opened their eyes, which were green as well.
 
-Amber stepped forward, saber sliding free in a smooth movement.
+They were forest spirits. One of them bent down, picked up a Blight and closed its hand. There was a crunching sound. After throwing away what was left, it walked on to the next one. Another one stood in the way of a demon, which tore large pieces of wood out of its chest. It did not seem to mind. New wood grew into the holes, and the bark closed over it again.
 
-Wind gathered around the blade.
+*The formation is feeding them,* thought Valen. *She did not just summon them and leave them alone. She has tied them to the forest, so they can take as much nature mana from it as they need.*
 
-The beast lunged.
+It was not so different from what he and Iris were doing. He wondered whether Aelindra would explain it to him if he asked nicely.
 
-She did not meet the charge head-on. Instead, Amber pivoted, letting the creature’s bulk thunder past, and slashed along its side. The saber cut through corrupted hide with a scream of air, a line of compressed wind riding the steel.
+Wherever the forest spirits walked, the monsters could not go any further. They were crushed, or thrown back, or simply held in place until the adventurers could finish them off. Slowly, the line straightened itself again, and people even began to cheer.
 
-The Blight staggered mid-stride as flesh and bone parted. Blood, too dark, thick with mana, sprayed across the trampled grass.
+---
 
-Before it could recover, Valen lifted his hand.
+Raylan did not have time to cheer.
 
-A column of hardened earth burst from the ground in front of the creature’s next step. Its foreleg slammed into the column at full speed. Bone shattered. The limb twisted at an impossible angle, momentum tearing it further apart.
+He was fighting near the largest gap, where Kale's people had joined up with the Academy. His sword moved almost by itself. The other Raylan, the one who had mastered it, corrected his hand slightly here and his foot slightly there, and one Blight after another fell down in front of him.
 
-The beast toppled, crashing onto its side in a mess of broken limbs.
+But for each one that fell, there was another one behind it.
 
-Amber’s saber flashed once more, and the head separated from the ruined neck.
+Marcus and Elara were no longer beside him. A while ago, some wounded adventurers had been cut off further down the line, and the two of them had run over to get them out. Since then, the line had closed again, with several dozen fighters between them and Raylan.
 
-They stepped aside together, leaving the corpse to be trampled by the next wave.
+He was already getting tired when he noticed something brushing against his skin. It stung a little. But at the same time, there seemed to be an empty place inside his core, and whatever it was, it fit in there.
 
-Another creature, a semi-Blight boar with plates of rock fused into its back, charged directly toward a group of younger Academy students whose formation was already wavering.
+*Chaos Energy,* he realized.
 
-Valen shifted his focus.
+It was everywhere. It came from the wounds of the Blights and from the Convergences, and it was even seeping through the cracks in the sky. Any other mage would have pushed it away at once. It was poison, after all. Raylan had come to the Academy because of what it did to people.
 
-He snapped his fingers.
+But Mage Thorne had also told them about somebody who could store it in his core and keep his mind.
 
-Pillars of earth erupted in front of the boar in a staggered line, each just high enough to catch its churning hooves. The beast tried to adjust, but the sudden uneven ground turned its charge into a stumble. It tripped, smashed down hard, and slid on its own momentum.
+Instead of pushing it away, Raylan reached for it before he had thought about it properly.
 
-"Now," Valen said.
+It did not behave like mana at all. It was so thick and heavy and full of sharp edges that he was sure it was going to tear him apart from the inside. But when it reached his core, it twisted once and became calm. Without replacing his own mana, it wrapped itself around it, like ivy around a tree.
 
-The nearest staff-wielding student flinched at being addressed, then thrust her hands out on instinct. A lance of fire speared into the boar’s exposed side. Another student followed with a stone spike. A third sent a cutting gust along its throat.
+On his next step, he felt heavier and lighter at the same time.
 
-The boar convulsed and stilled.
+A Blight swung its claw at his head, and Raylan raised his sword to parry it. It was supposed to be a simple parry. Instead, the sword went straight through the claw and cut it off in the middle. The Blight looked at the stump. Raylan looked at it as well.
 
-The students stared at the corpse, then at Valen.
+*That was more than I wanted,* he thought.
 
-He turned away.
+He tried it again on the next one, and the same thing happened. He had not learned anything new, and was no more skillful than before. Everything he did was simply stronger. If he only wanted to push something away, he cut it open. If he wanted to wound it, his blade went through the bone.
 
-Better they think it was their victory. Confidence is a resource, too.
+Further along the line, Kale had noticed it as well.
 
-On their right, a demon unlike the Blights pushed forward.
+"Don't fall behind!" he shouted at his people. "If that commoner brat can move forward, then you can do it too!"
 
-It had a vaguely humanoid torso but moved on four limbs, each joint bending with unsettling flexibility. Its skin was a deep, matte black that seemed to drink in light, and faint runes crawled along its arms and spine like living brands. Its mouth split too wide when it hissed, revealing row upon row of small, razor teeth.
+Kale obviously thought that he was only trying harder. Glad about it, Raylan went on fighting.
 
-Early Rank 3, Iris reported. The mana around it pulsed with a steady, oppressive rhythm.
+---
 
-Amber narrowed her eyes.
+But not everybody had misunderstood it.
 
-"I will take its attention," she said. "Cover openings."
+At the back of the Academy's lines stood a student in a gray cloak, who had pulled his hood down over his face. He had been standing there quietly for quite some time, and nobody had paid any attention to him. If somebody had, they might have noticed that he moved too smoothly, as though he was holding himself back all the time.
 
-She strode toward it, golden mana gathering along her saber. The demon’s head snapped toward her, drawn by the flare of power. It lunged, limbs blurring.
+The wooden doppelganger had not blinked for several minutes. Its false eyes followed Raylan wherever he went. Under the bark that looked like skin, its runes were glowing with excitement.
 
-Amber’s first step took her out of the direct path of the strike. Her saber intercepted one limb, wind-enhanced edge biting into demonic flesh. Black ichor sprayed, smoking where it hit the ground.
+*There,* it thought. *He is drawing in Chaos Energy, and it does not harm him at all. After all this searching, there he is. The Chaos Heir!*
 
-The demon shrieked and twisted, swinging another limb toward her back. A ripple ran along its arm, runes brightening as it accelerated beyond its previous speed.
+It was not the only one who had seen it.
 
-Valen raised his hand.
+On a mound of torn earth, somewhat closer to the fight, stood a demon of Rank 4. It was tall and slender, covered from head to toe in something like black armor with burning signs engraved in it. It did not carry a weapon, as the ridges of bone along its arms were sharp enough. Its orange eyes had become very narrow.
 
-A slab of compacted soil coalesced between Amber and the incoming blow, forming just in time. The limb slammed into the barrier, cracking it but failing to reach her. The impact slowed it enough that Amber’s second cut severed the limb cleanly at the elbow.
+"That one," it murmured in its own language. "The lord wants those."
 
-The demon buckled, balance thrown off.
+Stepping down from the mound, it began to walk.
 
-Amber darted in. Three quick, precise thrusts traced a triangle over its chest, each puncture carrying a pulse of compressed wind that exploded inward.
+---
 
-The demon spasmed. The twisted runes along its body flared once, then went dim.
+Valen was helping a wounded student back on his feet when the ground trembled.
 
-It collapsed.
+This time, it was not from the fighting. It came from below and lasted much longer. Several people stumbled. Cracks ran through the trampled grass, and one of the forest spirits took a step back, as the soil was sinking under its feet.
 
-Amber exhaled once, then moved back into position beside Valen as if nothing remarkable had occurred.
+"The ground is giving way underneath!" called Aelindra. It was the first time that Valen had ever heard her raise her voice. "Watch your footing!"
 
-All along the line, similar clashes played out. Some ended cleanly. Some did not.
+Between the fighters and the forest spirits, he could see a gray cloak near the gap. It was Raylan. Just about to strike at something, he put his foot down where there had been grass a moment ago.
 
-Cries of pain rose. Spells misfired. Blights broke through thinner segments of the formation before being dragged down. The air grew muddy with smoke and blood-scent.
+The whole patch of ground collapsed. Earth and stones fell into a black hole, and Raylan fell along with them.
 
-The defenders held, but barely.
+A second later, something black jumped in after him. It had not slipped or fallen. It had been running towards him already.
 
-Then something shifted behind them.
+"That was a Rank 4 demon, Master," said Iris. "It went in there on purpose."
 
-Mana gathered, not in a chaotic storm, but in a deliberate, ritual pattern. Valen felt the formation settle into the earth like roots, drawing on more than just the caster’s personal reserves.
+Aelindra had turned her head to the hole. She could probably feel every single student on the battlefield, one of whom had just disappeared.
 
-At the center of the Academy contingent, Instructor Aelindra planted her staff into the ground.
+"Raylan," she said, sounding almost angry. She tightened her grip on her staff and took a step towards the hole.
 
-The crystal at its tip flared green.
+"Hold your line, Instructor!" somebody shouted from the Guild's command post, and a gust of wind carried the voice across the field. "If you leave now, your formation will collapse!"
 
-"Formation: Verdant Rampart," she murmured, voice carrying just far enough to be heard by those who knew what to listen for.
+Aelindra stopped. Valen could see that she was thinking about it. The forest spirits were holding a third of the line by themselves, and there were hundreds of students behind it. For a moment, she closed her eyes. With a clenched jaw, she put her foot back where it had been.
 
-She spread her free hand.
+*Marcus and Elara are too far away,* thought Valen. *She can't leave, and nobody else has even noticed.*
 
-Lines of pale emerald light raced out from the base of her staff, etching themselves into the soil in a spreading circle. Symbols bloomed in their wake: ancient runes of growth and binding, interlocking with a complexity that spoke of long refinement.
+In the novel, Raylan would survive something like this. He always did. But since the novel had never mentioned any eye in the sky, Valen was not sure anymore how much he could rely on it.
 
-The ground responded.
+He turned to Amber, who had been watching him the whole time.
 
-Roots tore free of the earth, thick and gnarled. They twisted together, forming pillars. Bark spread over raw wood, hardening. Grass withered where the roots rose, sacrificed to fuel the sudden growth.
+She raised her eyebrows and smiled a little. "Go," she said. "My hero."
 
-A shape pulled itself upright from the forming mass.
+She said it as if she were teasing him. But her eyes were serious.
 
-Then another.
+"Will you be all right here?" asked Valen. "The others need somebody to look up to, and you are much better at that than me."
 
-And another.
+"Are you trying to flatter me at a time like this? Go, before I change my mind."
 
-They were not truly giants in the titanic sense, but each wooden figure stood several times the height of a man. Their bodies were composed of interwoven trunks and branches, bark forming rough musculature, glowing moss filling the gaps like sinew. Eyes of faint green light opened in knot-like faces.
+"All right. But please be careful with your mana from now on. I don't think that the channel will reach you from down there."
 
-Forest spirits.
+"I have managed without it all my life," said Amber, giving him a small push.
 
-One reached down, fingers of intertwined roots closing gently around an oncoming Blight. It squeezed once. The creature’s bone armor cracked. Flesh pulped. The spirit tossed the ruined body aside and strode forward to meet the next wave.
-
-Another spirit took a charging demon head-on. Claws tore chunks from its torso, leaving gouges that would have disemboweled a living being. The spirit did not bleed. New wood surged to fill the missing matter, bark knitting itself back together in moments.
-
-High regeneration, Valen noted. The formation is feeding them directly from the ambient nature mana of the forest. Aelindra did not simply summon them. She anchored them.
-
-The appearance of the forest spirits steadied the line. Where they stepped, the demonic advance slowed. Blights were crushed, flung, or pinned long enough for adventurers and Academy combatants to finish them.
-
-For a moment, the battlefield stabilized.
-
-Then chaos twisted in a different direction.
-
-***
-
-Raylan fought near the main gap where Kale’s lines and the Academy’s formations had begun to merge.
-
-His sword moved in clean, minimal arcs, each strike guided by an instinct that was no longer entirely his own. The phantom weight of another life’s mastery lay over his muscles, correcting angles by tiny degrees, nudging footwork into more efficient patterns.
-
-Blights fell around him, sliced apart before their malformed limbs could land solid blows.
-
-Yet the tide did not lessen.
-
-He felt it before he understood it.
-
-Mana, tainted, raw, brushed against his skin in a way that stung and yet seemed to fit into some empty space within his core.
-
-Chaos Energy.
-
-It leaked from the wounds of Blights, from the very air near the Convergences, from the cracks in the sky. Most mages instinctively flinched away from it, their cores rejecting the foreign current.
-
-Raylan did not flinch.
-
-By reflex, he reached for it.
-
-The Chaos Energy did not behave like mana. It was thicker, heavier, filled with jagged edges that should have shredded his channels. But as it flowed into his core, it twisted, and then settled.
-
-It did not overwrite his mana. It wrapped around it.
-
-His next step felt different. Lighter and heavier at once.
-
-A lunging Blight swung a chitinous limb toward his head. Raylan’s sword rose, almost on its own. The blade met the limb.
-
-The impact should have been a simple parry. Instead, the strike cleaved through the limb entirely, severing it at the midpoint. Dark ichor sprayed. The creature reeled.
-
-Raylan blinked.
-
-That was… more than intended.
-
-He shifted his grip, feeling the altered weight of his own aura. Strikes that should have simply deflected now tore. Thrusts meant to wound punched through bone.
-
-Chaos Energy, now interwoven with his mana, amplified everything. There was no gain in subtlety, no new technique, only raw increase.
-
-Kale noticed.
-
-"Do not fall behind!" Kale shouted at his own men, misreading the cause. "If that commoner brat can press forward, you can too!"
-
-But not everyone misread it.
-
-Hidden among the Academy students near the rear of the line, a figure watched with unblinking attention.
-
-He wore the same grey cloak as the others, hood up, stance modest. In a crowd, he looked unremarkable. But his movements were a fraction too smooth, his weight too evenly distributed, like he was holding back.
-
-The wooden doppelganger’s false eyes tracked Raylan’s every motion.
-
-Within the shell of flesh-like wood, runes glowed faintly.
-
-There, the construct noted silently. He is drawing in Chaos Energy without backlash. Chaos Heir.
-
-A little farther away, on a small rise of torn earth, another gaze fixed on Raylan.
-
-This one belonged to a demon.
-
-The Rank 4 invader stood tall and upright, body encased in a carapace of blackened metal-like plates engraved with faintly burning markings. Its eyes were narrow slits of simmering orange. It carried no visible weapon; its arms and the bone-like ridges along its forearms were enough.
-
-It watched Raylan’s enhanced strikes with clear interest.
-
-"That one," it murmured in an unnatural tongue. "The lord wants those."
-
-It stepped forward.
-
-The battle did not pause to make room for these realizations.
-
-A tremor ran through the ground.
-
-Several defenders stumbled as the earth beneath their feet shifted. Cracks spiderwed across the trampled grass. One of the forest spirits took a half-step back as the soil near its rooted feet sank.
-
-"Subterranean shift!" Aelindra shouted. "Watch your footing—"
-
-The warning came too late for one particular patch of churned ground.
-
-It gave way entirely.
-
-Raylan’s next step met empty air.
-
-The earth cracked and collapsed under him, chunks of soil and stone dropping into a dark void that yawned where the valley floor should have been solid. The force of his pivot carried him forward and down before he could arrest his momentum.
-
-He fell.
-
-The Rank 4 demon’s eyes brightened.
-
-Without hesitation, it followed, leaping into the collapsing section with unnatural grace. Its body blurred as it slipped through the dust and falling debris.
-
-Above, Aelindra’s head snapped toward the sudden sinkhole.
-
-She felt Raylan’s mana signature vanish from the surface layer in an instant, snuffed from her battlefield sense as if swallowed.
-
-"Raylan," she hissed.
-
-Her grip tightened on her staff. She took one step forward, already beginning the motion that would send her toward the gap.
-
-A gust of mana-laden wind swept across her path.
-
-"Hold your line, Instructor," a voice from the Guild command called sharply. "If you break now, the formation will fold."
-
-Her back muscles tensed. For a heartbeat, she looked ready to ignore the order.
-
-Then she forced herself to stillness, jaw clenched.
-
-From where Valen stood, the entire sequence was visible in glimpses between bodies and forest spirits: a collapsing patch of ground, a flash of Raylan’s cloak vanishing, Aelindra’s aborted step.
-
-He watched her, then glanced at Amber.
-
-She caught the look.
-
-Amber’s brows rose slightly. Then her lips curved in a faint, wry smile.
-
-"Go," she said. "My hero."
-
-Her tone was light, almost teasing, but her eyes were serious.
-
-"You hold this position," Valen said. "You have more presence here than I do."
-
-"Trying to flatter me at a time like this?" she replied. "Go before I change my mind."
-
-He nodded once. "Ration your mana from now on."
-
-Without further words, Valen broke from their segment of the line, angling toward the collapsing ground. The chaos of battle hid his movement; in this mess, one more grey cloak shifting position drew little attention.
+So Valen pulled up his hood and ran along the back of the line towards the hole. Nobody stopped him. In all this smoke, he was only one more gray cloak, and everybody had something more urgent to look at.

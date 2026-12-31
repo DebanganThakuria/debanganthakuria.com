@@ -5,214 +5,198 @@ chapterTitle: "Princess"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The next morning, Valen woke before dawn.
+Valen woke up before dawn the next morning. The attic was still dark, with only a faint gray light in the window. He washed himself with the water he had brought up the night before, which was so cold that it woke him up completely. After putting on some comfortable clothes, his sturdy boots and the gray cloak of the Academy, he climbed down the ladder.
 
-The attic was still dark, the dormer window showing only the faintest hint of grey on the horizon. He bathed using the basin he’d prepared the night before (cold enough to sharpen his thoughts) and dressed in his grey Academy cloak over comfortable clothes and sturdy boots.
+Somebody was already sitting at the dining table.
 
-Descending the ladder, he found someone already sitting at the dining table.
+"Oh! You are awake," he called out cheerfully. It was the same voice that had come out of the automaton yesterday. "I thought I would have to send the automaton up to wake you."
 
-Not someone. Something.
+Valen stopped on the last step. The voice sounded almost like a child's, but its owner was certainly not a child. His head was slightly too large for his body, and so were his eyes. His arms and legs were short, but as muscular as a blacksmith's. There was something sharp and clear about his face, like it had been cut out of crystal.
 
-“Oh! You’re awake,” a childlike voice called out cheerfully. “I thought I’d have to send the automaton up to wake you myself.”
+*He is a dwarf,* Valen realized. *An actual dwarf!*
 
-Valen paused on the bottom step. The voice. The same one from yesterday controlling the automaton.
+"Come, come! It made Sunrise Grain Porridge with Honeyberries today," said the dwarf, pointing at a steaming bowl. "It is quite edible if you follow the recipe. My earlier models had some... issues with that."
 
-The figure at the table wasn’t a child. Up close, the proportions were wrong: head slightly too large, eyes wider than normal, limbs shorter but with adult musculature. A dwarf, Valen realized, though the term felt inadequate. The features carried a strange quality, almost crystalline in their sharpness.
+The porridge smelled wonderful, like warm grain and cinnamon. On top floated golden honeyberries, whose skins were so thin that he could see the seeds inside.
 
-“Come, come! The automaton made Sunrise Grain Porridge with Honeyberries.” The dwarf gestured at a steaming bowl. “It’s actually edible when you follow the recipe properly. My earlier models had… calibration issues.”
+"Good morning, senior," said Valen and sat down across from him. "I forgot to ask for your name yesterday."
 
-The porridge smelled incredible: warm grain with hints of cinnamon and something floral. Golden honeyberries floated on top like tiny suns, skins translucent enough to show the seeds within.
+"Just call me Rock."
 
-“Ah, good morning, senior.” Valen sat across from him, accepting the bowl. “I didn’t ask your name yesterday.”
+"Rock?"
 
-“Just call me Rock.”
+"Yes! It's a good name, isn't it? It is short, and nobody ever forgets it." When Rock grinned, his teeth turned out to be rather pointed. "Here, take some more." He pushed the serving dish across the table with one finger. It was a very heavy dish.
 
-“Rock?” Valen repeated, testing the simplicity.
+Valen tried the porridge. The berries burst in his mouth, just sweet enough to go with the grain. "This is excellent."
 
-“Yeah! Good name, isn’t it?” Rock grinned, teeth a shade too sharp. “Short, memorable, hard to forget. Here, take some more.” He slid the serving dish closer with surprising strength.
+"The automaton is good with temperatures," said Rock proudly. "By the way, they have cleared away the fog this morning, so you will finally be able to see the campus. It is much easier for the new students to find their way like this."
 
-Valen tasted the porridge. The honeyberries burst with balanced sweetness over nutty grain. “This is excellent.”
+Valen put down his spoon. "They can control the fog?"
 
-“Automaton’s good with temperature regulation.” Rock nodded. “Anyway, they cleared the fog this morning, so you can actually see the main campus after classes. Makes navigation much easier for new students.”
+"Well, they put it there in the first place," said Rock. "You probably don't know about Formations yet. It is one of your fundamentals. There is a massive one that covers this entire campus. They say that it is there to detect intruders." He shrugged. "But who actually believes that?"
 
-“They can control the fog?” Valen kept his tone neutral, but his attention sharpened. Environmental manipulation on this scale…
+*One Formation covers the entire forest?* thought Valen. *Then they could control anything in here, not just the fog.*
 
-“Yeah, well, they installed it in the first place.” Rock looked up, eyes glinting with amusement and mild warning. “You might not know about Formations yet; it’s one of your fundamentals. There’s a massive one covering the entire headquarters campus. They claim it’s for detecting intruders, but…” He shrugged. “Who actually believes that?”
+"The real question is what else it does," said Rock, getting up to clear away his bowl. "Nobody likes to talk about that part."
 
-A formation large enough to cover this entire forest city. Valen filed the information carefully. Which means everything here (the fog, the atmospheric effects) could be artificially controlled.
+Valen kept quiet, but he made a mental note to read about Formations as soon as possible.
 
-“The real question,” Rock continued, standing to clear his bowl, “is what else the formation does that they don’t talk about.”
+"You should finish your breakfast soon and go to the main hall in the tower," Rock advised him. "All the new students have to go there to find out about their courses."
 
-Valen said nothing, but mentally added "research formations extensively" to his priority list.
+"Yes, senior. Thank you."
 
-“Complete your breakfast soon and head to the main hall in the tower,” Rock advised. “All new students gather there for course assignment.”
+"Oh, and I am leaving today! I have some research to do at the Labyrinth Campus." Rock pointed at the kitchen, where the automaton was standing motionless beside the stove. "Don't worry, I will leave Cooking Automaton Mark I here with you. Once you have learned some basic Ancient Praxian runes, you can control it yourself. Just do not try to change the enchantments before you have passed Enchanting Fundamentals. The last student who tried that is fine now, but we needed a new kitchen."
 
-“Yes, senior.”
+"I will keep that in mind," said Valen. "Have a safe journey, senior."
 
-“Oh, right! Today I’m leaving the main campus. Research trip to the Labyrinth Campus.” Rock gestured toward the kitchen where the brass automaton stood motionless. “Don’t worry, I’m leaving Cooking Automaton Mark I here. Once you learn basic Ancient Praxian runes, you’ll be able to control it yourself. Just don’t try re-enchanting it until you’ve passed Enchanting fundamentals. Last student who tried that… well, let’s just say the explosion was memorable.”
+---
 
-Valen left the dorm mansion with the familiar mix of confusion and anticipation that seemed to define Academy life.
+Outside, the campus looked completely different from yesterday.
 
-The campus had transformed overnight.
+Without the fog, Valen could finally see how large it was. It really had been a city once. There were mansions in every direction, with overgrown roads between them. Ivy was hanging from the walls, and some of the roofs had fallen in long ago. But here and there, a house looked as good as new, with smoke coming out of the chimney and a magical light in the windows. It was as if the city had died, and only the parts that were needed had been brought back.
 
-Without the concealing fog, the true scope of the grounds became apparent. It was an ancient city, or the skeleton of one. Mansions in varying states of preservation stretched in all directions, connected by overgrown pathways that suggested original planning now half-reclaimed by forest. Ivy draped stone facades. Trees grew through collapsed roofs. Yet some buildings looked recently maintained, windows glowing with magical light, smoke rising from functional chimneys.
+Far away, a tall tower rose above the trees, so Valen walked in that direction. Built of a very dark stone, it had at least twenty floors. There was something odd about its shape as well. Sometimes it looked quite close, and a few steps later, it was further away than before.
 
-Like a civilization that died and was partially resurrected, Valen thought, following the silhouette of a tall tower in the distance.
+"Are we going the right way?" Valen asked after a while.
 
-The tower dominated the skyline, easily twenty stories, built from dark stone that seemed to absorb light. Its architecture was wrong somehow, the proportions creating optical illusions that made it appear both closer and farther than it actually was.
+"We are, Master. I am as confused as you are," said Iris.
 
-As Valen approached, the grounds opened into a large clearing paved with ancient cobblestones.
+Finally, the trees opened up into a large clearing paved with old cobblestones, and Valen stood still in surprise. There was a market around the bottom of the tower.
 
-What he found there wasn’t what he’d expected.
+Dozens of stalls made of wood and canvas were packed together, with narrow alleys between them. There were older students in cloaks of various colors, ordinary merchants, and a lot of new students in gray, who were staring at everything just like he was.
 
-The base of the tower had become a marketplace.
+"Core Crystals! Fresh from the hunt! Best prices in the Academy!"
 
-Dozens of makeshift stalls constructed from canvas tents filled the clearing, creating narrow alleyways between vendors. The crowd was a mix: older students in colored cloaks, common merchants hawking wares, and scattered clusters of new students identifiable by grey cloaks and wide-eyed expressions.
+"Rare herbs, picked under the full moon!"
 
-The soundscape struck first. Vendors calling out prices for Core Crystals, rare herbs, enchanted trinkets. Students haggling. The sizzle of street food prepared with Fire spells. Somewhere, an automaton demonstrated capabilities with mechanical precision while its creator shouted about “revolutionary efficiency improvements.”
+"That was last month's full moon, you crook!"
 
-“Master, master!” Iris’s voice chimed, barely containing excitement. “In one of those stalls, the main protagonist acquires a mysterious and powerful Soul Crystal that appears ordinary! It happens during the first week!”
+A man was frying meat on skewers with a Fire spell, and it smelled delicious. Next to him, a merchant was showing off an automaton that could polish shoes. While he was shouting about its revolutionary efficiency, it was slowly polishing a hole into his boot.
 
-Protagonist luck. Valen kept his expression neutral while navigating the crowd. “Let’s not interfere with his destiny. The main character needs to be strong enough to handle the actual plot.”
+"Master, Master!" said Iris excitedly. "In one of these stalls, the protagonist is going to find a Soul Crystal that looks perfectly ordinary, but is actually very powerful! It will happen in the first week!"
 
-“Hehehe, I know! I’m just excited to be here!”
+"Then let's not touch it," said Valen. "He needs it more than I do. After all, he is the one who has to save the world."
 
-“Same.” He allowed himself the ghost of a smile. “We can explore the stalls later. First, the notice boards.”
+"Hehehe, I know! I am just excited to be here!"
 
-He wove through the alleys with practiced efficiency and reached the tower’s entrance. The base level was a massive hall, easily a hundred meters across, filled with administrative counters, information boards, and clusters of students receiving course assignments.
+"Me too," said Valen with a smile. "We can look at the stalls later. Let's find the notice boards first."
 
-Inside, the architecture impressed more than the exterior. Vaulted ceilings stretched impossibly high, covered in slow-shifting murals that depicted magical theory through animated illustrations. Floating orbs of light drifted overhead like artificial stars. The floor was polished stone inlaid with metallic runes that pulsed with faint blue luminescence.
+Squeezing through the alleys, he entered the tower. The ground floor was a single enormous hall, at least a hundred meters across, with counters all along the walls and long lines in front of them.
 
-This feels like standing inside a machine, Valen observed, noting how every surface carried purpose beyond decoration.
+The ceiling was so high that he had to put his head back to see it. It was covered with paintings that slowly moved and explained how magic worked. Beneath it, balls of light were drifting around like little stars. Lines of metal runes, which were set into the stone floor, were pulsing with a pale blue light.
 
-He didn’t push deeper into the administrative chaos. Iris, unseen, flitted through the space, recording, sorting notices, and presenting essentials on translucent screens only he could see.
+*It feels like we are standing inside a machine,* thought Valen.
 
-Official notices and protocols:
+Instead of pushing through the crowd, he leaned against a quiet part of the wall. Iris could do it much better, since she was invisible and did not have to wait in line. She flew from one board to the next and put all the notices on a screen that only he could see.
 
-Teleportation gates: access list available at Counter 1.
+The old ones were mostly rules.
 
-Dueling permitted only in designated areas.
+*Teleportation gates: ask at Counter 1 for the access list.*
 
-Soul Crystal trading requires official documentation.
+*Duels are only permitted in the designated areas.*
 
-Unauthorized Formation tampering punishable by expulsion.
+*Trading in Soul Crystals requires official documents.*
 
-(...)
+*Anybody who tampers with the Formations will be expelled.*
 
-New students restricted to headquarters campus until passing the fundamentals examination.
+*New students may not leave the headquarters campus until they have passed the fundamentals examination.*
 
-Newer notices:
+Below that were the newer ones.
 
-STIPEND NOTICE: New students receive one Core Crystal every ten days for the first year. Collect from Administration Counter 7.
+*STIPEND: In their first year, new students will receive one Core Crystal every ten days. Please collect it from Counter 7.*
 
-Finally, some income, Valen thought.
+"Finally, some income!" said Valen. He had been broke for far too long.
 
-TEXTBOOK DISTRIBUTION: Required texts available on Library First Floor. New students must collect within the first ten days.
+*TEXTBOOKS: The required books are available on the first floor of the library. New students must collect them within the first ten days.*
 
-Valen glanced upward. Through the open central shaft, multiple levels spiraled above: the tower library, vast enough to dwarf Duke Ashford’s entire collection.
+Valen looked up. Through a wide opening in the middle of the ceiling, he could see one floor of books after another, winding up into the tower. His grandfather's library would have fit into a corner of it.
 
-FUNDAMENTAL EXAMINATION REQUIREMENTS:
+*This is going to be fun,* he thought.
 
-All new students must demonstrate competency in six core subjects and one optional subject:
+*FUNDAMENTALS EXAMINATION: All new students must pass the following six subjects. The seventh is optional.*
 
-Fundamentals of Spellcasting
+*Fundamentals of Spellcasting*
 
-Ancient Praxian Runes
+*Ancient Praxian Runes*
 
-Potioncraft and Hearbology Basics
+*Potioncraft and Herbology Basics*
 
-Biology and Taming Magic Beasts
+*Biology and Taming of Magic Beasts*
 
-Formation Theory
+*Formation Theory*
 
-Enchanting Fundamentals
+*Enchanting Fundamentals*
 
-Unarmed Combat Arts (optional)
+*Unarmed Combat Arts (optional)*
 
-Students who fail to pass the comprehensive examination after two years will be expelled.
+*Any student who has not passed after two years will be expelled.*
 
-Valen absorbed the information methodically. Six subjects. Most students take over a year to pass. Father expects me to do it in half while also learning Lightning Bolt.
+"Six subjects," said Valen. "Most people need more than a year for them. And Father wants me to do it in half a year and learn Lightning Bolt as well."
 
-Challenging, but not impossible, especially with Iris’s Dream Learning.
+"With Dream Learning, it should be possible, Master," said Iris. "You may have to take a lot of naps."
 
-He was leaning against a quieter stretch of wall, reviewing Iris’s compiled summaries, when someone called out.
+"I think I can manage that."
 
-“Valentine Ashford?”
+He was still reading through the notices when somebody spoke to him.
 
-The voice was female, clear and direct, carrying the kind of authority that expected acknowledgment.
+"Valentine Ashford?"
 
-Valen looked up.
+It was a woman's voice, clear and direct. She sounded like a person who was used to getting an answer.
 
-The young woman approaching him was taller than expected, meeting his eyes almost directly. Golden-blonde hair tied back in a braided ponytail.
+Valen turned his head. The young woman in front of him was almost as tall as he was, with golden-blonde hair in a braided ponytail. She was wearing the same gray cloak as all the new students, but there was thick leather around her forearms, and her gloves had no fingers. Judging by the worn grip of the saber on her belt, she had to be using it a lot.
 
-She wore the standard Academy uniform (grey cloak, practical boots), but small modifications marked someone who had actually fought. Reinforced leather on the forearms. Fingerless gloves for spellcasting mobility. A well-maintained saber hung at her hip, the worn grip suggesting regular use rather than decoration.
+But the first thing he noticed was her eyes. They were a bright amber color, and right now, there was a golden light in them.
 
-Her eyes were the first thing he noticed: bright amber, sharp with intelligence, and with challenge.
+She was trying to see through him. Since Valen knew about it from the novel, he just stood there and held her gaze, curious what she would find.
 
-No. To be precise, her amber eyes carried a golden glow, not just color but something magical.
+After a few moments, the light in her eyes went out. She frowned, but only very briefly.
 
-She was trying to read him. To see through whatever façade he might be wearing.
+*Princess Amber Lumis,* thought Valen. *And that was the eye power of the imperial family.*
 
-Valen’s face remained calm, analytical. There was nothing to hide; he simply observed her observing him, a symmetrical moment of mutual assessment.
+It was also the princess from his mother's letter. He decided that it would be best not to think about that now.
 
-After a heartbeat, her eyes dimmed. Frustration crossed her features, controlled and fleeting.
+"Yes, that's me," he said calmly. "How can I help you, Princess?"
 
-Princess Amber Lumis. The eye powers of the royal family.
+"Just Amber," she said. "Titles take too long."
 
-“I am,” Valen replied evenly. “How can I help you, Princess?”
+"Then just Valen."
 
-Her expression flickered.
+In silence, she studied how he was standing, and then his hands.
 
-“Just Amber,” she said, less humility than practicality. “Titles are distracting.”
+"I have heard some interesting things about you," she said. "You used a recommendation slot, so you did not have to fight in the forest. But they also say that you did something at your family's competition that nobody had ever seen before. Some people say that you have a huge amount of mana. Others say that it recovers very quickly."
 
-“Then just Valen.”
+It was all said very politely, but Valen understood her well enough. She had fought for her place, and he had not.
 
-They stood in silence, each measuring the other.
+"People like to exaggerate," he said.
 
-She’s still evaluating me, Valen noted: the slight tilt of her head, weight balanced, stance ready. Looking for weakness or confirmation of expectations.
+"I would like to see it for myself."
 
-“I heard interesting things about you,” Amber said at last. “Used a recommendation slot. Skipped the practical examination entirely. But you demonstrated something unprecedented during your family’s advancement ceremony: large mana capacity, or maybe high regeneration rate, depending on the rumor.”
+"Why?"
 
-Her tone was neutral, but the implication was clear: You avoided danger while I fought for my place. Now prove you deserve respect.
+"Because I want to know if you are just another spoiled noble with good connections," said Amber, "or if there is more to you than that."
 
-“The rumors exaggerate,” Valen said calmly.
+*At least she is honest about it,* thought Valen. In fact, he found it rather refreshing. "That sounds like a challenge."
 
-“I’d like to see it.”
+"It is one." She kept her hand off her saber, but she clearly wanted to draw it. "We are both new here, and the Academy has practice grounds. I thought that we could have a friendly match."
 
-Direct. No pretense. Refreshing.
+Valen thought about it. If he refused, she would believe that the rumors about spoiled nobles were true. If he accepted, he would have to show some of his secrets to a princess who could see through people. On the other hand, she had come straight to him and asked. It would be a shame to answer that with an excuse.
 
-“Why?”
+"I saw the practice grounds on my way here," he tried. "They were full."
 
-Amber’s eyes narrowed slightly. “Because I’m curious whether you’re another pampered noble coasting on connections, or if there’s substance behind the reputation.”
+"Then we will find a corner," said Amber. "Let's go."
 
-There it is. Valen kept his expression unchanged. “That sounds like a challenge.”
+"I still have to pick up my books."
 
-“It is.” Her hand didn’t move toward the saber, but her posture shifted, readiness disguised as casual conversation. “The Academy has practice grounds. We’re both new students. A friendly demonstration seems… appropriate.”
+"The books will still be there later," she said, having already turned around. "Come on!"
 
-Valen considered. Refusing would confirm her suspicions. Accepting meant showing cards he preferred to keep close.
+Valen looked at Iris, who was hiding a smile behind her tiny hands. With a sigh, he followed the princess.
 
-But the directness appealed. No political games. Honest evaluation.
+Leaving the tower, they walked along an old road under the trees. Before long, they could hear the clang of practice swords and the crackle of spells. Behind a tall hedge, the training grounds were built on several levels. There were circles of loose earth for duels, long lanes for spells, and targets covered in runes.
 
-“The practice grounds were occupied when I passed them,” Valen said.
+A crowd had already gathered around one of the circles. Amber pushed her way to the front, where she suddenly stopped. Valen looked over her shoulder.
 
-Amber held his gaze for a long moment. “Let’s go. We’ll find a corner.”
+Raylan and Prince Cassian were standing across from each other in the ring.
 
-“I still need to pick up books.”
+Cassian moved first. He was very quick and drove Raylan back with one slash after another, trying to take the middle of the ring.
 
-“You can do that later,” she said, already turning. “Come on.”
-
-They moved through the tower’s hall and out into filtered daylight. The city-forest breathed around them: old stone, damp earth, leaves whispering above. The clang of practice steel and the distant crackle of spells grew clearer as they approached the training fields.
-
-They rounded a hedge and the grounds opened in tiers: grounds with lose earth for duels, warded lanes for spell projection, reinforced targets bound in runes. 
-
-A crowd had already formed around the dueling area.
-
-Amber stopped.
-
-Valen followed her gaze.
-
-Raylan and Cassian faced each other across scored sand.
-
-Cassian moved first, fast, cutting angles with sharp, slashing offense that pressed for center control.
-
-Raylan yielded a half-step, then another, heel drawing tight arcs as if measuring reach. When Cassian over-committed to close off Raylan’s flank, Raylan took space back in a clean line and punished the opening with a precise thrust that forced a stagger and reset. Efficient. No theatrics.
+Raylan took half a step back, and then another one. He was quite calm, as if he was only measuring how far the prince could reach. When Cassian went slightly too far to the side, Raylan got what he had been waiting for. He stepped straight into the gap and thrust his sword forward, making Cassian stumble back.

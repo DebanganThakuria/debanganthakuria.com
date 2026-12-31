@@ -5,242 +5,196 @@ chapterTitle: "The Entrance Examination"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The next day arrived shrouded in darkness. Thick fog had enveloped the grounds like a suffocating blanket, reducing visibility to less than five meters. The air carried an unnatural chill that had nothing to do with temperature; something in the atmosphere felt ominous, expectant.
+The next morning, there was such a thick fog around the mansion that one could hardly see further than five meters. It was very cold, and the forest was completely silent. Not even the birds were singing.
 
-Despite the conditions, thousands of students had gathered in front of the mansion, standing in tense silence. The fog swirled around them, turning their forms into shadowy silhouettes that appeared and disappeared as the mist shifted.
+In spite of this, thousands of students were standing in the square before sunrise. From above, they were only gray shadows that appeared and disappeared as the fog moved.
 
-A voice suddenly pierced through the fog: deep, amplified by magic, resonating in everyone's ears simultaneously despite the dampening effect of the mist.
+Suddenly, they heard a deep voice. It was amplified by magic, so all of them could hear it equally well, but nobody could tell where the speaker was.
 
-"All registered participants will now undertake the practical combat examination. Unlike previous years, this year features a single unified test."
+"All registered participants will now take the practical combat examination," the voice announced. "In previous years, there were several rounds. This year, there will only be one test. You will enter the Dawn Forest and hunt monsters. Some of them carry a token on their bodies, and you must bring one back. There are five thousand tokens in the forest, and more than eight thousand of you."
 
-The speaker remained invisible, hidden somewhere in the fog. The disembodied quality of the announcement made it feel almost omniscient.
+Valen was watching from his window on the third floor. *So at least three thousand of them will fail, no matter how good they are,* he thought. *That's rather harsh.*
 
-"You will enter the Dawn Forest to hunt monsters and retrieve the tokens attached to their bodies. Five thousand tokens have been distributed throughout the woods. With over eight thousand registered participants, conflict is inevitable."
+The students murmured among themselves, and some of them quickly moved closer to each other. The first alliances were already being made.
 
-Three thousand will fail before they even encounter a monster, Valen observed from his third-floor window. The Academy's already culling the weak.
+"You are strictly forbidden from killing another student," the voice continued. "We will be watching the entire forest. Anybody who does it will be disqualified and thrown into the dungeons of the Academy. You are also forbidden from taking more than one token. Once you have one, return here immediately for the written examination. The final test will be held tomorrow."
 
-A murmur rippled through the assembled students. Valen noticed several groups edging closer together, forming alliances before the test even began.
+There was a short pause.
 
-"Lethal force against fellow examinees is strictly prohibited," the voice continued, harder now. "We will be actively monitoring all areas. Anyone caught killing another student will be immediately disqualified and imprisoned in the Academy dungeons."
+"If you are lost, or if you want to give up, say your full name out loud, and a rescue team will come for you. But they may not always arrive in time. The monsters will not hold back, and some of you could die today. If you wish to withdraw, you can do so now. There is no shame in it."
 
-Criminal prosecution, Valen noted. They're making it very clear.
+Nobody moved.
 
-"Acquiring more than one token will also result in disqualification. Once you obtain a token, return here immediately to take the written examination, the second phase of admission. The final test will be held tomorrow."
+*Of course not,* thought Valen. *They have prepared for years and traveled all this way. Nobody wants to be the first one to walk out in front of eight thousand people.*
 
-"If you become lost or wish to withdraw, speak your full name aloud. Rescue teams will extract you. However..."
+"The examination ends when the fog is gone," said the voice. "Most of the monsters are Rank 1. However, we have also released about one hundred Rank 2 monsters. The stronger the monster you kill, the higher you will be ranked. You may work together, but it will lower your score, as we want to know what you can do by yourself."
 
-The voice paused, letting tension build.
+*They let Rank 2 monsters into an entrance exam?* Valen frowned. *They are really expecting some of them to die.*
 
-"Even with these precautions, there is a real possibility of death. The monsters will not hold back. If you wish to withdraw, do so now. No shame attaches to choosing survival over glory."
+"Begin."
 
-Silence. Not a single person moved from the crowd.
+Eight thousand students ran into the forest at once. It was so loud that the window shook. Within a minute, the fog had swallowed all of them. Marcus, who had been one of the first, had walked in quite calmly, like a man on his way home.
 
-Of course not, Valen thought. After traveling here, after preparing for years, backing out now would mean admitting defeat before even trying. Pride won't let them.
+Somewhere among them was also Raylan Cross, the real protagonist of the story. After reading a hundred chapters about him in his previous life, Valen was now going to see him with his own eyes.
 
-"The examination ends when the fog dissipates," the voice announced. "If you have not acquired a token by then, you are automatically disqualified. Regarding the monsters: the forest contains primarily Rank 1 creatures. However, approximately one hundred Rank 2 monsters have also been released. Your final ranking will be determined by the difficulty of your kills."
+"Are you in position, Iris?" he asked.
 
-Rank 2 monsters in an admission test, Valen frowned slightly. They're expecting casualties.
+"Yes, Master!" she answered cheerfully in his mind. "The extended range is working perfectly. I can even reach the center of the forest."
 
-"Collaboration is permitted but will negatively impact individual rankings. Your final score reflects personal achievement, not group success."
+They had worked on it during the journey. At first, Iris could only move eight hundred meters away from Valen, which was not nearly enough for a forest like this. So on the way here, while the others thought that he was sleeping in his carriage, Valen had broken the other two necromancer crystals and freed the spirits inside them as well. The first spirit was connected to him, the second one to the first, and the third one to the second. Each of them added about eight hundred meters, so that together they could reach almost two and a half kilometers.
 
-The voice dropped to a tone of finality: "Begin."
+Unfortunately, three was the limit for now, since his Mana Sharing was still a low-level spell and could not supply any more of them. But it was enough for today.
 
-The crowd surged forward like a breaking dam: eight thousand students flooding into the forest in a chaotic wave of movement and sound. Within moments, the fog swallowed them completely.
+Three translucent screens appeared in the air in front of Valen, one for each spirit. Considering the fog, the picture was surprisingly clear.
 
-Valen watched from his window as the last stragglers disappeared into the tree line. Marcus had been among the first wave, moving with the confident stride of someone who'd trained for this his entire life.
+With a warm cup of tea in his hand, Valen sat down in his chair and made himself comfortable.
 
-Somewhere in that mass was also Raylan Cross, the actual protagonist whose story Valen had read in another life.
+*If only I had some popcorn,* he thought.
 
-And now I get to watch it unfold in real-time.
+---
 
-"Are you in position, Iris?" he asked quietly.
+High above the forest, six people in the brown robes of the Academy were standing on hexagonal platforms that floated in the air. Each of them had come from a different department. From their wide circle, they could see the entire forest, or at least the fog on top of it.
 
-"Yes, Master," her cheerful voice replied in his mind. "The extended range is working perfectly. I can reach the forest's core area."
+"Excellent. All the departments have sent somebody," said the oldest of them. "I am Vecta, the head of the Divination Department. I have placed my observation points all over the forest, so let us have a look."
 
-That had been their project during the journey: a solution to Iris's limited operational range. Originally, she could only manifest within eight hundred meters of Valen. Useful, but restrictive.
+He waved his hand, and an enormous crystal-clear sphere appeared between the platforms. It was fifteen feet across. As Vecta poured his mana into it, a map of the forest took shape inside, drawn in pale blue light. It was full of small white dots, each of which was a student. Whenever one of the instructors watched a dot for long enough, the sphere showed that place up close, with the trees, the fog, and the student running for his life.
 
-The breakthrough had come from studying the other two necromancer Soul Crystals Theodore had given him. They'd spent hours during the carriage ride systematically freeing each spirit and strengthening them to act independently. The first spirit connected to Valen. The second connected to the first. The third to the second.
+"I have never seen Divination on this scale," whispered one of the instructors. "How much mana does it cost?"
 
-Each spirit acted as a relay, extending Iris's operational range by approximately eight hundred meters per link. With three spirits, they reached roughly two and a half kilometers. However, Valen had realized that this was his current limit. Adding more would not be feasible; he wouldn't be able to share mana using his low-level Mana Sharing spell. It would have to be upgraded eventually.
+"More than I would like to say. But the Academy can afford it," replied Vecta, whose hearing was still very good.
 
-Three relays is the current limit, Valen acknowledged. But that's enough for today.
+The youngest of them, a woman with sharp eyes, leaned forward and pointed at the map. "Look at that group. They are moving in formation, even in this fog. Somebody has already taken command there. I would like to have him for the Combat Department."
 
-Three translucent display panels materialized in the air before him, each showing the perspective of a spirit Iris was controlling. The images were crisp, showing different sections of the fog-shrouded forest in surprising detail.
+"I am not impressed by a group," said a large man with a very deep voice. "Show me somebody who fights alone against something stronger than himself. That is where you find real talent."
 
-Valen settled into his chair with a warm cup of tea.
+"Or real stupidity," somebody muttered.
 
-If only I had popcorn.
+"They are often the same thing," said Vecta, amused. "Let us watch. I am sure we will find somebody interesting today."
 
-High above the forest canopy, six figures stood on translucent hexagonal platforms that hovered motionless in the air. Each wore the brown robes of Academy instructors, their faces hidden beneath deep hoods. The platforms were positioned in a wide circle, giving them overlapping views of the entire examination area.
+---
 
-One figure stepped forward, raising a hand. "Excellent. All departments have sent their representatives." The voice was elderly, carrying the weight of experience. "I am Vecta, head of the Divination Department. I have established monitoring points throughout the forest."
+Deep in the forest, the fog was even thicker. It also played tricks with the sound. A branch that broke right next to them was hard to hear, while a scream from far away was perfectly clear.
 
-He made a sweeping gesture, and the air before him rippled. A massive scrying sphere materialized, a perfectly transparent orb fifteen feet in diameter that floated between the six platforms. Its surface was smooth as glass, but as Vecta channeled mana into it, images began appearing inside.
+Raylan Cross was running through the bushes with a young woman right beside him. Although her expensive clothes were torn and dirty, she was holding her rapier like somebody who knew how to use it.
 
-The sphere's interior transformed into a three-dimensional map of the forest, rendered in ghostly blue light. Hundreds of small white dots moved through the map, each one representing a student.
+"How many of them are there?" she asked, out of breath.
 
-But the true marvel was the detail. By focusing on any dot, the sphere zoomed in to show actual footage of that area: trees, fog, students running or fighting, all displayed as if viewed through crystal-clear water.
+"Four. They are still behind us," said Raylan without turning around. He could feel the mana of the people around him, even without seeing or hearing them. There were three Rank 1 Warriors and one Rank 1 Mage, who were staying close together. They had clearly done this before.
 
-"Divination magic at this scale," one instructor whispered, impressed despite himself. "The mana cost must be terrifying."
+The young woman was Lady Elara Montclair, the youngest daughter of Count Montclair. While they were running, she had told him the whole story. This year, her family had more new mages than recommendation slots, so many of them had to take the examination. She had entered the forest with her cousins and their guards, thinking that nothing could go wrong with so many people around her.
 
-"The Academy's treasury can afford it," Vecta replied, evidently having overheard. "This is, after all, our future we're screening."
+But as soon as they were in the fog, they had turned on her. She had known some of them since she was a child. They wanted to drive her out of the examination, so that there would be one less Montclair to compete with. They would have succeeded, too, if Raylan had not come out of the fog and knocked down the first two of them before they even noticed him.
 
-Another instructor, a younger woman whose hood had fallen back to reveal sharp features and calculating eyes, leaned forward, studying the moving dots with intensity. "That group there," she pointed. "Combat Department material. Notice how they're moving: formation discipline despite the chaos. Someone's already taken command."
+"Why are you helping me?" she asked him. She sounded grateful, but also rather suspicious. After such a morning, he could not blame her for it.
 
-"Numbers don't impress me," a third instructor rumbled, his voice deep as grinding stone. "Show me someone fighting alone against real odds. That's where you find true potential."
+"Because there were a lot of them and only one of you, and they attacked you from behind," said Raylan. "Besides, you are good with that rapier. It would be a shame if you failed because of something like this."
 
-"Or true stupidity," someone muttered.
+Elara thought about it. "Good. If you had said something heroic, I would have been more worried," she said. "Thank you. How much further do we have to run?"
 
-"Sometimes they're the same thing," Vecta said with dry amusement. "Shall we observe? I suspect today we will find some promising new blood."
+"Until they give up, or until we find a place that we can defend. To be honest, I don't think that either of those is very..."
 
-The six instructors settled into positions around the massive scrying sphere, each focusing on different sections of the examination grounds, watching as hundreds of individual dramas began to unfold in the fog-shrouded forest below.
+He stopped so suddenly that Elara almost ran into him.
 
-Somewhere Deep in the Forest
+"What is it?"
 
-The fog was thicker here, clinging to everything like damp cloth. Sound behaved strangely: muffled in some directions, eerily clear in others.
+"They went around us," he said quietly.
 
-Raylan Cross ran through the undergrowth with controlled urgency, his breathing steady despite the exertion. Behind him, a young woman matched his pace, her expensive travel clothes torn and dirtied but her rapier held with practiced ease.
+Four figures came out of the fog in a half circle and cut off their way. Their leader was a blond warrior with an arrogant face.
 
-"How many?" she gasped.
+"Say your name out loud and let the rescue team fetch you, my lady," he said. "And if you have found a token, leave it here."
 
-"Four. Still following." Raylan didn't look back. His awareness extended in a sphere around him, a constant sense of nearby mana signatures that had nothing to do with sight or sound.
+Although her hands were shaking, Elara raised her rapier. "I won't do it."
 
-Three Rank 1 warriors. One Rank 1 mage. Close formation. Experienced.
+"Then we will have to make you."
 
-Lady Elara Montclair, youngest daughter of Count Montclair, had thought entering the forest with a full entourage would guarantee success. Her family had produced a large number of new mages this year, all competing for limited recommendation slots.
+Raylan was counting. It was four against two. He could take one of them, or maybe two, before the others got to him. Elara was well trained, but these men were guards, who did this for a living.
 
-She hadn't counted on those same cousins and friends turning on her the moment they entered the fog.
+*This is going to hurt,* he thought.
 
-Betrayal stung worse than any blade. The ones she'd known since childhood had attacked without warning, intent on stealing her token and eliminating her. She would have failed the test if this stranger hadn't intervened, appearing from the fog with brutal efficiency, defeating her attackers before they could catch her.
+At that moment, he felt a fifth person in the fog, right behind the others. He had just looked in that direction when the guard at the very back fell over and stayed on the ground.
 
-"Why are you helping me?" she demanded, suspicion mixing with desperate gratitude.
+Behind him, a young man with silver hair and violet eyes was dusting off his dark robe. He seemed to have all the time in the world.
 
-"Because you were outnumbered and they fought dirty," Raylan replied simply. "Besides, you're clearly talented. Letting someone like you get eliminated would leave a sour taste in my mouth."
+"Good morning," he said with a smile. "I hope I am not interrupting anything important?"
 
-Practical, she noted. Not heroic. That's... actually more reassuring.
+"Who the hell..." The blond warrior spun around and swung his sword at him.
 
-"How much further?"
+But the stranger was already standing three feet to the left, as if he had been there the whole time. Reaching out, he jabbed two fingers into the side of the man's neck. The warrior's eyes rolled back, and he collapsed right on top of his own sword, which was fortunately lying flat.
 
-"Until they give up or we find somewhere defensible." Raylan's eyes scanned the fog constantly. "Neither seems likely right—"
+"Pressure points," said Elara, who seemed to know the technique.
 
-He stopped abruptly. Elara nearly crashed into him.
+"It is much cleaner than fighting," said the stranger. "And there is less to wash afterward."
 
-"What—"
+The remaining two guards looked at each other, turned around and ran back into the fog.
 
-"Ambush," he breathed. "They circled ahead."
+"I am Marcus Ashford," he introduced himself with a slight bow. "I will be joining the Combat Sorcery Department, if I pass this examination. May I ask who you are?"
 
-Shadows emerged from the fog on three sides, the pursuers forming a loose semicircle, cutting off escape routes with practiced efficiency. Their leader, a blonde arrogant-looking warrior, stepped forward with cold confidence.
+"Raylan Cross," said Raylan, lowering his fists, but not all the way. "I have not decided on a department yet. Thank you for the help."
 
-"Hand over the token and submit."
+"I am Elara Montclair. Thank you, sir."
 
-Elara raised her rapier, hands trembling slightly. "I won't—"
+"Montclair? Ah," said Marcus. "Let me guess. You entered the forest with your family, and it was the family that attacked you."
 
-"You'll shut up," the blonde warrior interrupted, "or die loudly. Your choice."
+Elara stayed silent, but her face was answer enough.
 
-Raylan's mind raced, calculating angles and odds. Four against two. He could take one, maybe two before being overwhelmed. Elara had training (her stance showed that much), but these were veterans.
+"I thought so. Noble families are exhausting. I should know, as I have one."
 
-This is going to hurt.
+"I am beginning to see that," said Elara dryly.
 
-Then something changed. The mana signatures shifted, and one of the guards suddenly dropped like a puppet with cut strings.
-
-A figure rose from where the guard had stood, brushing off his dark robes with casual indifference. Silver hair caught what little light penetrated the fog. Violet eyes assessed the situation with cold calculation.
-
-Marcus Ashford smiled. "I do hope I'm not interrupting anything important?"
-
-The guard captain whirled, weapon rising. "Who the—"
-
-Marcus moved. It wasn't speed exactly, more like he'd never been where the captain's strike landed and had always been standing three feet to the left. His hand shot out, two fingers jabbing precise points on the captain's neck.
-
-The man collapsed, eyes rolling back.
-
-"Pressure points," Elara noticed, recognizing the technique.
-
-"Much cleaner than actual combat," Marcus explained. "Less cleanup afterward."
-
-The remaining two guards exchanged glances, then bolted into the fog without another word.
-
-Silence settled over the small clearing.
-
-"Marcus Ashford," Marcus introduced himself with a slight bow. "Combat Sorcery Department, assuming I pass this tedious examination. And you are?"
-
-Raylan lowered his guard slightly but kept his stance ready. "Raylan Cross. Undecided on department."
-
-"Elara Montclair," the noble lady added, still processing what had just happened.
-
-Marcus's eyes flickered with recognition at her family name. "Montclair. Ah. Let me guess: family politics made you a target the moment you entered the forest?"
-
-Her expression confirmed it.
-
-"Predictable," Marcus sighed. "Noble families are exhausting. Just ask me."
-
-"I'm living it," Elara replied dryly.
-
-Marcus studied Raylan with more interest now, noting the quality of his stance, the way his eyes kept tracking movement that wasn't quite there. "You have mana sensitivity. Active scanning?"
+Marcus turned to Raylan with some interest. "You were looking at the exact place where I was hiding. Can you sense mana?"
 
 "Something like that."
 
-"Interesting." Marcus's smile widened slightly. "And you fought off four trained guards while protecting a stranger. Either remarkably noble or remarkably stupid."
+"Interesting. And you took on four trained guards for somebody you had never met. That was either very noble or very stupid."
 
-"Can't it be both?" Raylan countered.
+"Can't it be both?" asked Raylan.
 
-Marcus laughed with genuine amusement. "I like you. Most commoners are either too intimidated or too resentful to manage humor around nobles."
+Marcus laughed. "I like you. Most commoners are either afraid of nobles or angry with them. It makes it difficult to have a conversation."
 
-"Wait. Did you say your last name was Ashford?" Elara and Raylan gasped simultaneously.
+"Wait," said Elara suddenly. "Did you say Ashford?"
 
-Marcus didn't answer directly, instead glancing at the unconscious guards. "They'll wake in an hour or so. We should move. Unless either of you has a token already?"
+"As in Duke Ashford?" asked Raylan at the same time.
 
-Both shook their heads.
+Marcus just smiled and looked down at the two unconscious guards. "They should wake up in about an hour, so we had better move. Does either of you have a token already?"
 
-"Then we hunt together," Marcus decided. "Temporarily. Three is better than two, and frankly, you both seem competent enough not to slow me down."
+Both of them shook their heads.
 
-Elara bristled. "I don't think we should—"
+"Then let's hunt together, at least for a while," said Marcus. "Three are better than two, and I don't think that you will slow me down."
 
-"We should," Raylan interrupted quietly. "Those guards were Rank 1 warriors. There are Rank 2 monsters in this forest. Solo survival just became much less likely."
+"I am not sure that we should..." Elara began.
 
-She wanted to reject the idea. But practical sense won out. "...Fine. Temporary alliance."
+"I think we should," said Raylan quietly. "Those were only Rank 1 Warriors, and we had to run from them. There are Rank 2 monsters in here as well."
 
-"Excellent," Marcus said cheerfully. "Now, let's find some monsters to kill. I'm aiming for top-ten rankings, and that requires impressive kills."
+Elara was not happy about it, as she had already trusted enough people for one day. In the end, she sighed. "Fine. But only for now."
 
-As the three moved deeper into the fog-shrouded forest, none of them noticed the small translucent owl spirit that had been observing the entire encounter from a nearby tree branch.
+"Excellent!" said Marcus cheerfully. "Then let's find some monsters. I want to be in the top ten, so they had better be big ones."
 
-Elsewhere in the Forest
+The three of them walked off into the fog without noticing the small, translucent owl on the branch above them, which had been watching the entire time.
 
-The boy had fought well. Rank 1 mage, specializing in earth magic: solid fundamentals, decent tactical awareness. His mistake had been encountering a Rank 2 Skeleton Knight and thinking he could retreat.
+---
 
-Undead don't allow retreat.
+In another part of the forest, a boy was lying on his back in the moss.
 
-Now he lay motionless in a small clearing, blood soaking into the moss beneath him. The monster had already moved on, token clutched in its skeletal fingers as trophy.
+He had been a Rank 1 Mage who specialized in earth magic, and he had fought quite well. But then he had met a Rank 2 Skeleton Knight and thought that he could still run away from it. Since the undead do not get tired, nobody runs away from them for long.
 
-Death claimed him quietly. No final words. No dramatic last thoughts. Just the slow fade of consciousness into nothing.
+The Skeleton Knight had already moved on, with the token still in its bony fingers. The boy had died without calling out his name. Maybe he had forgotten to, or maybe he had been too proud. His spectacles were lying in the moss next to him.
 
-For several minutes, nothing moved in the clearing. The fog drifted. Distant sounds of combat echoed from other parts of the forest.
+For several minutes, nothing moved except for the fog.
 
-Then something around the boy's neck began to glow.
+Then something around the boy's neck began to glow. It was a small pendant that had been hidden under his shirt. The chain broke, and the pendant fell into the moss, which was wet with his blood.
 
-A small pendant, previously hidden beneath his shirt, pulsed with faint green light. The chain broke as the pendant fell, landing in the blood-soaked earth.
+It was a seed. Dark brown and as large as a thumbnail, it looked perfectly ordinary. When the blood touched it, it split open.
 
-It was a seed. Perfectly ordinary in appearance: dark brown, perhaps the size of a thumbnail. But as the boy's blood touched it, the seed split.
+A root pushed its way into the ground. Another one followed, and soon a dozen of them were spreading in every direction. They crawled over the boy and covered him. The seed grew into a sprout, and the sprout into a tree, all in less than a minute and without a single sound. By the time it stopped growing, there was only a skeleton left under the roots.
 
-A root pushed into the earth. Then another. Then twelve more, spreading in all directions like grasping fingers.
+The tree was as tall as a person. Its branches twisted and bent until they had become arms and legs. A face came out of the bark, with eyes, a nose and a mouth. Finally, it pulled its last roots out of the ground and took a step.
 
-The seed germinated with impossible speed, growing from sprout to sapling to full tree in less than a minute. Bark formed, branches spread, leaves unfurled, all in complete silence.
+By now, human skin was growing over the wood, which made it look almost like a man. But it was slightly too symmetrical, and its movements were slightly too smooth. It was like a copy made by somebody who had studied humans for a long time, but had never understood why they were not perfect.
 
-When the growth stopped, a person-sized tree stood in the center of the clearing, its branches already twisting and reshaping themselves with unnatural purpose.
+Bending down, it picked up the boy's spectacles. It carefully wiped the blood off them, put them on, and pushed them up its nose with one finger, just like a scholar would.
 
-The wood flowed like water, forming arms, legs, a torso. Features emerged from the bark: eyes, nose, mouth, all carved in eerie detail. The tree-thing took a step, and the remaining roots pulled free of the earth with wet tearing sounds.
+"How fascinating," it said. Its voice sounded like wind in dry leaves. "There is definitely a chaos heir here."
 
-It looked almost human now. Almost. The proportions were too perfect, the movements too fluid. Like something had studied humans and replicated them without quite understanding why certain imperfections mattered.
+It turned its head from one side to the other, like a bird that is listening for a worm.
 
-The construct bent down, picking up the spectacles that had fallen from the dead boy's face, now nothing but a skeleton, the flesh consumed by the seed's growth. It wiped the blood off carefully, almost reverently, then placed them on its own wooden face which now was covered in human like skin.
-
-The spectacles settled into place as if they'd always belonged there.
-
-The wooden doppelganger straightened, adjusting the glasses with one finger in a gesture that was simultaneously scholarly and unsettling. Its mouth (a carved line in the wood) curved into something that might have been a smile.
-
-"How fascinating," it murmured, voice like wind through leaves. "There is definitely a chaos heir here."
-
-The doppelganger looked around the fog-shrouded forest with eyes that shouldn't have been able to see, head tilting with bird-like curiosity.
-
-"Time to search."
-
-And then it disappeared into the fog.
+"Time to search," it said and walked off into the fog.

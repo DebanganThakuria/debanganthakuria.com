@@ -5,210 +5,152 @@ chapterTitle: "The Third Test"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-Valen stretched in his chair and moved to the tall window overlooking Dawn Forest. Midday sun filtered through dissipating fog, casting dappled light across the canopy below.
+The hall for the written examination was on the ground floor. Its doors had been closed a few minutes ago, and Instructor Seth was standing in front of them with his arms crossed. A few students were still coming out of the forest with their tokens, but he turned away every one of them.
 
-The testing hall doors had been sealed a few minutes ago. Instructor Seth stood guard, arms crossed, turning away late arrivals with curt dismissals that carried across the courtyard.
+"You are late," Valen heard him say. "No. I don't care what bit you."
 
-Valen observed the crowd below.
+Having finished their exams early, some of the students were already sitting in front of their tents with their lunch. They were quite relaxed, and one group was laughing so loudly that Valen could hear it on the third floor. In contrast, a few students who had been caught killing others in the forest were being led away in chains by the guards. Nobody was laughing over there.
 
-The smart ones (or perhaps just the cautious) had finished their written exams early. They clustered around their tents now, sharing lunch and conversation. Their body language was relaxed, confident. One group even laughed loud enough for the sound to drift up to his window.
+One of Iris's screens showed the inside of the hall. "One hour remaining!" Instructor Aldric was shouting there. With a pocket watch in his hand, he was clearly enjoying himself. "Anybody who is still writing after that will be disqualified!"
 
-On the other hand, the cold-blooded killers who were caught were led towards the depths of the Academy.
+Raylan, Elara and Marcus were among the last ones who were still writing. An hour ago, they had come back covered in blood, dragging the bodies of three Rank 2 monsters behind them. They were also carrying some treasures, which looked a lot like the ones that Grand Warrior Theodore had given to the Ashfords.
 
-Inside the hall, Instructor Aldric, pulled out his pocket watch with theatrical precision and yelled, "One hour remaining!" His voice boomed across the testing grounds. "Anyone still writing after that will be disqualified!"
+*Of course they found treasures,* thought Valen. *They could trip over a root and there would be a treasure under it.*
 
-The announcement sent visible ripples through the writing groups. Some straightened. Others exchanged glances.
+But it had not been easy for them. Valen, who had watched them through Iris the entire morning, had seen them being ambushed several times. Raylan's sword arm was bandaged now, Elara was limping, and Marcus had a dark bruise on his jaw. After the healers had treated them, all three had run straight to the writing hall without even washing their faces.
 
-Valen's attention drifted back to the forest edge.
+Still, they had won every single fight. That was the privilege of a main character. They could get hurt like everybody else, but somehow they always came out on top in the end.
 
-The main character trio (Raylan, Elara, and Marcus) had returned an hour ago, exhausted and bloodied. Three Rank 2 monster corpses dragged behind them, along with treasures that looked similar to the ones Grand Warrior Theodore had gifted his own group.
-
-Of course they'd find treasures. That's how these stories work.
-
-But the pattern Valen noticed wasn't the treasures themselves. It was the injuries.
-
-Fresh bandages wrapped around Raylan's sword arm. Elara limped slightly on her left side. Marcus had a nasty bruise darkening his jaw. The Academy healers had treated them immediately (green healing light still lingered around their wounds), but the damage told a story.
-
-Ambushed. Multiple times. Valen had been watching them through Iris. 
-
-The distribution of injuries suggested attacks from different angles, different enemy types. And they won every engagement.
-
-That was the main character privilege right there. Not invincibility, but an uncanny ability to emerge victorious regardless of circumstances.
-
-The trio had rushed straight to the writing hall, still covered in monster blood and forest debris. They were among the last still taking the exam.
-
-"Master, I have finished recording the examination questions," Iris chimed in his mind, her cheerful voice a stark contrast to his analytical mood.
+"Master, I have finished recording the examination questions," said Iris cheerfully.
 
 "Let me see them."
 
-A translucent interface materialized in his vision, displaying the exam questions one by one. Valen skimmed through them, his expression neutral.
+The questions appeared on a translucent screen in front of him, and Valen read through them with his tea. There were logic puzzles, patterns to complete, a few questions about shapes, and some simple military problems.
 
-Logic puzzles. Pattern recognition. Spatial reasoning. Basic tactical scenarios.
+"These are not that difficult," he said after a while.
 
-"These are... not that difficult," he muttered.
+"Of course not, Master," said Iris smugly. "You have survived the competitive exams of your past life. This is child's play compared to them."
 
-"Of course not, Master." Iris's chibi avatar appeared in the corner of his vision, practically radiating smugness. "For someone who cracked hell-mode competitive exams in your past life, this is elementary."
+Valen solved a few of them in his head, just to be sure. It was a fair exam for people of their age. But he had once spent two years of his life preparing for much worse.
 
-Valen worked through several problems mentally, finding solutions almost immediately. The difficulty level was appropriate for them, but nothing that would challenge someone with his background.
+*At least I won't have to feel like an impostor here,* he thought.
 
-At least I won't have imposter syndrome at the Academy.
-
-"Hehehe."
+"Hehehe," said Iris.
 
 "What?"
 
-"Nothing, Master. Just pleased that you're confident."
+"Nothing, Master. I am just pleased that you are so confident."
 
-The results wouldn't be declared until the following morning. Standard procedure: give the instructors time to grade, deliberate, and prepare the announcements properly.
+As the instructors had thousands of papers to grade, the results would only be announced the next morning. So Valen spent the evening on his Breathing Technique, with the golden Soul Crystal resting warmly against his chest. After that, he went to bed early.
 
-Valen spent the evening practicing his mana breathing exercises, feeling the steady rhythm of energy flowing through his channels. The Soul Crystal rested against his chest, warm and endless mana inside its golden shell.
+---
 
-He went to bed early, mind already preparing for whatever the next day would bring.
+In the morning, large wooden boards were standing in the clearing in front of the mansion, covered with names and scores from top to bottom. The results of the hunt and the written examination had been added together and sorted by rank.
 
-Morning arrived with foggy air and nervous energy.
+Although Valen had come early, hundreds of people had come even earlier. They were all pushing towards the boards. Not feeling like joining them, he sat down on a low stone wall and waited.
 
-The clearing before the Academy's administrative building had been transformed overnight. Massive boards lined the space, each covered in neat columns of names and scores. Combined results from both the combat and written tests, sorted by rank.
+"Master, 4,567 applicants have passed," Iris reported. "Those who did not find a token have already left."
 
-Valen arrived early, but the crowd had beaten him there. Hundreds of applicants pressed forward, scanning the boards with varying expressions of hope, relief, or crushing disappointment.
+Some people were hugging each other and shouting. Others were standing very still in front of the boards, reading the names again from the beginning. A boy with a bandaged head was crying in his mother's arms.
 
-"Master, 4,567 applicants have passed the tests" Iris reported. "All applicants who failed to recover tokens during the forest test have already departed."
+"The first one hundred have all killed a Rank 2 monster," Iris continued. "It seems that the hunt counts for much more than the written examination."
 
-So these are the survivors. Valen found a vantage point on a low stone wall, watching the crowd dynamics rather than pushing forward himself.
+When the crowd had thinned out, Valen got up and walked to the boards. He found the three of them quickly. Raylan, Elara and Marcus were all in the top twenty, which was an excellent result.
 
-The emotional reactions painted a clear picture. Celebration clusters formed around certain names. Defeated slumps marked others. The social hierarchies were already reforming based on rankings.
+But they were not first, second and third. Surprised, he read the names at the very top.
 
-"Top one hundred are exclusively Rank 2 monster hunters," Iris continued. "The scoring system likely favors combat achievement over written performance."
+Alex Lumis, the Eleventh Prince, was in first place. Amber Lumis, the Fifteenth Princess, was in second place. Cassian Lumis, the Twelfth Prince, was in fourth place.
 
-Valen finally moved closer to the boards, scanning for familiar names.
+"The imperial family," murmured Valen. "They took the examination together with everybody else?"
 
-Raylan, Elara, Marcus: all within the top twenty. Respectable showing for the protagonist group.
+"Indeed, Master. Unlike certain nobles, who used their recommendation slots," said Iris, looking at him meaningfully.
 
-But they weren't first, second, and third.
+"Wow. So heroic," said Valen in a flat voice.
 
-Wait. Valen's eyes tracked upward to the top ten names.
+"I have been saying this for days, Master. You should have taken part in it."
 
-Alex Lumis - Eleventh Prince. Rank 1.
+Valen shook his head. "Do you want to know the real reason, Iris? I am scared. I don't want to change the story while I am still this weak."
 
-Amber Lumis - Fifteenth Princess. Rank 2.
+Not far from them, a group of students was thanking Raylan. He and his friends had saved them in the forest, and now they were shaking his hand and telling everybody about it. He was already becoming a hero.
 
-Cassian Lumis - Twelfth Prince. Rank 4.
+"He is the protagonist, and I am not," said Valen quietly. "Nobody is going to save me at the last moment. If I make one mistake, I could end up dead in some side story that nobody remembers. So I need more spells first. I want something for every kind of emergency."
 
-"The royal family," Valen murmured, recognition clicking into place. "They took the exam with everyone else."
+"Understood, Master," said Iris, who was not teasing him this time. "Once we are in the Academy, I will record every spell that we can find. We will live to see the end of the story. And then we will see what comes after it, too."
 
-"Indeed, Master. Unlike certain noble descendants who utilized reserved seating." Iris's tone carried pointed amusement.
+"Thank you, Iris." Valen looked up at the sky and smiled. He felt better.
 
-"Wow. So heroic." Valen's replied with a flat tone.
+"Valentine Ashford?"
 
-"Master, I have been saying this repeatedly: you should have participated in the practical examinations."
+A messenger of the Academy was standing in front of him, slightly out of breath. "Good morning. You are expected in the great hall for the final examination. Please come immediately."
 
-Valen shook his head slightly, a gesture small enough that nearby applicants wouldn't notice. "The actual reason, Iris? I'm scared to deviate from the original novel plot while I'm still weak."
+---
 
-That's the truth of it. He watched the main character trio accept congratulations from other examinees whom they had saved in the combat test, their heroic reputations already building. I'm not the protagonist. I don't have plot armor. One wrong move, one butterfly effect, and I could end up dead in a side story nobody remembers.
+On the way, Valen put on his new gray robe. Underneath, he was wearing a white shirt, a woolen sweater, and the same old leather boots as always. They were very comfortable, but they would not last much longer. *I should buy new ones before the classes start,* he thought. Then he remembered that he had no gold.
 
-"I need more spells first. Safety nets. Trump cards." His thoughts took on a sharper edge. "Otherwise, an extra like me gets buried in history without anyone noticing."
+There were around two hundred students in the hall. About half of them were the top one hundred from the boards, while the other half had come on a recommendation. The rest of the applicants had been sent to other halls.
 
-"Understood, Master." Iris's voice softened, losing its teasing quality. "Once we enter the Academy properly, I will record and decode every spell we can access. We will live to see the end, and the after story, and the eras beyond that."
+It was easy to tell them apart. On the left sat the ones from the examination, who were talking loudly about the monsters they had killed. The nobles were sitting on the right in their expensive clothes. They were quieter and watched the others very carefully.
 
-"Thank you." Valen dazed towards the sky, with a confident smile.
+Valen found a seat next to Lydia.
 
-A sharp knock on wood echoed across the clearing. Valen turned to see an Academy messenger approaching his position.
+"Good morning, Lydia."
 
-"Valentine Ashford? You're summoned for the final examination. Please proceed to the Grand Hall immediately."
+"Good morning, Valentine," she said. "Do you know what kind of test it is?"
 
-Valen adjusted his new gray robe as he entered, the fabric settling comfortably over his woolen sweater and white shirt. His pants were the same comfortable wool he'd worn for years, paired with worn leather boots that had seen better days but still served their purpose.
+"No. But they told us that they hardly ever reject anybody."
 
-Function over fashion. Though I should probably invest in better boots before classes start.
+"They told us that it was unlikely," said Lydia. "That is not the same thing."
 
-The hall was already occupied. Valen estimated around two hundred students present: the top one hundred from the exam results, plus approximately one hundred more from noble family reserved seats.
+Before Valen could answer, Instructor Aldric and Instructor Seth came in through the far door. They climbed onto a platform that had not been there the day before, where at least a dozen mages in brown robes were already standing behind some tables. More of them were looking down from the balcony.
 
-The social divide was immediately visible.
+*That's a lot of people for a simple test,* thought Valen.
 
-The exam performers clustered on the left side, their posture confident, conversations animated. They'd earned their positions through demonstrated skill. The energy around them felt sharp, competitive.
+Aldric clapped his hands twice, and the hall became quiet.
 
-The reserved seating group gathered on the right, their clothing noticeably finer, their bearing more practiced. Less tension in their shoulders, but more calculation in their eyes. They'd been trained for this their entire lives.
+"In this final examination, we will test the quality of your Mana Cores," he announced. "A student with a low-quality core will never go very far, no matter how hard they work, so we cannot accept them. The quality of your core mostly depends on your bloodline. But a good Origin Core Potion can improve it a great deal."
 
-Valen found a position near Lydia and sat down.
+Seth pulled a cloth off the largest table. Under it was a big glass container filled with a pale, glowing liquid, which looked like somebody had caught the moonlight in a jar.
 
-The murmur of conversation filled the space: speculation about the final test, comparisons of combat stories, subtle status negotiations through careful word choice and body language.
+"This is a Luminescence Mana Potion," said Seth. "All of you will drink from this one batch, so nobody can complain afterward. Each of you will receive one vial, and your core will absorb the special mana in it. The faster it does so, the better your core is. If you need more than one hour, you will be disqualified. There are no exceptions."
 
-Instructor Aldric and Seth entered through the far doors, walking with purposeful strides toward a raised platform that hadn't been there yesterday. The platform held several tables and at least a dozen brown-cloaked mages standing in formal arrangement.
+Everybody began to talk at once.
 
-That's a lot of supervision for a simple test. Valen glanced upward, finding more Academy personnel stationed on the inner balcony, overlooking the entire hall. They're taking this seriously.
+"Silence!" said Aldric. "Drink the potion, sit down, and use your Breathing Technique. We will be able to see when you are done."
 
-Aldric clapped twice, the sharp sound cutting through conversation like a blade.
+Walking through the rows, the assistants gave each student a small crystal vial with about two mouthfuls of the glowing liquid.
 
-Silence fell immediately.
+Aldric took out his pocket watch again and raised his hand. "Begin!"
 
-"The final examination will assess the quality of your mana cores." Aldric's voice carried authority earned through decades of instruction. "Students with low-quality cores possess limited future potential and will not be accepted into Radiant Academy. Core quality depends primarily on bloodline heritage. However, the Origin Core Potion you consumed during awakening can also elevate your baseline quality significantly."
+Valen drank it in one gulp. It was cool and slightly sweet, with a pleasant aftertaste, like rain in spring. A few seconds later, his hands were glowing.
 
-Seth stepped forward, gesturing toward a large glass container being unveiled on the main table. The liquid inside glowed with soft, pale luminescence, like captured moonlight given physical form.
+*Ah, so that is how they can tell.* He looked around. Everybody in the hall was glowing, some of them brightly and some of them only faintly. Lydia's nose was particularly bright, but he decided not to mention it.
 
-"The Academy employs Luminescence Mana Potion for quality assessment," Seth explained. "To eliminate bias and ensure fairness, all potion vials have been mixed from this single batch."
+"Master, we should turn off the Mana Boost for now," said Iris. "Your core is always nearly full because of it, so it will not take in much from outside."
 
-Smart. Can't claim preferential treatment if everyone drinks from the same source.
+*That makes sense. You can't pour more water into a full jug.*
 
-"Each of you will consume one vial," Seth continued. "The speed at which you absorb the special mana into your core directly correlates with your core's quality and potential. Anyone requiring more than one hour for complete absorption will be disqualified. No exceptions."
+"But please continue with Mana Sharing. If you send your own mana away to the crystal, your core will become empty, and then it will pull in the potion much faster."
 
-The murmur returned, louder this time. Nervous energy rippled through both sides of the hall.
+"Isn't that cheating?" asked Valen.
 
-"Silence!" Aldric's command snapped attention back to the platform. "Drink the potion, then sit and practice your mana breathing techniques. The process will be obvious to our observers."
+"They told you to use your Breathing Technique, Master. They did not tell you to use only your Breathing Technique."
 
-Academy assistants moved through the crowd with practiced efficiency, distributing small crystal vials. Each contained perhaps two mouthfuls of the glowing liquid, swirling gently inside its container.
+Valen could not argue with that. He sat down with his legs crossed and put his hands on his knees.
 
-Valen accepted his vial, noting the weight, the temperature, the way the light seemed to pulse with its own rhythm.
+"I am turning off the Mana Boost now," said Iris.
 
-Here we go.
+Valen noticed it immediately. It was like somebody had pulled away a warm blanket on a cold morning. His mana flowed out through the soul channel into the crystal and stayed there. As his core became emptier, the mana from the potion streamed towards it. Compared to his own, it was much older and very pure.
 
-Aldric raised his hand, pocket watch gleaming in the other. "Begin!"
+"Very good, Master. Now you have to relax," said Iris gently. "It works best when you are calm. Think of something peaceful."
 
-Valen drank in one smooth motion. The liquid was cool, slightly sweet, with an aftertaste like spring rain.
+*Something peaceful,* thought Valen. *From which life?*
 
-Within seconds, his skin began to glow.
+But as his breathing became slower, the memories came by themselves. He remembered reading web novels on the metro after a long day, while the train rocked him from side to side. He remembered the weight of a new book in his hands when he was a child. He remembered the morning light in his room at the mansion, and his mother's warm hand on his shoulder on the day she left for the border.
 
-Ah. So that's their detection method. Valen glanced down at his hands, watching faint bioluminescence spread across his skin like he'd been touched by phosphorescent algae. Around him, every other student exhibited the same phenomenon: some brighter, some dimmer, but all visibly marked.
+And he remembered a cheerful voice in his head, which had been with him through all of it.
 
-"Master," Iris's voice cut through his observations. "We need to disable the Mana Boost temporarily. The elevated regeneration will actually slow your absorption rate; your core won't accept external mana as readily when it's already near capacity."
+*This life may be dangerous,* he thought, *but it has some good moments, too.*
 
-That makes sense. A full reservoir has no room for more water.
+For a moment, the glow on his skin became brighter. After that, it slowly began to fade.
 
-"However," Iris continued, "maintain Mana Sharing. Keep your core at lower mana levels. The deficit will create stronger absorption pull."
-
-"Understood." Valen settled into a comfortable seated position, crossed legs, hands resting palm-up on his knees. 
-
-"Disabling Mana Boost now, Master."
-
-The constant comfort of enhanced regeneration faded. Valen felt the absence immediately, like removing a comfy blanket he'd grown accustomed to.
-
-His mana levels began dropping as Mana Sharing continued its work, draining energy through the soul channel to his Soul Crystal.
-
-The Luminescence Mana from the potion responded immediately.
-
-Valen felt the foreign mana flowing toward his core, drawn by the vacuum his technique had created. The sensation was strange, not unpleasant but distinctly different from his own mana signature. This energy felt ancient, refined, deliberately crafted for analysis rather than combat.
-
-"Now, Master, I need you to relax completely," Iris instructed, her tone shifting to something almost gentle. "The absorption process works best when your mental state is calm and receptive. Think of peaceful moments. Let your mind drift to memories that bring genuine contentment."
-
-Peaceful moments, she says. Valen's analytical mind immediately began cataloging options. Past life memories? This life? What qualifies as peaceful for someone who's lived twice?
-
-But as his mana breathing settled into its rhythm, memories surfaced without conscious direction.
-
-Reading webnovels on the metro after exhausting workdays, the train's rhythm matching his breathing. The weight of a new book in childhood hands, pages crisp and unexplored. 
-
-Dawn light through the window of his room in his mansion, painting everything in shades of gold and amber. His mother's hand on his shoulder before she departed for the border, warm and steady and certain.
-
-Iris's voice in his mind, cheerful and loyal, never judging, always supporting.
-
-This life might be dangerous, Valen thought, feeling the Luminescence Mana flowing faster now, integrating smoothly with his core. But it has good moments too.
-
-His skin's glow intensified briefly, then began to fade.
-
-The absorption was accelerating.
-
-Around him, other students sat in various stages of meditation. Some showed visible strain: furrowed brows, clenched jaws, trembling hands. Their glows flickered inconsistently, fighting against absorption rather than facilitating it.
-
-A few appeared serene, their glows steady and gradually diminishing as the special mana found its new home.
-
-Valen kept his breathing measured, his mind balanced between awareness and relaxation. Not forcing the process, but not hindering it either.
-
-Just like Iris said. 
-
-His core quality, whatever it might be, would reveal itself soon enough.
+Through his half-closed eyes, he could see the other students fighting with the potion. Some of them were frowning or clenching their teeth, and their light kept flickering. Others sat there quite peacefully. Closing his eyes completely, Valen thought of the metro again, and soon he had forgotten that he was taking a test at all.

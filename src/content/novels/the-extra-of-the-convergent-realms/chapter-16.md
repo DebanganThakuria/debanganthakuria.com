@@ -5,196 +5,156 @@ chapterTitle: "First Blood"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-Valen sat at the dining table, watching the three Iris constructs move through the kitchen with synchronized efficiency.
+Valen was sitting at the dining table and staring at a salt shaker. Behind him, three maids were busy in the kitchen, where the automaton had been allowed to peel the potatoes.
 
-He'd spent the afternoon absorbing everything he could about the Force Rune: Aelindra's lecture, supplementary texts from the library, personal accounts from mages describing the feeling of successful casting. Theory was one thing. Execution was another entirely.
+He had read everything that he could find about the Force Rune. Apart from Aelindra's lecture, he had gone through several books from the library, and even the diaries of some mages who described how it had felt when it worked for the first time. So he knew the theory very well. But doing it was another matter.
 
-Time to test understanding versus memorization.
+Stretching out his hand towards the salt shaker, he concentrated. He let the mana flow through his spirit and gathered it in front of his palm. This time, he ignored the picture in the book and thought about what it meant to push something.
 
-Valen extended his hand toward the salt shaker, palm open. He visualized the process clearly: mana flowing through his spiritual channels, gathering at the focal point, shaping into the complex three-dimensional structure that was the Force Rune, not a drawing, but a conceptual reality given temporary form.
+At first, nothing happened.
 
-He poured mana into his palm and willed the rune into existence.
+Then a gentle puff of air blew some dust off the table. The salt shaker stayed exactly where it was.
 
-For a heartbeat, nothing happened.
+"Congratulations, Master!" said Iris cheerfully. "It finally had an effect, after only thirty-seven attempts!"
 
-Then, a gentle wave of air pressure rippled forward, disturbing dust motes but leaving the salt shaker standing exactly where it was.
+"You don't have to mention the number," said Valen, but he was grinning. Although he had used plenty of magic by now, it had always been the goblin's or somebody else's. This was the first spell that he had really learned by himself.
 
-"Master, finally there's an effect after thirty-seven attempts," Iris announced cheerfully.
-
-"You don't need to mention the count," Valen replied, though he was smiling. He examined the sensation carefully: the way the mana had structured itself, the brief resistance before the rune stabilized, the discharge that created the air pressure wave. "My first time casting a spell I actually learned myself."
-
-"Fufu! This is a great achievement!" The Iris construct nearest to him practically bounced with excitement. "Also, I've recorded the entire neural process and run simulations. You can now practice the spell via Dream Learning with perfect feedback."
+"Fufu! It is a great achievement!" The Iris next to him clapped her hands. "I have also recorded exactly what happened in your mind, and I can repeat it. So you can practice the spell with Dream Learning now."
 
 Valen blinked. "We can do that?"
 
-"Yes! Just close your eyes and relax. By the time dinner is ready, you'll have mastered the Force Rune."
+"Yes! Just close your eyes and relax, Master. You will have mastered it before the dinner is ready."
 
-The advantage Iris provides keeps expanding, Valen thought as he settled back in his chair. Not just knowledge storage: active skill training accelerated beyond what any mage has access to.
+*First it was only books, and now I can even train in my sleep,* thought Valen. *That's almost unfair.* He leaned back in the chair and closed his eyes.
 
-He closed his eyes.
+When he opened them again, he was standing in an endless white space with his hand stretched out. He cast the Force Rune, listened to Iris telling him what had gone wrong, and cast it again. Sometimes there was too much mana in it, and sometimes he let go too early. After a hundred times, he stopped making the big mistakes. After a thousand times, he stopped making the small ones.
 
-The dream-space felt different this time.
+He lost all sense of time. It felt like days. By the time he had cast it ten thousand times, it took him no more thought than breathing.
 
-Valen found himself standing in an endless white void, his hand extended, the familiar sensation of mana circulation already present. Cast. Analyze. Adjust. Cast again. Iris's voice guided him through micro-corrections: angle of intent, density of mana flow, timing of the structural collapse that created the force wave.
+When he woke up, only an hour had passed, and it smelled wonderful.
 
-Time lost meaning. Minutes stretched into hours, hours into days. Each iteration refined his muscle memory, both mental and spiritual. The rune formed faster, cleaner, with less wasted energy.
+The table was full of food. There was Rock Crab in a thick reddish-brown gravy, steaming vegetables, a roasted chicken with crispy skin, a bowl of fluffy rice, and even a cake. The three maids, who had sat down around the table, were watching him.
 
-By the ten thousandth repetition, it felt as natural as breathing.
+"Master, please try the Rock Crab first!" they said. "We have cooked it for almost two hours."
 
-When Valen finally opened his eyes, an hour had passed in the real world.
+Valen tried it. The gravy was rich and slightly sweet, with a taste of the minerals of the crab. "It's very smooth," he said. "And the vegetables are perfect."
 
-A full meal waited on the table: Rock Crab gravy gleaming red-brown, sautéed vegetables still steaming, roasted chicken with crispy skin, fluffy rice, and what looked like cake for dessert. All three Iris constructs sat around the table like attentive dinner companions.
+He ate a lot more than he had planned to. Iris had been studying cooking just as seriously as he was studying magic, and one could tell. At the end, there was the cake, with apples and cinnamon.
 
-"Master, try the Rock Crab gravy first. It has been cooked for almost two hours."
+"Is it good?" asked Iris. All three of her leaned forward.
 
-Valen picked up his spoon, tasting the gravy. Rich, slightly sweet, with the distinctive mineral flavor of Rock Crab meat. "The gravy is very smooth. And the vegetables are perfectly seasoned."
+"It's delicious," said Valen, who finished the whole slice. After she had poured him a cup of black tea, he leaned back happily. "You know, we should get some musical instruments."
 
-He worked through the meal with genuine appreciation; Iris had been studying cooking techniques with the same methodical intensity he applied to magic. By the time he reached dessert, his earlier tension had faded completely.
+"That is a good idea, Master! There are three of us, so we could play strings, drums and a flute. And if we can find something with keys, you could join us. You used to play, after all."
 
-One bite of cake revealed cinnamon and apple, balanced sweetness with warm spice.
+"That was a long time ago," said Valen. But he liked the thought of it. The room was warm and the tea was good. He had not had such a peaceful evening in weeks.
 
-"Is it good?" Iris asked, all three constructs watching him expectantly.
+Then something crashed under the floor.
 
-"It's delicious." Valen finished the slice quickly, accepting the cup of black tea she poured. The familiar ritual felt grounding. "We should acquire some musical instruments."
+Valen jumped up. "Was that the basement?"
 
-"Good idea, Master! The three of us could play string, percussion, and flute. If we find a keyboard-like instrument, you could join us with your skills from your previous life."
+"I will have a look." One of the maids gave up her body and sank through the floor as a ghost. A moment later, he heard her voice in his mind. "Master, there are roots down here! They have broken through the wall. This does not look natural."
 
-A peaceful domestic scene, Valen thought, sipping his tea. Almost makes me forget I'm in a magical academy filled with the extraordinary and...
+"Is somebody controlling them?"
 
-CRASH.
+"Maybe, but there is nobody here. The roots are moving by themselves."
 
-The sound of splintering wood erupted from beneath them.
+Before Valen could answer, the floor exploded.
 
-Valen was on his feet instantly, tea forgotten. "The basement?"
+A root as thick as his leg burst through the boards. The table fell over, sending the plates and the rest of the cake flying. The root waved around in the air, searching for something, until its tip turned towards him and stopped.
 
-"Let me check." One of the Iris constructs dissolved her physical form, phasing through the floor like mist.
+*It's after me,* he realized. His heart was beating very fast.
 
-Through their soul-channel connection, her voice echoed in his mind. "Master, there are roots here; they've broken through the foundation. This doesn't look natural."
+Raising his hand, he cast a barrier. He had been working on his own version of it, which was one solid sheet without any of the usual hexagons. The root shot forward and hit it with a loud clang. When it failed to get through, it wrapped itself around the barrier and felt along the edges for a way in.
 
-"Plant control magic?"
+*It's not stupid either,* thought Valen. *So somebody is either controlling it from somewhere, or they have told it what to do.*
 
-"Possibly, but there's no caster present. The roots are just... moving on their own."
+With Iris's help, he changed the shape of the barrier. The flat sheet became a giant hand, which grabbed the root in the middle. Twisting and thrashing, the root even managed to break a finger. But Valen simply made a new one. He had plenty of mana, whereas the root only had so much strength.
 
-Without warning, a thick root erupted through the floor.
+Bit by bit, he pushed it back until it was inside the hole again. Following that, he stretched out his other hand and cast the Force Rune.
 
-Valen jumped backward as wooden tendrils burst upward like striking serpents, scattering dishes and furniture. Splinters rained down. The root writhed with unnatural animation, clearly searching...
+This time, it was far more than a puff of air. Something like an invisible hammer hit the root, and the wood split from top to bottom. Without waiting to see if it was enough, Valen cast it again and again, smashing another piece into splinters each time. He only stopped when nothing was moving in the hole anymore.
 
-It oriented on him.
+*That was a lot stronger than what they described in the books,* he thought. While he was dreaming, Iris had improved the rune with some physics from their old world. It had worked rather well.
 
-Targeted, Valen realized, adrenaline sharpening his focus. Not random destruction. It's hunting.
+His hands were shaking, although he had not lost any mana. He waited until they had calmed down.
 
-He raised his hand, mana flooding into the barrier construct he'd been working on: a modification of the Air Bullet spell, but denser, more uniform than the standard hexagonal patterns. The translucent shield materialized just as the root lashed forward like a coiled viper striking.
+"Iris, can you make an armor?"
 
-The impact rang like a hammer on stone.
+"Of course, Master." One of the maids flowed around him and became a suit of armor, made of the same solid barrier. It would have drained an ordinary mage within seconds. For Valen, it was only a little uncomfortable around the knees.
 
-The root recoiled, then wrapped around the barrier, probing for weak points with disturbing intelligence.
+The other two lit up with a soft blue glow, as spirits can do that whenever they like. With their light to see by, he jumped down into the basement.
 
-Plant manipulation this sophisticated requires either a caster within range or pre-programmed behavior, Valen analyzed even as he adapted his defense. No visible caster. So either they're hidden, or this is formation magic.
+It was larger than he had expected. There were shelves with sacks of flour, rice and vegetables, and some hams were hanging from the ceiling. It smelled of pickles. Rock had stocked it well before he left. Now the floor was covered with pieces of roots, hundreds of them. But there was no sign of whoever had sent them.
 
-With Iris's assistance, he shifted the barrier's shape, condensing it into a massive hand construct that grabbed the root mid-strike. The wooden tendril thrashed violently, but Valen's endless mana supply meant he could simply hold it, reinforcing the construct faster than the root could damage it.
+"Let's check outside as well," said Valen quietly.
 
-He shoved the root backward, forcing it down through the hole it had created.
+After climbing out again, he took off the armor and went to the back door. The cool night air smelled of wet earth. There were a few stars between the clouds. For a long time, he watched the old trees that stood in the dark behind the garden. He could only hear the wind and some animals far away.
 
-Then he extended his other hand and cast the Force Rune.
+Either the attacker had left, or he was standing somewhere out there and looking back at him. Valen did not like the second thought at all. He went inside and locked the door.
 
-The invisible hammer of compressed air slammed into the root with devastating effect. Wood splintered. The root convulsed, fractures spreading along its length like lightning through a dying tree.
+---
 
-Valen kept the spell active and kept cating. Each strike pulverized another section, turning aggressive plant matter into kindling. He didn't stop until the basement opening was filled with shattered wood fragments, and no more movement came from below.
+Not far from the mansion stood a massive old oak. After the light in the kitchen had gone out, the bark of the tree moved. A figure stepped out of the trunk, and the first thing that could be seen of it was a pair of spectacles.
 
-The original Force Rune doesn't contain this level of destructive power, Valen noted. It's Iris's modifications (using practical physics as the foundation) that bring forth such damage.
+"He is strong for a new mage of Rank 1," muttered the wooden doppelganger, looking at the mansion. "But there was no trace of chaos energy. None at all."
 
-Breathing hard, not from mana exhaustion but from pure adrenaline, Valen approached the hole cautiously.
+It was confused, and it did not like to be confused. It had been so sure that the boy was hiding something.
 
-"Iris, armor."
+"I will have to search more carefully," it said. "One of these students is the Chaos Heir. I only have to find out which one."
 
-One of the constructs flowed around him like liquid metal, solidifying into full-body coverage using the same barrier material. The mana expenditure climbed to astronomical levels; sustaining this would drain a normal mage in seconds.
+With that, it sank back into the oak and was gone.
 
-For Valen, it was merely inconvenient.
+---
 
-The other two Iris constructs began glowing with soft blue light, an inherent ability of spirits that provided illumination while making them visible to the naked eye.
+Valen dropped onto his bed in the attic. Now that it was over, he was exhausted.
 
-Valen dropped through the hole into the basement.
+But suddenly his mind became very clear. It felt like finally remembering a word that he had been looking for all day. He held very still until the feeling was gone. Looking into his core, he found something new inside it. The Force Rune had been engraved.
 
-The space was larger than he'd expected: stone walls, wooden support beams, storage shelves lined with sacks of flour, rice, root vegetables, preserved meats hanging from hooks, barrels of what smelled like pickled goods. A well-maintained supply room that Rock and previous residents had clearly kept stocked.
+"Congratulations again, Master," said Iris softly.
 
-And everywhere: shredded roots. Hundreds of them, torn apart by his bombardment, now just dead wood scattered across the floor.
+"Thank you. I could have done without the exam," said Valen. He opened his eyes and stared at the ceiling. "I did not see anybody out there. Either they ran away, or they never came close in the first place."
 
-No caster. No ongoing magic signature I can detect.
+"It will be difficult for the roots to climb up here. The attic is the furthest place from the ground."
 
-"If the attacker isn't here," Valen said quietly, "we should check outside."
+"Tomorrow, we will report it to the Tower," said Valen, rubbing his temples. "I'm not the main character. He would go into the forest now and chase it by himself. I think that this is a job for the security of the Academy."
 
-He climbed back up, dismissed the armor construct with a thought, and headed through the kitchen to the back door.
+It was not the fight that had worn him out. Somebody had come to his house tonight to kill him, and that had never happened to him in this world before.
 
-The night air hit him: cool, carrying the scent of damp earth and forest decay. Stars visible through breaks in the cloud cover. The backyard stretched into shadow, ancient trees looming like silent witnesses.
+"Please don't worry, Master. I will keep watch all night."
 
-Valen scanned the darkness, looking for anything unusual.
+"Thank you, Iris."
 
-Movement. Heat. Magical residue. But the forest was still, and the only sounds were wind and distant nocturnal animals.
+Even so, he could not sleep. The old house creaked, and whenever the wind moved the branches outside, he sat up. In the end, he asked Iris for help. She gave him a quiet dream without anything in it.
 
-They're gone. Or watching from beyond my detection range.
+---
 
-Tens of meters from Dorm Mansion 701, at the base of a massive oak tree, a figure emerged from the trunk itself, bark peeling away like skin, revealing spectacles and that same wooden construct Valen had glimpsed once before.
+The next morning was gray and cloudy. After a bowl of plain rice porridge for breakfast, Valen went straight to the Tower. There would be lectures on Potioncraft, Enchanting and Formation Theory today, all of which were important. But staying alive was more important.
 
-The doppelganger adjusted its stolen eyeglasses, staring at the distant mansion with eyes that shouldn't exist on a wooden face.
+The administrative hall was already busy. Behind the security desk, a man was yawning between two stacks of reports.
 
-"Strong for a Rank 1 new mage," it muttered, voice like wind through dead leaves. "But there was no trace of Chaos Energy. None at all."
+"Good morning," said Valen. "I need to report an attack on my dormitory."
 
-Its expression (if the carved features could convey such) shifted to confusion mixed with frustration.
+The man woke up at once. "An attack? What kind of attack?"
 
-"I will need to probe more carefully. Determine which student carries the Chaos Heir's bloodline."
+Valen told him everything in the right order: when it had happened, how the roots had come through the floor, and that he had not seen anybody. He only left out Iris. "I managed to stop it with Barrier Magic and a force spell," he said.
 
-The figure sank back into the tree, dissolving into the root system like it had never existed at all.
+The more the man heard, the more worried he looked. Picking up a communication crystal, he spoke into it quickly. "Dorm Mansion 701, in the western district. An attack with some kind of plant magic, and nobody has seen the caster. Yes. No, the student is fine. We need somebody to investigate."
 
-Valen slumped onto his bed in the attic, exhaustion finally catching up.
+After that, he turned back to Valen. "The Mission Board will put up an emergency quest for it. Did you say Mansion 701? None of the older residents are there at the moment, are they?"
 
-Suddenly, he felt his mind clear and a wisp of enlightment. The Force Rune has been engraved in his core. After relinquishing the moment till it lasted, Valen opened his eyes.
+"No, they are all at other campuses."
 
-"I couldn't find anyone," he spoke aloud, voice flat. "Either they left immediately, or they're operating from beyond my sensory range."
+"So you are living there all by yourself. That makes you an easy target," said the man, writing something down. "I recommend that you move somewhere else until we have found out who it was. You would have to share, but at least there would be some senior students around you."
 
-"It will be difficult for roots to penetrate up here," Iris offered. "The attic is the furthest point from ground contact."
+"Where could I go?"
 
-"Tomorrow we report this to the Tower." Valen closed his eyes, rubbing his temples. "I'm not the main character who handles every situation through sheer protagonist power. This is Academy security's problem, not mine."
+"Let me see." The man ran his finger down a list. "You are an Ashford, so I could put you in Dorm Mansion 11. That is where many of the other nobles live."
 
-I'm tired. Actually tired: not physically, but mentally. The first real attack on my life in this world.
+"What if I would rather stay where I am?"
 
-"Don't worry, Master. I'll keep guard all night."
+"I can't forbid it. But I would not advise it," said the man, frowning. "Whoever it was might come back, and next time, they will know what you can do."
 
-"Thank you."
+"I understand. Thank you. Let me think about it," said Valen.
 
-The rest of the night passed without further incident, though sleep came reluctantly. Every creak of wood, every rustle of wind set Valen's nerves on edge. Eventually, he asked Iris to help shut his mind down, a gentle dream-space meditation that finally granted unconsciousness.
-
-The next morning arrived grey and overcast.
-
-Valen ate a light breakfast (simple rice porridge, nothing elaborate) and headed directly to the Tower. According to the schedule, today's classes covered Potioncraft, Enchanting, and Formation Theory. All important subjects.
-
-But his safety took priority.
-
-The Tower's administrative hall buzzed with early morning activity: students collecting materials, instructors filing paperwork, automated message crystals chiming with notifications. Valen made his way to the security desk, where a tired-looking administrator sat surrounded by stacks of incident reports.
-
-"Pardon me. I need to report an attack on my dormitory."
-
-The administrator looked up, suddenly more alert. "Attack? Explain."
-
-Valen kept his report clinical and precise: timeline, description of the root-based assault, the lack of visible caster, his defensive response, the aftermath. He didn't mention Iris's constructs. He just attributed his survival to "barrier magic and basic force spells."
-
-The administrator's expression darkened as he listened. When Valen finished, the man activated the main communication crystal and spoke rapidly into it.
-
-"Dorm 701, plant-based attack spell, no visible caster... yes, the western district. Student reporting defensive success but requesting investigation... understood."
-
-He looked back at Valen. "The Mission Board will issue an emergency security quest." The administrator paused. "You're in Mansion 701? That's... that dorm has no senior residents currently, correct?"
-
-"Correct. My housemates are at other campuses."
-
-"That makes you vulnerable to precisely this kind of targeting." The administrator made a note. "The recommendation is temporary relocation until we've secured the area and identified the threat. You'd share quarters with other students, but with senior students present, you'll be safe."
-
-"Where would I be relocated?"
-
-"Several options." The administrator pulled up a list. "Let's see. Since you're from the Ashford family, you can move to Dorm Mansion 11, where other nobles are staying."
-
-"Is staying in my current dorm an option if I accept increased risk?"
-
-The administrator frowned. "Yes, but I wouldn't suggest it. If whoever attacked you tries again with greater force..."
-
-"I understand. Let me think about it."
-
-Valen nodded, mind already racing through implications. I won't be able to learn spells the way I do now with others around.
+On his way out, he did think about it, but he liked none of it. If he shared a room with other people, he could no longer sleep his way through several years of studying every night. Besides, somebody would surely ask about the three maids.

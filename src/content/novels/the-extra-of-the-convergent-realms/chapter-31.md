@@ -5,242 +5,136 @@ chapterTitle: "Flames Over Dawn Forest"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-Valen glanced west.
+Valen turned to the west, where the light was coming from.
 
-Light approached.
+Something bright was flying across the horizon. At first, he took it for a meteor, but it was flying far too straight for one. It dragged a tail of pale flame behind it and was so bright that he could still see it when he blinked. All the mana in its way seemed to jump aside to let it pass.
 
-A streak of brilliance, bright enough to leave afterimages even through the haze, tore across the horizon. It moved too controlled to be a natural meteor, too laden with intent to be mere falling debris.
+The giant eye had noticed it as well. Its golden iris narrowed as it followed the light across the sky. It looked rather displeased.
 
-It left a tail of pale flame behind it, like a comet dragged sideways across the sky.
+Right above the battlefield, the light stopped. One moment it was falling faster than anything Valen had ever seen, and the next it was simply hanging in the air. His stomach turned just from watching it. The tail of flame curled up behind it and went out.
 
-Mana recoiled everywhere it passed. The great eye overhead narrowed, focusing on the incoming light, its golden iris tightening in clear displeasure.
+For a moment, nothing happened. Then Valen felt what was coming.
 
-The streak descended toward the battlefield.
+"Get down behind me!" he said, throwing up both his hands. A barrier closed over him and Amber like a dome, followed by a second one over it, and then a third. He made them as solid as he could. After all, this was not going to be fire or lightning, but plain force.
 
-At the last possible moment, it stopped.
+The wave hit them.
 
-The blazing presence halted abruptly above the ground, momentum folding into stillness in a way that made Valen's sense of motion flinch. The tail of light curled inward and vanished as if drawn into a single point.
+Everything outside of the barriers turned white. The wind drowned out every other sound, and the trees bent down until they almost touched the ground. Blights and demons were flying through the air like toys, and some of them were thrown into hills far away. Even Aelindra's forest spirits stumbled, and the bark on their arms cracked. Leaves, broken weapons and dead bodies slid past the dome on both sides.
 
-For a heartbeat, everything froze.
+There was neither chaos nor death in this power. It was warm and very orderly. Apparently, it was not even an attack. Somebody had simply arrived.
 
-Then the wave hit.
+When it was over, it was so quiet that Valen's ears were ringing. After a while, he could hear people groaning, and some monsters roaring in the distance. The outermost dome was full of cracks, so he dissolved it, and then the other two.
 
-Power burst outward from the arrival point: pure, concentrated force that did not carry the taste of Chaos or Death, but something warmer, and far more ordered. It rolled across the battlefield like an invisible blast front.
+In the middle of the flattened grass stood a woman.
 
-Valen's instincts screamed.
+She was of ordinary height, but everybody around her seemed smaller than before. She was slender and wore several layers of gray robes, which moved slowly, as if she were standing under water. Her long, straight hair had the color of cold ash. Her skin was so pale that Valen wondered if she ever went out in the sun. One could have called her calm, fine-featured face gentle, if not for the eyes. There was a pale blue fire burning in them, which lit up nothing around her.
 
-He threw his hands out and layered barriers in front of and above himself and Amber in rapid succession: solid-state domes tuned to deflect blunt force rather than elemental impact. One dome. Two. Three.
+Amber was staring at her with her mouth open.
 
-"Brace," he said.
+"The Ashen Witch," she whispered. She sounded amazed, and also quite afraid. "That is my grand-aunt. She hardly ever leaves Luminspire."
 
-The wave struck.
+Valen could believe that. The ritualist had been terrifying after he had become a Rank 7. But his aura had been like a bonfire, loud and wild, with sparks flying everywhere. In contrast, this woman was more like a furnace. All the heat was kept inside, and she could melt whatever she put into it.
 
-For an instant, the world outside the barriers vanished in white pressure and roaring wind. Trees bent nearly double. Blights and demons were flung aside like toys, some torn from the ground entirely and hurled into distant mounds. Even Aelindra's forest spirits staggered, bark cracking along their limbs.
-
-Dust, leaves, broken weapons, and bodies skidded across the ground outside their protection.
-
-When the wave passed, silence fell for a heartbeat.
-
-Then sound returned: groans, the crackle of lingering spells, the distant roars of creatures still capable of moving.
-
-Valen dismissed the damaged dome.
-
-The newcomer stood at the epicenter of the devastation.
-
-She was not tall in an absolute sense, but the space around her bent in subtle ways that made others seem smaller. Her figure was slender, wrapped in layered robes of smoky grey and pale ash that moved as if underwater despite the wind's recent passage.
-
-Her hair was the color of cold ash as well, long and straight, falling down her back like a pale river. Her skin held an unnatural pallor, the faint tone of someone who had spent more time in moonlight and spelllight than under any sun.
-
-Her face was calm, features fine and almost delicate.
-
-Her eyes were not.
-
-They burned with a slow, pale blue fire that did not reflect in the air around them.
-
-Amber stared.
-
-"Ashen Witch," she whispered, voice full of something like awe and something like dread. "Grand-aunt…"
-
-"It is rare for her to leave Luminspire," Amber added, as if reminding herself this was real.
-
-Valen believed it.
-
-He could feel the difference in their life levels.
-
-The Rank 7’s aura had been like a bonfire: loud, aggressive, wild at the edges. The woman's presence was something else entirely. Not a fire. A furnace. Contained, directed heat that could melt anything placed within it.
-
-Her gaze swept across the battlefield, taking in torn earth, shattered forest spirits, scattered demons, flickering portals, and the half-extracted soul still struggling in the grip of skeletal hands.
+The Ashen Witch looked around slowly, at the torn ground, at the broken forest spirits, at the demons, and at the gates that were still flickering in the air. Last of all, her eyes stopped at the man in the grip of the skeleton hands, who was still struggling.
 
 "Vermin," she said softly.
 
-Her voice did not carry in the human sense, but everyone heard it.
+Although she spoke quietly, everybody on the battlefield heard it.
 
-"What courage you have," she continued, eyes lifting to the cracked sky, "to come here."
+"What courage you have," she continued, looking up at the cracked sky, "to come here."
 
-Her hand rose.
+She raised her hand, and pale blue fire appeared around her fingertips and climbed up her arm. Unlike a normal fire, it burned steadily, and the light around it seemed to grow dimmer, as though the flame were drinking it. Then she pointed at the nearest gate, where some lesser demons were still crawling out.
 
-Pale blue fire sprang to life around her fingertips, coiling up her arm. It did not waver or drip. It burned with a steady, consuming intensity that seemed to drink in surrounding light.
+The flame was there at once. It wrapped itself around the edges of the gate like a thin sheet. The edges turned black, and after that the same pale blue as the fire. On the other side, the demonic energy shrank back.
 
-She pointed toward the nearest open gate, a ragged tear in the air from which lesser demons were still crawling.
+*It is not only burning the gate,* Valen realized. *It is pulling something out of it.*
 
-The flame leapt.
+"It is taking the Chaos Energy, Master!" said Iris. "That energy was holding the gate open. Without it, the gate cannot support itself."
 
-It crossed the distance in an instant, not as a beam, but as a thin sheet that wrapped itself around the edges of the portal like a closing hand. The fabric of the gate blackened where it touched, then turned the same pale blue as the flame.
+She was right. The gate had already begun to close.
 
-The demonic energy on the other side recoiled.
+The other gates started to tremble as well. This time, the Ashen Witch made a wider gesture, and her sleeve slid back from a thin wrist covered with fine symbols. All over the forest, circles of pale light appeared in the air, one of them above each gate. Lines of light connected them with each other until there was a huge web in the sky.
 
-The flame did not merely burn. It drew.
+Nobody could have drawn such a formation in a few seconds, not even her. It must have been laid out over the forest long before today, and she had only woken it up.
 
-Chaos Energy that had been supporting the gate suddenly changed direction, sucked into the azure fire. The imbalance tore at the structure of the portal itself.
+Running along the lines, the blue fire took hold of the gates one after another. As all of them shrank, the demons that were still halfway through had to jump back. Those who were too slow were cut in two when the gates closed on them.
 
-It began to close.
+But the eye was not going to leave with nothing. The golden plates of its iris began to turn quickly, and the pupil in the middle turned even blacker than before. At the same time, small lights began to rise from the battlefield.
 
-All across the battlefield, other gates reacted.
+Valen felt cold when he understood what they were. The demons had taken the souls of the people they had killed. Now all of those souls were being pulled up to the eye, along with every scrap of Chaos Energy that had leaked into the air. Even what was left of the Rank 4 demon that Raylan had killed came floating out of the ground and joined the stream.
 
-The Ashen Witch's next gesture was broader, her sleeve sliding back to reveal a thin wrist inscribed with faint, intricate sigils.
+The Ashen Witch looked up, and her fire burned brighter. It caught many of the lights on their way up and burned them clean, until there was nothing left that the eye could have taken. In response, the eye only pulled harder. The air shook, as both of them were tugging at the same thing. She wanted to destroy it, while the eye wanted to keep it.
 
-Circles of pale light bloomed in the air above the forest, each centered over a visible gate. Lines of power connected them in a vast web, a formation that had likely been laid long before today and only now awakened fully.
+In the end, neither of them got everything. The eye swallowed a part of the souls before the last gate snapped shut. The cracks in the sky trembled.
 
-The blue fire spread along those lines.
+Lowering her hand, the Ashen Witch turned to the skeleton hands.
 
-One by one, the gates were seized by that cold flame. Their edges curled inward, shrinking. Demons still halfway through were either forced back or severed mid-transit, their bodies torn apart as the doors closed around them.
+The man was barely alive by now. His soul was already halfway out of his body, and the ghostly fingers had gone in so deep that they were draining both his life and the power he had just stolen. Although he had screamed until his voice was hoarse, he was still screaming. The death aura below him was getting thicker.
 
-The gigantic eye above the valley narrowed further.
+The Ashen Witch pressed her lips together. There was a staff in her hand, although Valen was quite sure that it had been empty a second ago. It was a plain gray rod without any decoration, which looked more like a walking stick than something a great mage would carry.
 
-As the gates began to shut, the eye reacted.
+As she drew a sign in the air with it, a second formation lit up. This one was so large that it covered the whole forest. There were circles and symbols above the ground, and even more of them shining through it from below. For a short while, Valen could see how Dawn Forest was really built. There were anchor points and sealed places everywhere, and old arrays that lay buried under the trees.
 
-The golden iris tightened, plates shifting rapidly. The pupil deepened, the void at its center darkening beyond black.
+"You old lich," said the Ashen Witch in a cool voice. "You will stay in your cage."
 
-Soul-light began to rise from the battlefield.
+She brought the staff down.
 
-Every demon that had harvested souls and spirits, every shred of Chaos Energy that had leaked into the air: threads of that essence were drawn upward now, pulled toward the staring abyss. Even scraps of the destroyed Rank 4 and lesser invaders joined the stream.
+The whole weight of the formation fell on the skeleton hands. They twitched and squeezed so hard that they almost tore the man's soul out completely. But then the seal got hold of them and dragged them back into the ground.
 
-The Ashen Witch's gaze flicked up.
+However, they kept their hold on the man. They took him along, his soul and his body, down into the crack. It tried to stay open, but the lines of light around it grew thicker and pushed it together from both sides. Slowly, it closed. The death aura thinned out and disappeared, and the air became warm again.
 
-Her fire surged.
+The screaming had stopped as well.
 
-The pale blue flames that wrapped the closing gates brightened, trying to seize more of the escaping essence, to burn it clean before it reached the eye. Some of the rising soul-threads caught in the fire and vanished, purified to nothing.
+---
 
-But the eye was not passive.
+Far below the roots and the stones and the old ritual chambers, something ancient had woken up for a short while. Now it was settling down again.
 
-It increased its pull.
+*That mind that was scanning the labyrinth,* it thought. It had not spoken aloud for many centuries. *It could trace the whole place at once. That one is dangerous.*
 
-The air trembled with the strain as two forces tugged at the same resource: one seeking to erase, the other to salvage. In the end, the eye managed to draw a portion of the gathered souls and Chaos remnants into its pupil before the last gate snapped shut.
+It would have sighed, but it did not have any lungs.
 
-The cracks in the sky shuddered.
+*This era is troublesome.*
 
-The Ashen Witch lowered her hand.
+---
 
-Her attention shifted to the spectral hands still gripping the struggling Rank 7.
+On the surface, the last traces of the ghostly light had faded from the ground. While the Ashen Witch looked over the battlefield once more, nobody dared to move. After that, she turned to the eye. It was already half gone, and the fire in her own eyes dimmed slightly as she watched it. Whatever had been going on between the two of them, it seemed to be over for today.
 
-His body hung between life and death, soul half-torn from his flesh. The ghostly fingers that had pierced his aura were now deeply embedded, drawing not just his life but the Chaos-tainted power he had claimed.
+She left without saying goodbye to anybody. Her robes turned into light, which shrank until it was only a small bright point. It shot away towards the west, just as fast as it had come.
 
-His screams had become hoarse, but they continued.
+It took a while before anybody moved.
 
-The death aura pouring from the cracks below him thickened.
+"It is over!" somebody shouted at last.
 
-The Witch's lips thinned.
+That was when the cheering began. It was only a few voices at first, but it spread quickly as people understood that they were going to live. They lowered their shields and their bows. Some of them simply sat down where they were standing, and some of them were crying.
 
-She raised her staff, or something that had not been there a heartbeat earlier but now rested in her hand as if it had always belonged there. The rod was a dull, ashen grey, unadorned, more like a walking stick than a mage's ceremonial focus.
+Strictly speaking, it was not completely over yet. There were still a few Blights and lesser demons left, and some of them were trying to get up again. Going from one to the next, the remaining fighters of Rank 4 and above finished them off with a sword or a spell. They did it quickly and without a word, because they were too tired for anything else. After a few minutes, the last monster was dead.
 
-She traced a pattern in the air.
+Aelindra's spirits put down their roots again, and the torn ground around them partly closed up. They were smaller now, and the moss on them glowed less than before. But they were still standing.
 
-A formation bloomed across the forest: vast, intricate circles and sigils flaring to life above and below the ground, lines of pale light intersecting in complex geometry. For a moment, a portion of Dawn Forest's true structure was revealed: anchor points, sealed nodes, buried arrays.
+Valen breathed in deeply. The air still tasted of ash and blood, but at least there was nothing foreign in it anymore.
 
-"You old lich," she said, voice cool. "You will stay in your cage."
-
-Her staff came down.
-
-Power from the formation slammed into the spectral hands.
-
-The deathly constructs spasmed. For a moment, their grip tightened, nearly tearing the Rank 7's soul free entirely. Then the binding force of the seal reasserted itself, dragging the hands back.
-
-They did not release their prize.
-
-They took him with them.
-
-The spectral fingers, still wrapped around soul and vessel both, sank back into the abyss below. The crack tried to widen, resisted by the defensive formation. Light-lines thickened around it, pressing inward.
-
-Slowly, reluctantly, the fissure closed.
-
-The death aura thinned as if a great lung had exhaled and gone still again.
-
-In the depths, far below roots and stone and old ritual chambers, an ancient consciousness stirred and then settled.
-
-That scanning consciousness, it thought, in a voice that had not been spoken aloud for centuries, capable of tracing the whole labyrinth at once… dangerous.
-
-If it had lungs, it might have sighed.
-
-This era is troublesome.
-
-On the surface, the last of the spectral glow faded from the closed cracks.
-
-The Ashen Witch surveyed the battlefield.
-
-Dawn Forest held its breath.
-
-For a moment, it seemed as if the world existed only in the space between her inhalation and exhalation.
-
-She turned.
-
-The pale fire in her eyes dimmed by a fraction as she regarded the distant, half-faded eye in the sky. Whatever silent contest had just played out, it appeared finished, for now.
-
-Without a word, the Ashen Witch's form blurred.
-
-The ash-grey robes folded into light. The pale flames that had wrapped her presence drew inward, compressing to a single ember-bright point that shot back toward the western horizon, leaving only a faint afterimage and the lingering echo of her pressure.
-
-She left as abruptly as she had arrived.
-
-Only when her presence vanished did the battlefield remember how to breathe.
-
-Someone shouted.
-
-"It is over!"
-
-The words broke whatever fragile restraint had held the crowd in silence.
-
-A ragged cheer rose from scattered pockets of survivors, spreading outward as realization caught up to exhausted minds. Shields lowered. Bows dipped. Those who were still standing sagged where they were, some falling to their knees in the torn earth.
-
-The battle was not entirely done.
-
-Here and there, Blights and stubborn lesser demons still twitched or struggled to rise. The remaining Rank 4 and above fighters moved almost automatically, finishing them off with efficient strikes, spells, or summoned roots and blades. No flourishes, no displays: just clean, practiced kills from people who had no energy left for anything else.
-
-Within a dozen breaths, the last of the monsters fell.
-
-The forest groaned softly as Aelindra's spirits rooted themselves again, reasserting control over damaged ground and broken trees. Their forms were smaller now, less vibrant, but still standing.
-
-Valen let out a slow breath he had not realized he had been holding.
-
-His barriers were gone. The air tasted of ash, blood, and the fading traces of foreign power.
-
-Beside him, Amber lowered her saber.
-
-The golden light along the blade flickered once, then steadied as her reinforced body caught up with the abrupt end of immediate danger. Sweat and blood streaked her face, but her eyes remained sharp, following the last falling Blight until it lay still.
+Amber lowered her saber beside him. Her face was covered in sweat and blood. She kept her eyes on the last Blight until she was sure that it would stay down.
 
 "It is really over," she said quietly.
 
-Valen watched the sky where the eye's cracks had been.
+In the place where the cracks had been, the sky was whole again. *It is not over,* thought Valen. *It has only been postponed.* But he kept it to himself, because she looked like she needed it to be over.
 
-Not over, he thought. Just… postponed.
+The instructors were already walking among the students, looking at wounds, counting heads and calling out names. Not all of the names were answered.
 
-He did not say it aloud.
+Valen thought about everything he had seen today. There was a labyrinth under his feet, with something sealed inside it that could kill a spell just by touching it. There was an eye behind the sky. And there was a woman who could fly in from the west, put both of them in their place and be home in time for dinner.
 
-Amber's shoulders eased by a fraction as the shouts and cries of victory spread. Instructors moved among them, checking wounds, counting heads, looking for names that would never answer again.
+*It was a valuable experience,* he decided. *But I have to become a lot stronger if I want to explore this world and watch the story from the sidelines.*
 
-Valen considered the shattered labyrinth below, the sealed presence beneath Dawn Forest, the eye in the sky, and the blazing light that had come from the west.
+He brushed the dust off his cloak, which hardly helped.
 
-It was valuable experience, he thought. But, I need to be stronger if I want to explore this world and watch the events unfold from the sidelines.
+"I think we can say that our mission is complete," he said. "Let's help the wounded before we go back."
 
-He brushed dust from his cloak.
+Amber stayed where she was, looking at him as if there was something she could not make sense of.
 
-"Our mission can be said to be done," Valen said. "Let us help the wounded before we return."
+"You don't look shaken at all," she said.
 
-Amber glanced at him, something weighing behind her gaze.
+"We have decided to become a mage and a warrior," said Valen. "This is going to be a part of our lives from now on."
 
-"You do not look shaken by the events," she said.
+It took her a while longer, but then she nodded.
 
-"We have chosen the paths of mages and warriors," Valen replied. "This will be part of our life from here on."
-
-Amber studied him for a moment longer, then nodded.
-
-Together, they descended the slope toward the scattered groups of students and instructors still standing in the aftermath, joining the living as they began to take stock of what remained.
+Together, they walked down the slope to where the others were gathering. An instructor, who was kneeling beside a boy with a broken arm, asked if either of them had any bandages left. Valen opened his bag and began to look for them.

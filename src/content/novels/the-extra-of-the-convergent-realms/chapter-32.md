@@ -5,246 +5,172 @@ chapterTitle: "Aftermath"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-Despite the faint swamp stench seeping into the very cracks of the cobblestones, the Worm Outpost was brightly lit that night.
+The Worm Outpost still smelled of swamp and always would, as the smell had gotten into the cobblestones a long time ago. But that night, it was brightly lit.
 
-After spending days burying the dead, patching up the injured, and mourning the disaster, the festivities and celebrations lifted spirits that had sagged under the weight of loss.
+The last few days had been hard. They had buried the dead, patched up the wounded and mourned the ones who were gone. Now people needed something else, so there were candles burning in front of every shop. The largest celebration was held in the southern part of the outpost, in the grand hall of the Guild State branch.
 
-Candles flickered in front of every shop, their warm glow pushing back the darkness. The largest celebration was held in the grand hall of the Guild State branch in the southern part of the outpost.
+Somebody had been generous when they called it a grand hall. The guests kept bumping into each other as they sang and danced, but most of them were too drunk and too relieved to mind.
 
-"Grand" was a generous term.
+On the balcony above the main floor, Amber and Valen were leaning against the railing. Each of them had a mug of Swamp's Edge Ale, which was very popular around here. It tasted of wild herbs with a hint of peat, and it was rather strong.
 
-In the cramped space, guests bumped into each other regularly as they sang and danced after intoxicating themselves with drink and relief.
+"Grand-aunt does not really have the Lumis bloodline," said Amber. She had been explaining her family for quite some time now. "She only married into the royal family."
 
-On a balcony overlooking the main floor, Amber and Valen leaned against the railing, each holding a mug of the popular Swamp's Edge Ale. The brew tasted faintly of peat and wild herbs, sharp enough to cut through the lingering fatigue.
+Raylan, Elara and Marcus were sitting at the small table next to them. Elara, who loved to hear about nobles and royalty, was leaning forward. She had one question after another about the laws of succession and about who had married whom, and Amber answered all of them. Raylan was busy with a plate of roasted monster meat, but he nodded whenever Amber seemed to expect it. Marcus was listening as well, while talking quietly with Raylan in between.
 
-Below them, the crowd swayed and roared.
+Valen had stopped listening at the third cousin. With a few of her spirits hidden in the cracks of the hall, Iris had been collecting stories all evening. Now he was going through them one by one.
 
-"Grand-aunt is not from the Lumis family bloodline," Amber said, continuing a rambling explanation she had been carrying on for some time now. "She married into the royal family."
+Apparently, Dawn Forest had not always been a forest. Long before the Radiant Empire existed, there had been a country here called the Dawn Kingdom, and this had been the land around its capital. Its last king wanted more power than any living man could have. So he chose the path of undeath, turning most of his own people into undead servants along the way.
 
-The three sitting at the small table near them on the balcony listened with varying degrees of attention.
+In the end, a hero defeated his army and sealed the king below the ground. The descendants of that hero went on to found the Radiant Empire.
 
-Elara leaned forward, clearly invested in the gossip about nobles and royalty. She carried the conversation with Amber, asking pointed questions about succession laws and marriage alliances.
+"Master, you might have touched the seal of that undead king," said Iris in his mind.
 
-Raylan was busy devouring a plate of roasted monster meat, chewing methodically while occasionally nodding at whatever Amber said.
+Valen took a sip of his ale. "Then I am glad that we left in time."
 
-Marcus listened attentively, his gaze flicking between Amber and Raylan as he held his own quiet conversation with the latter in between bites.
+"So am I. That lich has devoured the leader of the Dark Guild, who was a Rank 7. It was probably enough food to keep him alive for a few more centuries."
 
-Valen leaned back and tuned them out.
+"The Ashen Witch did not do anything about that part," Valen thought back. "She let him take the man with him. Maybe it is useful for somebody to keep that lich down there."
 
-Instead, he sorted through the information Iris had been gathering all evening: snippets of conversation from the hall below, overheard while her hidden constructs perched in the cracks and shadows.
+"There is still so much for us to learn and explore in this world, Master!" said Iris. She was beaming at him, although only he could see it, and Valen had to smile as well.
 
-Apparently, Dawn Forest had once been part of the capital territory of an ancient kingdom called the Dawn Kingdom, which had ruled this land before the Radiant Empire ever rose.
+"What are you smiling about?" asked Amber. She had finally run out of relatives. "You have not even finished your ale."
 
-The king of that era had chosen the path of undeath, seeking ultimate power. In doing so, he turned most of his kingdom into undead minions.
+"Drink up, Cousin Valen!" said Marcus from the table, raising his own mug.
 
-Eventually, a hero emerged. The king was sealed, his undead army destroyed. The hero's descendants became the founders of the Radiant Empire.
+Valen clinked his mug against Amber's and emptied it in one go. When he waved to the waiter for another one, everybody cheered.
 
-"Master," Iris said quietly in his mind, "you might have touched the seal of that undead king."
+"Come on," said Amber, pulling at his arm. "Let's dance."
 
-Valen sipped his ale.
+She dragged him down the stairs before he could think of an excuse. Seeing the two of them coming, the musicians began to play faster. There was hardly any room, so they spent most of the dance dodging elbows and spilled drinks. But Amber was laughing, and Valen found that he did not mind it at all.
 
-"It is fortunate we retreated in time," he replied.
+After a while, he happened to look up at the balcony. Kale Karst and his party were standing at the table of the other three, and it did not look like a friendly talk. Elara was sitting very straight, and Marcus had leaned back in his chair to get a better look at them.
 
-"Indeed. That lich likely gained enough sustenance from devouring the Rank 7 Dark Guild leader to survive for a few more centuries."
+*Of course,* thought Valen. *There is a party and there is an arrogant young master. It would have been strange if he had not come over.*
 
-"The Ashen Witch did not interfere with the process," Valen noted. "Perhaps there is some benefit in keeping that lich sealed below."
+From the crowded dance floor, he could see very little, and Amber had noticed nothing. But Iris's spirits, which were still hiding in the ceiling, were recording every word and every gesture.
 
-"Master," Iris said, her tone brightening, "we have much to learn and explore in this world."
+Fortunately, it did not become a fight. Later in the evening, a few drunk men did begin to hit each other, but the guards threw them out. Apart from that, the night was peaceful.
 
-She gave him an excited smile, visible only to his eyes.
+---
 
-Valen smiled as well.
+On the next day, most of the survivors packed their things and got ready to leave Dawn Forest.
 
-"What are you smiling about?" Amber's voice pulled him back. She was watching him, her expression unreadable. "You have not finished your Swamp's Edge Ale."
+Raylan, Marcus and Elara asked if they could travel back together with Amber and Valen. Valen thought about it for as long as he could without being rude. Unfortunately, he found no good reason to refuse, so they all traveled together.
 
-"Cousin Valen, drink up!" Marcus chimed in from the table, raising his own mug.
+They crossed the Stinking River on the first day. To his relief, nobody fell in and nothing terrible came out. But monsters attacked them so often that they made little progress. When it became dark, they had to set up their camp on some high ground near a stream.
 
-Valen lifted his drink and clinked it against Amber's.
+Amber had been quiet the whole day. Usually, she was the first one to draw her weapon, but today, she had left most of the monsters to Valen. Now she was sitting in an armchair that Valen had woven for her out of vines, sipping the soup he had cooked.
 
-He drained the ale in one long pull, then signaled the waiter for another.
+"What do you think is wrong with her, Iris?" he asked silently.
 
-Everybody cheered.
+"I can only guess, Master. I think that the battle has left its mark on her, and she is tired of violence."
 
-"Come," Amber said, pulling his arm. "Let us dance."
+Valen thought back to the end of the battle. "She told me that I did not look shaken at all. I gave her some answer, and then I forgot about it. I never asked myself why she had said it."
 
-She dragged him down to the crowded floor below.
-
-The musicians hurried their tempo as the two of them joined the throng. They danced as much as the cramped space allowed, weaving between other pairs, dodging elbows and spilled drinks.
-
-While they moved, Valen noticed something on the first floor.
-
-Kale and his party had approached the trio's table. Words were exchanged: sharp ones, judging by the tightness in Elara's posture and the way Marcus leaned back slightly, assessing.
-
-Standard protagonist confrontation.
-
-From the packed dance floor, it was difficult to see clearly.
-
-Amber danced on, oblivious.
-
-But the Iris constructs hidden between the cracks in the ceiling and floor observed carefully, recording every word, every gesture.
-
-Fortunately, there was no escalation.
-
-The evening passed without major incident. A few drunkards tussled and fought, but nothing the guards could not manage.
-
-The next day, most of the survivors prepared to depart from Dawn Forest.
-
-The trio (Marcus, Raylan, and Elara) asked to join Amber and Valen on the journey back.
-
-Valen could not come up with a reasonable excuse to reject them.
-
-Much to his dismay, they traveled together.
-
-On the first day, they crossed the Stinky River without incident.
-
-To Valen's relief, there were no accidents, though monster attacks were frequent enough to slow their pace. By evening, they had to set up camp on high ground near a stream.
-
-Amber had been quieter during the day.
-
-She did not take much initiative to fight, leaving Valen to deal with most threats that came their way. She moved through the day like someone going through familiar motions without truly engaging.
-
-Now, she sat slumped in a cozy chair Valen had shaped from vines, sipping soup he had cooked over the fire.
-
-"What do you think is the problem, Iris?" Valen asked silently.
-
-"Master, my best guess is that she is slightly traumatized and weary of violence."
-
-Valen considered that.
-
-"She asked me how I was not shaken by the events," he said. "I did not think deeply about her feelings behind that question."
-
-"That is natural, Master. But try to be more perceptive from now on."
+"That is natural, Master. But please try to notice it the next time."
 
 "What can I do to help her?"
 
-"Master, you will most likely be unable to help her. She must overcome it on her own. She needs to come to terms with her strengths and weaknesses, realize the dangers of her trade, and make peace with it."
+"I am afraid that there is not much you can do," said Iris gently. "She has to come to terms with it herself. She has seen how dangerous this profession is. Now she has to look at what she can do and what she cannot do, and make her peace with it."
 
-Valen glanced at the trio, who were playing cards among themselves nearby.
+The other three were playing cards on the other side of the fire. They had asked Amber to join them, but she had refused. So Valen had put his own chair next to hers, where the two of them ate their soup in silence.
 
-Amber had refused to join them.
+"Why are the others all right?" he asked after a while.
 
-So Valen had chosen to sit close to her instead, sipping soup in quiet companionship.
+"Everybody has lived a different life, Master, so everybody has a different way to deal with such things. Raylan and Marcus have not had it easy. But Amber is a beloved princess. I think that people have always shown her a gentler version of the world."
 
-"How come the others are not affected?" he asked.
+Valen turned to look at her. Her bowl was empty.
 
-"Everybody has different life experiences, different levels of resilience, different ways to cope with existential threats of that magnitude," Iris explained. "Perhaps Amber was not exposed to the darkness of the world in the same way. Being a beloved princess, she was most likely raised with a gentler version of reality."
+"Would you like some more?" he asked.
 
-Valen turned to look at Amber.
+She nodded without a word. The pot was empty too, so he poured the rest of his own soup into her bowl.
 
-"Need a refill?" he asked.
+Amber saw it. She looked at him for a moment before she went on eating.
 
-She nodded without speaking.
+The night had begun, and far away in the forest, animals were calling to each other. Valen offered to take the first watch so that the others could sleep.
 
-He poured the remainder of his soup into her bowl. There was none left in the pot.
+"You can rest too, Master," said Iris when everybody was in their tents. "I will keep watch."
 
-She looked at him plainly for a moment, then resumed eating.
+"Isn't it too risky for you to come out?"
 
-The night was long, and the forest came alive with distant calls and rustling leaves.
+"I do not have to come out, Master. I can hide inside some insects and watch the surroundings with them."
 
-Valen volunteered to take the first watch and let everyone else sleep.
+"That's a good idea," said Valen.
 
-"Master," Iris said, "you can also rest. I will keep watch."
-
-"Is it not risky for you to come out?"
-
-"Master, I can possess some insects and control them to monitor the surroundings."
-
-"Good idea."
-
-Valen caught four fireflies and sent them out with Iris spirits embedded within. The tiny lights drifted into the darkness, spreading out to form a loose perimeter.
+He caught four fireflies, and Iris put a small part of herself into each of them. They flew off in four different directions. Nobody would have looked at them twice.
 
 "Good night, Master."
 
 "Good night, Iris."
 
-Valen settled into his cozy chair made of vines, pulled his blanket over himself, and let the forest sounds wash over him.
+Leaning back in his chair, Valen pulled his blanket up to his chin and listened to the sounds of the forest. Around midnight, Marcus came to take over from him. What happened after that, Valen did not remember. But he woke up in his own tent the next morning and felt wonderful.
 
-Around midnight, Marcus replaced him.
+---
 
-Valen did not remember what happened after that and woke refreshed in his small tent.
+When he came out, Amber was already up. Still in her nightclothes, she was sitting in front of the fire and poking at it with a stick.
 
-Coming out of his tent, he saw Amber already awake but still not dressed. She was poking at the fire with a stick like a distracted child, prodding embers without purpose.
+"You are usually ready before I am even awake," said Valen. "Did you not sleep well?"
 
-"You are usually ready before I wake," Valen called out. "Did you not sleep well?"
+Her head shot around, and she glared at him. She was really angry, although he had no idea what he had done.
 
-She turned her head quickly and glared at him, sharp, angry, for reasons he could not determine.
+"It's all right," he said carefully. "There is no hurry."
 
-"It is all right," he said carefully. "Take your time."
+After that, he went into the forest to wash up and took somewhat longer than he needed to.
 
-He retreated into the forest to attend to his morning needs.
+By the time he came back, she was dressed. But her hair was still tangled, and her cloak was hanging down lower on one side than on the other. She was still glaring at him.
 
-When Valen returned, Amber was dressed, but her hair remained tangled and her cloak sat unevenly on her shoulders. She still watched him with irritated eyes.
+Elara crawled out of her tent and looked from one to the other. "What is wrong with her?" she whispered.
 
-Elara emerged from her tent and paused, looking between them.
+"I would like to know that, too," said Valen.
 
-"What is wrong with her?" she asked quietly.
+They took down the camp and continued on their way, but her mood stayed the same. Amber would walk far ahead of them, only to suddenly fall behind. When somebody spoke to her, she snapped at them or ignored them completely.
 
-"I am just as confused as you are," Valen replied.
+There was still a lot of fog that morning. After a while, something pale appeared in it. It was a Rank 2 ghost, which had no real shape and kept fading away and coming back again.
 
-Sometime later, they broke camp and continued their journey.
+Suddenly, mana burst out of Amber. She tore her saber out of its sheath, ran at the ghost and began to hack at it. She struck it again and again, as hard as she could. Every time, the blade went through it as if there were nothing there.
 
-Amber was more whimsical and moody as the day wore on.
+Physical attacks do not work on ghosts. Amber knew that very well.
 
-In the early morning fog, they came across a Rank 2 ghost drifting through the mist: a pale, formless thing that flickered in and out of visibility.
+The ghost was just as harmless to her, as Valen had already cast a Spirit Ward on her. But something was clearly very wrong with her. Running after her, he caught her wrist in the middle of a swing and felt it right away.
 
-Suddenly, Amber erupted with mana.
+He put the back of his hand on her forehead.
 
-She tore her saber from its sheath and charged after the ghost, hacking at it wildly. Each swing passed through the spectral form without effect. Physical attacks could not harm spirits.
+"She is burning up," he said, as the other three came running.
 
-Neither could the ghost harm her; Valen had already wrapped her in a Spirit Ward.
+That should have been impossible. Mages and warriors do not get sick from the things that ordinary people get sick from. If one of them has a fever, it is usually a terrible plague or a curse.
 
-Valen immediately knew something was wrong.
+Amber's eyes were glassy and seemed to look right through him.
 
-He caught up to her in a few strides, catching her wrist mid-swing. The trio arrived moments later.
+"You... you cannot..." she muttered. She was swaying on her feet. "I... you... never... never let you..."
 
-"She is…" Valen pressed the back of his hand to her forehead. "She is burning up."
+After that, the words became impossible to understand.
 
-Ordinary germs could not affect mages and warriors. They rarely fell sick unless exposed to an extraordinary plague or curse.
+"She is delirious," said Valen. He was frightened now. In his mind, he went through every book he had read in the library of the Academy, about herbs and about alchemy and about anything else that might have helped. Not a single thing fit.
 
-Amber's eyes were unfocused, glassy.
+"I don't know how to help her," he admitted.
 
-"You… you cannot…" she muttered, swaying. "I… you… never… never let you…"
+"Amber," said Elara. She took her other arm and held her up, because her knees were giving way.
 
-Her words tangled, half-formed and slurred.
+Valen needed only a moment to make up his mind.
 
-Valen was alarmed.
+"The three of you should stay on the route that we talked about," he said. "I will take a shortcut and bring her to an experienced healer."
 
-"She is delirious."
+"But Master," said Iris quietly, "they might find out about your endless mana."
 
-His mind raced through everything he had read in the Academy library: books on herbs, alchemical texts, etc
+"This is an emergency," he answered.
 
-Nothing fit.
+After turning his backpack around so that it hung in front of his chest, he lifted Amber onto his back. With his Barrier Magic, he made a few thin, invisible straps and tied her to himself, so that she would not slip. Her head fell on his shoulder. He could feel her breath on his neck, and it was much too hot.
 
-"I do not know how to help her," he admitted.
+He crouched, and a pillar of earth shot up under his feet and threw both of them into the air. The wind tore at his cloak. Before they could begin to fall, a second pillar rose up in front of them, and he jumped off from it without slowing down.
 
-"Amber…" Elara moved to support her other arm, steadying her as she sagged.
+---
 
-Valen made a decision.
+The other three were still standing in the fog with their heads tilted back. One pillar after another rose out of the forest, each of them further away than the last one, until Valen was out of sight.
 
-"You three, continue on the route as we discussed," he said. "I will take a shortcut and bring her to an experienced healer."
+Marcus blinked. "Did he just..."
 
-"But Master," Iris warned quietly, "doing so may risk exposing your endless mana."
-
-"It is an emergency."
-
-Valen swung his pack around to his chest and lifted Amber onto his back. He used his barrier magic to form thin, invisible straps that secured her upper body to his, keeping her stable.
-
-Her head lolled against his shoulder, breath hot and uneven against his neck.
-
-He crouched.
-
-With a burst of will and mana, a column of earth surged up beneath his feet, launching him into the air like a slingshot.
-
-Wind tore at his cloak as he flew upward, then forward, carried by momentum and guided by a second pillar that rose ahead to catch him.
-
-Behind him, the trio stood dumbfounded, staring at the retreating figure vanishing into the forest canopy.
-
-Marcus blinked.
-
-"Did he just—"
-
-"That was at least a dozen continuous earth spells," Elara whispered, voice full of disbelief.
+"Those were at least a dozen earth spells," whispered Elara. "He did not even stop in between."
 
 Raylan scratched his head.
 
-"Guess he really likes her."
+"I guess he really likes her," he said.

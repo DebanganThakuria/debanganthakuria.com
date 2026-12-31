@@ -5,222 +5,188 @@ chapterTitle: "Air Bullets"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The following days blurred together in a haze of endless reading and Dream Learning sessions. Valen practically took up residence in the grand library, systematically absorbing every scrap of knowledge he could access. Of course, there were no spell books or cutting-edge magical theories among the shelves, and certainly no advanced weapon techniques.
+Valen practically lived in the grand library for the next few days. He flipped through books from morning until evening, took his short naps, and flipped through some more. By the third day, the librarian had stopped sighing and simply brought him a blanket.
 
-In a world where extraordinary power was indistinguishable from military secrets, such knowledge was carefully guarded. Access to real magical techniques was strictly controlled, creating an almost insurmountable barrier for those born without privilege.
+Of course, there were no spell books among them, and no advanced weapon techniques either. In this world, extraordinary power was treated like a military secret, so nobody left it lying around on a shelf. Those who were not born into a powerful family had a very hard time getting access to it.
 
-For commoners, there were only three realistic paths to power.
+For commoners, there were only three realistic paths.
 
-The first and most coveted was admission to the Radiant Academy. The top one percent of geniuses (those with exceptional talent, iron determination, or both) could pass the brutal entrance examinations and secure their futures. Academy graduates were set for life. They could join noble families as valued retainers, rise through military ranks to positions of authority, or even establish their own families if their achievements warranted recognition.
+The first and the best one was the Radiant Academy. Only the top one percent could pass its entrance examination, but those who did were set for life. They could serve a noble family, become officers in the army, or even found a noble family of their own if they achieved enough.
 
-The second path lay through the guilds: private organizations that operated across national borders with surprising autonomy. These guilds weren't tied to any single kingdom or empire, functioning as quasi-independent entities with their own hierarchies and rules. However, they weren't entirely free agents either. They had to follow the laws of whatever nation they operated in, and during times of disaster or war, they bore the obligation to protect common citizens without taking sides in political conflicts. This freedom and enforced neutrality was guaranteed by the Guild State, a powerful city-state governed by a coalition of the world's most influential guilds. The Guild State's military and economic might ensured that no empire could simply crush the guilds or force them into servitude.
+The second path was to join a guild. The guilds were private organizations with their own ranks and rules, independent of any kingdom or empire. However, they still had to follow the laws of the country they were working in. During wars and disasters, they were also obliged to protect the common people without taking any side. In return, they were left alone. If any empire tried to force them into its service, it would have to deal with the Guild State, a powerful city-state run by the most influential guilds in the world.
 
-I want to visit the Guild State someday, Valen thought as he read about their structure. The novel barely mentioned it, but an entire city run by independent mages? That sounds fascinating.
+*I want to visit the Guild State someday,* thought Valen as he read about it. *The novel barely mentioned it. But an entire city run by independent mages sounds fascinating.*
 
-The third and least prestigious option was military service. National armies always needed warriors and mages, though the training, resources, and advancement opportunities were significantly inferior to the other two paths.
+The third path was the army. Since every nation needed warriors and mages, it was the easiest one to get into. But the training was worse, the resources were fewer, and it was hard to rise.
 
-For noble families, the situation was somewhat easier, but only somewhat. Most established families possessed their own magical inheritances, techniques passed down through generations. However, the complete, unredacted versions of these family legacies were typically reserved for the main family line or the designated heirs. Cadet branches and lesser children received only fragments, enough to establish a foundation but not enough to reach true greatness. Even nobles often found themselves pursuing one of the three standard paths if they wanted to escape the limitations of their birth order.
+It was easier for nobles, but not by as much as one would think. Most noble families had their own techniques, which they passed down from one generation to the next. But the complete versions were kept for the main line and the heir. The other children only received parts of them, which was enough to get started, but not enough to become truly strong. So in the end, many nobles had to take one of the same three paths as everybody else.
 
-After eight intensive days, Valen had consumed nearly every worthwhile text in the library. What remained were trade records, biographical accounts of long-dead ancestors, and various practical manuals on skills like sewing, cooking, or, memorably, "A Wife's Guide to Ensuring Your Husband's Contentment."
+After eight days, Valen had gone through nearly every useful book in the library. What remained were trade records, the biographies of some long-dead ancestors, and a few practical manuals on sewing and cooking. There was also one called *A Wife's Guide to Ensuring Your Husband's Contentment*, which he put back very quickly.
 
-"The competition is the day after tomorrow," Valen noted as he closed the final worthwhile tome. "I should probably practice moving my body around tomorrow. All this reading has made me sedentary."
+"The competition is the day after tomorrow," he said, closing the last book. "I should get some exercise tomorrow. I have done nothing but sit for eight days."
 
-The next morning found Valen in the courtyard of his family line's mansion, performing the body tempering exercises that formed the foundation of all physical training in this world.
+"I was going to mention it, Master," said Iris.
 
-The body tempering exercises resembled calisthenics from his previous world: pull-ups, push-ups, squats, and various dynamic movements designed to strengthen every muscle group while promoting flexibility and coordination. Nearly all mages and warriors incorporated these exercises into their daily training regimens, recognizing that even supernatural power required a physical vessel capable of channeling it effectively.
+---
 
-"Ninety-eight... ninety-nine... one hundred!" Valen dropped from the pull-up bar, landing lightly on his feet. "Phew. I've got to admit, this body is excellent. Perfectly muscular without being bulky." He flexed experimentally, appreciating the lean strength that had developed through years of training. "And after becoming a Rank 1 Mage, I've gained what's practically superhuman strength compared to ordinary people."
+The next morning, Valen went out into the courtyard of his family's mansion to do his body tempering exercises.
 
-"However, Warriors specialize in physical enhancement spells and weapon techniqes," Iris reminded him. "Their raw strength will exceed yours significantly. You'll need to rely on agility: darting around, maintaining distance, and attacking with Air Bullets from range."
+They were the foundation of all physical training in this world, but to Valen they were very familiar. There were pull-ups, push-ups, squats and various stretches. Almost all mages and warriors did them every day, because even magic needed a strong body to carry it.
 
-"Right." Valen retrieved the golden-shelled Soul Crystal from his pocket and held it in his palm. He formed his other hand into a gun shape with his index finger and thumb extended, aiming at a wooden target board mounted across the courtyard.
+"Ninety-eight... ninety-nine... one hundred!" Dropping from the pull-up bar, Valen landed lightly on his feet. "Phew. I have to admit, this body is excellent." He flexed his arm and nodded at it with approval. In his previous life, he could not do ten. "It feels like I have become superhuman."
 
-Let's see what magic combat actually looks like, he thought with barely suppressed excitement.
+"You have, compared to ordinary people," said Iris. "However, Warriors specialize in strengthening their bodies, so they will be much stronger than you. You will have to stay away from them, keep moving, and attack with Air Bullets from a distance."
 
-"The old goblin was a Rank 1 Mage," Iris explained, "so the Air Bullet spell is also Rank 1 in power. Since we consumed his soul completely rather than taming it, we cannot improve the spell's fundamental strength anymore."
+"Understood." Valen took the Soul Crystal in its golden shell out of his pocket and held it in one hand. With the other one, he pointed his finger like a gun at a wooden target on the far side of the courtyard. He had been looking forward to this for eight days.
 
-"That should be sufficient for now," Valen replied as a small sphere of white mana coalesced at his fingertip, glowing like a miniature star.
+"The old goblin was a Rank 1 Mage, so the Air Bullet is also a Rank 1 spell," Iris explained. "We have consumed his soul instead of taming it, so the spell itself cannot grow any stronger."
 
-"The spell has two primary components," Iris continued in her teaching mode. "First is Coagulation: using mana as a binding agent to compress ambient air molecules into a solid or semi-solid projectile structure. The denser the coagulation, the more mass and penetrating power the bullet possesses. Second is Motion: applying directional force to propel the coagulated structure forward at high velocity. The stronger the motion component, the faster and more accurate the projectile."
+"It should be enough for now," said Valen, as a small ball of white mana formed at his fingertip.
 
-"Can we modify these components?"
+"The spell has two parts, Master. The first is Coagulation, where mana presses the air together until it becomes almost solid. The denser the bullet is, the harder it hits. The second is Motion, which pushes the bullet forward. The stronger the push, the faster it flies."
 
-"We cannot significantly alter the spell's fundamental power output without the goblin's soul to refine it further," Iris explained. "However, we can modify the form and delivery mechanism. Instead of a simple spherical bullet, we can create two distinct mana constructs: a barrel-shaped guide with internal rifling grooves to impart spin stabilization, and a more aerodynamic projectile. This should improve accuracy and effective range."
+"Can we change any of it?"
 
-As Iris activated the spell through the Soul Crystal, two constructs materialized: a short, translucent barrel hovering before Valen's extended finger, complete with spiraling grooves along its interior, and an elongated bullet loaded within it. Valen focused on the target and released the projectile with a thought.
+"We cannot increase its power, but we can change its shape. In place of a round bullet, I suggest that we make two things. The first is a barrel with spiral grooves on the inside, so that the bullet spins. The second is a longer bullet, which will fly better. That should improve both the accuracy and the range."
 
-The bullet shot forward with a sharp crack of displaced air, striking the target slightly off-center but with satisfying force. The wooden board splintered where the mana construct impacted, leaving a crater that would have shattered bone if it had struck a person.
+"So, a rifle," said Valen.
 
-So this is offensive magic, Valen marveled.
+"So, a rifle," Iris agreed happily.
 
-Immediately, another bullet formed and loaded itself into the still-present barrel.
+She activated the spell through the Soul Crystal. In front of Valen's finger appeared a short, translucent barrel with a long, thin bullet inside it. He aimed at the target and let go with a thought.
 
-"Why did you create the replacement bullet so quickly?" Valen asked, noting the seamless transition.
+There was a sharp crack. The bullet hit the board slightly off-center and splintered the wood around it. If it had been a person, it would have broken a bone.
 
-"If I allow the spell to fully deactivate, it enters a cooldown period of approximately three seconds."
+*So this is offensive magic,* thought Valen, staring at the hole.
 
-"Cooldown period?"
+By then, another bullet had already appeared in the barrel.
 
-"Yes. When you cast a spell using a Mana Core, the core must temporarily restructure its internal patterns to resonate with the natural laws governing that particular magical effect. In this state, the core is 'active'. When you release or dismiss the spell, the core naturally returns to its neutral baseline state, but this transition requires time."
+"That was quick," said Valen. "Why did you make the next one so soon?"
 
-Iris paused, ensuring Valen understood. "If you attempt to reactivate the same spell during this cooldown period, you create interference patterns within the core. Constructive interference causes the core to overheat catastrophically; it can literally explode inside your body. Destructive interference simply causes the spell to fail, wasting mana without producing any effect."
+"If I let the spell end, we would have to wait about three seconds before we could cast it again. That is the cooldown."
 
-"I see." Valen nodded thoughtfully. "But if I keep the spell perpetually active, people will definitely become suspicious about my mana reserves. A Rank 1 Mage shouldn't be able to maintain active spells indefinitely."
+"Why is there a cooldown?"
 
-"Correct. However, for the competition, we have no alternative if you want a realistic chance at victory. If anyone questions it, you can claim you have a special physique that enhances your mana capacity and regeneration. Actually, you don't even need to volunteer that information; people will speculate and construct their own explanations that satisfy them."
+"To cast a spell, the Mana Core has to rearrange itself until it resonates with the laws of nature behind that spell," said Iris, who had put on a tiny pair of glasses for the lecture. "When the spell ends, the core returns to its normal state, and that takes some time. If you cast the same spell again before it is done, the two patterns interfere with each other. If you are lucky, the spell simply fails and you waste your mana."
 
-"You're terrifying sometimes, Iris."
+"And if I am not lucky?"
 
-"Thank you, Master. Now, let's work on refining your form and improving your accuracy."
+"The core overheats and explodes inside your body."
 
-Valen spent the remainder of the day practicing alone, firing hundreds of Air Bullets at various targets until the motion became instinctive. Each shot feels more natural than the last, he thought as the sun began to set. I could get used to this.
+Valen slowly lowered his finger. "I see. Then please keep it running. But won't people get suspicious? A Rank 1 Mage should not be able to keep a spell active all the time."
 
-Competition day arrived with crisp morning air and clear skies, perfect weather for outdoor duels.
+"They will. However, we have no other choice if you want to win. If anybody asks, you can say that you have a special physique that gives you more mana. Actually, you do not have to say anything. People will come up with an explanation by themselves, and they will like it more than ours."
 
-Valen rose before dawn to perform his body tempering exercises again, working through the familiar routines with meditative focus. He ate a lighter breakfast than usual (combat on a full stomach was miserable) and took a long bath to relax his muscles and clear his mind.
+"You are terrifying sometimes, Iris."
 
-By the time he arrived at the grand estate's training grounds, quite a crowd had already assembled.
+"Thank you, Master. Now, please raise your elbow a little."
 
-The training field had been transformed overnight. Colorful banners bearing the Ashford family crest, a silver wolf beneath three stars, fluttered from tall poles surrounding a roped-off combat circle. Wooden viewing stands had been erected on one side, already filling with spectators.
+For the rest of the day, Valen practiced alone and fired hundreds of Air Bullets, until he no longer had to think about it. By sunset, he was hitting the center of the target every time, and the courtyard needed a new target.
 
-They really went all out for this, Valen observed, taking in the festival atmosphere. I guess public competitions are a big deal here.
+*I could get used to this,* he thought.
 
-Servants and household staff occupied the lower sections, chattering excitedly about the upcoming matches. Higher-ranking retainers and their families sat in the middle tiers, maintaining more dignified composure but clearly interested. The top section remained empty save for a single ornate chair where Duke Ashford himself would sit. Although he was occupied and would not join. 
+---
 
-"Did you hear young Master Marcus is participating?" one maid whispered to her companion, loud enough for Valen to overhear as he passed. "The wild boy who returned from the dead!"
+On the day of the competition, the sky was clear and the air was crisp.
 
-"I heard he learned to fight by battling monsters in the ruins," another servant replied, voice hushed with morbid fascination.
+Valen got up before dawn and did his exercises. Not wanting to fight on a full stomach, he had only a light breakfast, followed by a long bath to calm himself down. By the time he arrived at the training grounds, there was already a crowd.
 
-"Nonsense. He's just a traumatized child who got lucky. My money is on young Master Dan. Now there's a proper warrior! The future heir!"
+The place had been transformed overnight. A large circle had been roped off for the duels. Banners with the crest of the Ashford family, a silver wolf beneath three stars, were flying from tall poles all around it. On one side, there were even wooden stands for the spectators.
 
-"Lady Celeste has been training with the sword since she could walk. Don't count out the women!"
+*They really went all out for this,* thought Valen. *It feels like a festival.*
 
-The buzz of speculation and friendly wagering filled the air, giving the event a festival atmosphere despite its serious implications.
+The servants had filled the lower rows and were chattering away. In the middle rows, the retainers sat with their families and tried to look more dignified. At the very top was a single ornate chair for Duke Ashford. It was empty, because he was occupied and would not be coming.
 
-Near the combat circle, all six competitors had gathered. Valen recognized them immediately:
+"Did you hear? Young Master Marcus is fighting today," a maid whispered as Valen walked past. "You know, the wild boy who came back from the dead!"
 
-Marcus stood apart from the others, his posture relaxed but his eyes constantly moving, cataloging details. He looked lean and dangerous, like a coiled spring waiting to be released.
+"I heard he used to fight monsters in the ruins," said the servant beside her.
 
-Roland was built like a fortress: a broad-shouldered young man who'd clearly gone the warrior route, his muscular frame barely contained by his training clothes. He carried a blunted longsword with casual confidence, the weapon looking almost small in his massive hands.
+"Nonsense. He is just a poor child who got lucky. My money is on Young Master Dan. He is a proper warrior, and the future heir too!"
 
-Celeste, one of the two young women, adjusted her ponytail with practiced ease. She wore fitted leather armor and had twin short swords strapped to her back, their hilts worn smooth from countless hours of practice.
+"What about Lady Celeste? She has been training with the sword since she could walk."
 
-Lydia, the other young woman, appeared calm and collected. She carried a mage's staff carved from pale wood and crowned with a softly glowing Soul Crystal, marking her as a spell-focused combatant.
+It seemed that half of them had placed bets. Valen wondered if anybody had put money on him, but he did not hear his own name even once.
 
-And then there was Dan, whose expression of barely concealed disdain was directed at everyone around him, particularly Marcus. His family line had become the new line of heirs after Marcus's disappearance and presumed death, after all. Marcus's unexpected return had complicated matters considerably, and Dan clearly resented the unwelcome competition.
+The other competitors were waiting near the circle. Marcus, who stood slightly apart from the rest, looked relaxed, but his eyes kept moving and missed nothing. Roland was the biggest of them all, with such broad shoulders that the longsword in his hand looked small. Celeste was tying up her hair. The sword on her back had a hilt worn smooth from years of practice. Lydia was the calmest of them. She held a staff of pale wood with a softly glowing Soul Crystal at the tip, so she would be fighting with spells.
 
-Although all participants had been required to use blunted weapons or non-lethal spells, several robed figures stood ready around the perimeter: healers from the estate's medical staff, prepared to treat injuries the moment any duel concluded.
+And then there was Dan, who looked at everybody with disdain, and at Marcus most of all. After Marcus had disappeared, Dan's family had become the new line of heirs. So he was not at all happy that Marcus had come back.
 
-Grand Warrior Theodore strode into the center of the combat circle, his massive frame immediately commanding attention. The crowd noise dimmed to respectful silence.
+Only blunted weapons and non-lethal spells were allowed. Even so, several healers in robes were standing around the circle, ready to step in after each duel.
 
-"Welcome, members of House Ashford and honored guests!" His voice carried easily across the grounds without need for magical enhancement. "Today, these six young mages and warriors will demonstrate the skills they have cultivated over years of dedication and training. Each will face every other competitor in single combat."
+When Grand Warrior Theodore walked into the center of the circle, the crowd became quiet.
 
-He produced a scroll and unrolled it with a flourish, the parchment crackling in the morning breeze.
+"Welcome, members of House Ashford and honored guests!" he said. "Today, these six young mages and warriors will show you what they have learned. Each of them will face all the others in single combat."
 
-"The matches will proceed as follows:
+He unrolled a scroll. "The first bout is Valentine against Roland. The second is Celeste against Dan. The third is Marcus against Lydia. There will be a short rest after that, and then the next round will begin, until everybody has fought everybody else."
 
-First bout: Valentine versus Roland!
+After that, he explained the rules. "You win if your opponent leaves the circle, loses his weapon, cannot continue, or yields. Lethal techniques are forbidden. Anybody who uses excessive force will be disqualified at once." He looked sternly at the six of them. "Fight with honor. Begin!"
 
-Second bout: Celeste versus Dan!
+Valen sighed quietly. *So I have to go first. It makes sense, I suppose. Only underdogs and main characters get to fight last, after they have watched everybody else show their techniques.*
 
-Third bout: Marcus versus Lydia!"
+There was nothing to be done about it, so he stepped into the circle. Dozens of eyes were on him. To his surprise, he did not mind it as much as he had expected. In fact, he was looking forward to it.
 
-He paused dramatically. "After a short rest period, the second round begins, and so forth until all combinations have been tested."
+Roland came in from the other side with a confident smile, holding the blunted longsword in front of him as though it weighed nothing.
 
-"The rules are simple: Victory is achieved by forcing your opponent out of the circle, disarming them completely, rendering them unable to continue, or extracting a verbal concession. Lethal techniques are forbidden. Excessive force will result in immediate disqualification." His gaze swept across the six competitors with steel in his eyes. "Fight with honor. Begin!"
+"You chose a support spell, so I will let you have the first move, weirdo," he said, loud enough for the whole crowd to hear. "Go on. Show me what support magic can do in a real fight."
 
-Valen couldn't help but let out a quiet sigh. I have to fight first. Makes sense. Only underdogs and main characters come in at the last moment to take everybody by storm after watching everyone else reveal their techniques.
+A few people laughed.
 
-Still, there was nothing to be done about it. He stepped into the combat circle, feeling dozens of eyes settle on him with varying degrees of interest and expectation.
+"Weirdo?" Valen muttered under his breath. "Do people think I'm a weirdo?"
 
-Time to see what I can really do, he thought, a thrill of anticipation running through him.
+"Trash talk is very common in such situations, Master," said Iris with a straight face.
 
-Roland entered from the opposite side with a confident smile that bordered on arrogance, taking the stance of a seasoned fighter. His muscles rippled beneath his training clothes as he settled his weight, the blunted longsword held comfortably in a middle guard position.
+"I see. That makes sense."
 
-"Since you're chose a Support Spell, I'll give you the first move, weirdo." Roland announced magnanimously, loud enough for the spectators to hear. "Try whatever you want. Show me what support magic can do in a real fight."
+Raising his right hand, Valen pointed his finger at Roland, as he had done hundreds of times the day before. The Soul Crystal in his other hand pulsed once, but only he could feel it. A barrel appeared in front of his finger, with a bullet already inside. In the bright morning light, it was so faint that it could have been the shimmer of hot air.
 
-A few chuckles rippled through the crowd at the casual dismissal.
-
-"Huh! Weirdo? People think I am a weirdo?," Valen muttered under his breath.
-
-"Trash talk is very common in such situations, Master." Iris added with a poker face.
-
-"That makes sense."
-
-Valen simply raised his right hand, forming the finger-gun gesture he'd practiced countless times over the past day. The golden Soul Crystal in his other hand pulsed once, imperceptible to everyone but him.
-
-The translucent barrel materialized before his extended finger, followed immediately by the loaded bullet construct. The mana constructs were faint, barely visible in the bright morning light, just ghostly outlines that could easily be mistaken for heat shimmer.
-
-Roland's confident expression flickered with confusion. "What are you—"
+Roland was confused. "What are you..."
 
 Valen fired.
 
-The Air Bullet shot across the distance with a sharp crack, striking Roland's sword arm just below the shoulder. The impact wasn't enough to break bone (Iris had deliberately reduced the power) but it hit with enough force to make Roland's entire arm go numb.
+There was a sharp crack, and the bullet hit Roland's sword arm just below the shoulder. Iris had reduced its power, so it did not break anything. But his whole arm went numb, and the sword dipped.
 
-The longsword dipped slightly as Roland's grip weakened.
+Before he could recover, Valen fired again. After that he fired once more, and then he simply did not stop. The barrel never disappeared. Each time a bullet left it, the next one was already there. He went through Roland's limbs one by one: the left arm, the right leg, the left leg, and then the right arm again. Each bullet left a nasty bruise, but none of them did any lasting harm.
 
-Before he could recover, Valen fired again. And again. And again.
+"How are you..." Roland tried to charge and use his strength, but his legs would not listen to him. Another bullet hit his thigh, making him stumble.
 
-The barrel never disappeared. Each time a bullet left it, another materialized and loaded itself seamlessly. The rhythm became almost hypnotic: crack, crack, crack, each shot precise and measured.
+By now, the crowd had gone silent.
 
-Valen systematically targeted Roland's limbs. Left arm, right leg, left leg, right arm again. Each bullet struck with bruising force, precise enough to hit the muscle groups that controlled movement without causing serious injury.
+"Is that continuous casting?" somebody whispered.
 
-"What—how are you—" Roland tried to advance, to close the distance and bring his superior strength to bear, but his legs weren't responding properly. Another bullet struck his right thigh, and his forward momentum became a stumble.
+"It can't be. He does not have enough mana for it!"
 
-The crowd's casual chatter had died completely. Everyone was staring now, stunned into silence by the relentless barrage.
+"But he is doing it right now!"
 
-"Is that... continuous casting?" someone whispered, voice thick with disbelief.
+Roland tried to raise his sword to protect himself, but his arms were as heavy as lead. A bullet hit his left shoulder, and another one hit his right knee.
 
-"He shouldn't have the mana capacity!" another voice insisted.
+"I yield!" he gasped. The longsword fell from his hand and hit the ground with a thud.
 
-"But he's doing it right now!"
+Theodore's eyebrows had climbed almost up to his hair, but his voice was as steady as ever. "Valentine wins! The time is twelve seconds!"
 
-Roland tried to raise his sword for a defensive posture, but his arms felt like lead weights. Another bullet struck his left shoulder. Then his right knee. He could feel the bruises forming already, deep aches spreading through his muscles.
+There was a short silence before the whole crowd started shouting at once.
 
-"I... I yield!" Roland gasped out, his voice strained. The longsword fell from his nerveless fingers, hitting the ground with a dull thud.
+"Did you see that?"
 
-Grand Warrior Theodore's eyebrows had climbed nearly to his hairline, but his voice remained steady. "Victory to Valentine! Time: twelve seconds!"
+"He fired at least ten times! How is that possible?"
 
-For a moment, absolute silence reigned over the training grounds.
+"And he hit exactly where he aimed, every single time!"
 
-Then the crowd erupted.
+"But where does he get the mana? He is only a Rank 1 Mage!"
 
-"Did you see that?!"
+In the middle rows, an old retainer leaned forward and squinted at Valen. "I had heard that the odd boy was slightly talented," he said. "But this..."
 
-"Ten shots! At least ten! How is that possible?!"
+"Maybe he has a special physique," said his friend. "Some people are born with more mana."
 
-"The control: every single bullet hit exactly where he aimed!"
+"He must have. There is no other explanation."
 
-"But where's he getting the mana? A Rank 1 Mage can't maintain a spell like that!"
+In the lowest row, the maid who had called Marcus a poor child was staring with her mouth open. "I bet on Roland for the first match," she said weakly.
 
-In the middle tier, a senior retainer who'd served the Ashford family for decades leaned forward, squinting at Valen with newfound interest. "That odd boy... I'd heard he was slightly talented, but this..."
+Roland limped out of the circle, and a healer hurried over to tend to his bruises. It was mostly his pride that was hurt. Valen walked out on the opposite side. He kept a straight face, but inwardly he was very pleased. The whole fight had cost him no mana at all. In fact, he had regained more of it than he had spent.
 
-"Special physique?" his companion suggested. "Enhanced mana reserves?"
+*So that is what a magic duel feels like,* he thought. *Not bad for my first time.*
 
-"Must be. Nothing else makes sense."
+"That was excellent, Master!" said Iris proudly. "And they have already come up with the special physique by themselves."
 
-Down in the servants' section, the maid who'd dismissed Marcus earlier was staring with her mouth open. "I... I bet on Roland," she whispered weakly.
+When Valen returned to the other competitors, they looked at him differently. Marcus gave him a small nod, which Valen returned. Celeste was frowning, as she would have to fight him later and was clearly changing her plans. Dan was just annoyed. This competition was supposed to show off the new heir, and Valen had stolen some of the attention. Only Lydia seemed as calm as before, although she was holding her staff more tightly.
 
-"I bet on Lady Celeste winning the whole thing," another servant replied, looking equally stunned.
-
-Roland limped out of the combat circle with as much dignity as he could muster, which wasn't much. His pride had taken more damage than his body. A healer immediately approached him, already beginning diagnostic spells to assess the bruising.
-
-Valen walked out from the opposite side, keeping his expression carefully neutral despite the surge of satisfaction flowing through him. The Soul Crystal in his pocket had barely depleted any mana at all; his regeneration rate was so high that he'd recovered more during the brief fight than he'd expended.
-
-"That was simpler than expected," he murmured quietly, a small smile playing at his lips.
-
-So that's what a magic duel feels like, he thought with satisfaction. Not bad for my first time.
-
-"Excellent performance, Master," Iris chimed in his mind, her voice carrying obvious pride. "You established dominance early while revealing minimal information about our true capabilities. The speculation about your mana reserves will work in our favor; they'll attribute everything to natural talent rather than investigating further."
-
-As Valen took his place among the other competitors, he noticed the way they were looking at him now. The casual dismissal was gone, replaced by wary assessment.
-
-Marcus caught his eye and gave the smallest of nods: acknowledgment between two people who recognized dangerous capability when they saw it.
-
-Celeste was frowning thoughtfully, clearly recalculating her strategy for when they inevitably faced each other.
-
-Dan's expression had shifted from disdain to irritation. He'd expected this competition to be a showcase for the new heir's line, and Valen had just stolen some of his spotlight.
-
-Only Lydia seemed relatively unchanged, though her grip on her staff had tightened slightly.
-
-The crowd continued buzzing with speculation and excited commentary as Grand Warrior Theodore prepared to announce the second match. Valen settled in to watch, genuinely curious about how the others fought.
+Theodore stepped forward to announce the second bout. Finding himself a good spot by the rope, Valen settled down to watch, because he really was curious about how the others fought.

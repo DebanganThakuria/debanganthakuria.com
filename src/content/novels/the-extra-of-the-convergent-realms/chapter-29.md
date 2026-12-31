@@ -5,408 +5,248 @@ chapterTitle: "Echoes in the Labyrinth"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The fall was not long in absolute distance, but it felt stretched.
+Raylan was falling, and he could not see where. There was dust everywhere, and he had soil in his mouth. He reached out for something to hold on to, but the walls of the shaft were crumbling as well, and everything he touched came off in his hands.
 
-Raylan dropped through a choking cloud of dust and loose soil, the world reduced to grit and blurred motion. His instincts screamed at him to reach for an anchor, but there was nothing to grasp.
+In the dust above him, he saw something black. It was a demon, and unlike him, it was not really falling at all. Jumping from one piece of rock to the next while they were still in the air, it was coming down after him quite comfortably.
 
-He twisted his body, trying to orient himself.
+Raylan gathered his mana in his legs and pressed them against the side of the shaft, which slowed him down somewhat. His fingers left long scratches in the dirt, and suddenly the ground was there. Although he rolled over as he landed, the pain still shot through his shoulder and his ribs, and all the air went out of him. Larger stones were falling down around him and breaking apart, so he quickly got back on his feet.
 
-Shapes flickered in the dust around him: chunks of stone, splintered roots, and something darker. A demonic silhouette tumbled through the collapsing shaft as well, but its movements were controlled, deliberate.
+He was standing in a wide passage. On both sides, the walls were made of cut stone, with faded lines on them that might have been pictures once. It was certainly not a natural cave.
 
-The Rank 4.
+*This must be a part of the labyrinth,* he thought.
 
-It used the falling debris as platforms, pushing off stones that had not yet realized they were falling. Its descent was not helpless. It was guided.
-
-Raylan’s options were simpler.
-
-He gathered mana around his legs and tried to slow his fall by pressing against the crumbling sides of the newly formed chasm, but the earth here was unstable. His hands slid, fingers scraping furrows in the dirt.
-
-The ground rose up.
-
-He hit hard, rolling by instinct to bleed off the impact. Pain jolted through the shoulder and ribs. Air fled his lungs in a sharp exhale.
-
-He skidded to a stop on rough stone.
-
-Dust rained from above, followed by heavier chunks of debris that shattered around him.
-
-He pushed himself to his feet.
-
-He had fallen into a broad passage, too structured to be a natural cave. Carved stone walls rose on either side, etched with faded lines that might once have been patterns.
-
-A labyrinth.
-
-The Rank 4 demon landed a short distance away, its fall ending in an almost delicate touchdown. Its feet hardly cracked the stone.
-
-It straightened slowly, eyes never leaving Raylan.
+The demon landed a few steps away from him, so softly that the stone barely cracked under its feet. Its orange eyes had been on him the whole time. *Rank 4,* he thought, when he felt its mana.
 
 "Alone," it said.
 
-Its voice carried no breath, just sound vibrating through mana.
+It spoke without breathing, as its voice came directly out of its mana.
 
-Raylan lifted his sword.
+Instead of answering, Raylan raised his sword and pointed it at the demon. His arm was aching, but the blade was steady. The Chaos Energy he had taken in earlier was still turning around his core and refused to settle down. Far above him, he could still hear the battle as a dull thudding.
 
-He did not answer. The sword’s tip pointed toward the demon, steady despite the lingering ache in his arm.
+The demon spread its arms.
 
-Chaos Energy still coiled around his core from earlier, restless.
+"Show me," it said, "how far the vessel has awakened."
 
-Above, the sounds of the surface battle were muted now, distant thuds and echoes reaching them like noises through thick walls.
+Then it attacked. It was faster than any Rank 3 that Raylan had ever fought. The bone ridges on its forearm came at his neck, too quickly for him to jump back. So he stepped forward, where the swing did not have its full strength yet, and caught the arm with his sword.
 
-The demon spread its arms slightly, as if welcoming the space.
-
-"Show me," it said. "How far the vessel has awakened."
-
-It moved.
-
-The demon crossed the distance between them in a blur, faster than most Rank 3s Raylan had faced. Its first strike was a sweeping blow of its forearm, bone ridges along it aimed at his neck.
-
-Raylan’s body reacted.
-
-He stepped into the attack rather than away, minimizing the arc. His sword rose, meeting the forearm at an angle.
-
-Chaos-laced mana surged down his blade.
-
-The impact jolted his bones. The demon’s strength was immense, but the enhanced edge bit into the carapace. A thin line appeared along the demon’s arm where none should have formed.
-
-The demon’s eyes narrowed.
+The blow went through all his bones. But the Chaos Energy had run down into his blade, and when the demon pulled back its arm, there was a thin cut in the black armor.
 
 "Interesting," it said.
 
-Its next attack was a flurry: short, brutal blows aimed at joints and vital points, testing his defense. Raylan parried some, slipped past others by the width of a hair. Even so, a glancing strike caught his side once, sending pain lancing through his ribs.
+After that, it struck at his joints and his throat in quick succession, as if it wanted to see what he would do. Raylan parried some of the blows and slipped past others. One of them grazed his side, right where his ribs were already hurting, and he had to grit his teeth.
 
-He gritted his teeth, forcing his breathing to remain steady.
+*I am too slow,* he thought. *Even with the Chaos Energy, it is stronger than me and faster than me. If this goes on for much longer, I will get tired, and it won't. I need something else.*
 
-Too slow. Even with Chaos amplification, matching raw speed and power head-on would lead to attrition. And attrition favored the one whose body was built for this environment.
+As soon as he had thought it, the Chaos Energy surged up again, and he remembered something. The memory was neither his own nor the other Raylan's. It was much older than that and seemed to come from somewhere in his blood. In it, there was a single, short step, and the space folded up in front of it.
 
-He needed something else.
+The demon was swinging at his head. Raylan took the step.
 
-The Chaos Energy buzzing at the edge of his perception surged again, as if reacting to his thoughts.
+He had been standing in front of the demon, and now he was standing next to it. It had nothing to do with speed. He had simply stopped being in one place and started being in the other, and it took the world a moment to notice.
 
-An innate memory, dragged up from somewhere deep in his blood, brushed against his mind.
+The demon's arm went through the empty air. Its eyes flared up. But Raylan was already swinging his sword, which cut deep into the side of its neck. A piece of the armor broke off, and smoking blood ran down its shoulder.
 
-A step.
+It staggered. Putting its hand on the wound, it looked at the blood on its fingers.
 
-Not a large leap, not a long-distance spell. Just a single, focused displacement. Space folding in a narrow arc rather than a broad jump.
+"You are borrowing more than you understand," it said. "You are tearing at the rules, and you don't even know what you want from them."
 
-Raylan moved.
+Raylan did not understand a word of it. But he understood that the step had worked, so he did it again. It was a blink, a very short jump through space, and it did not feel safe at all. It was like stepping on a bridge that was still making up its mind whether it wanted to be a bridge. But it was all he had.
 
-One moment, he was in the demon’s direct path. The next, he was a body-length to the side.
+The demon had stopped testing him. Whenever it missed, its claws left long furrows in the stone floor. The air became so hot that it was difficult to breathe. Then it opened its mouth, and black flames shot out in every direction.
 
-It was not true invisibility or speed. It was absence: his presence slipping out of one point and reasserting itself in another, the world taking a heartbeat to notice the change.
+Blocking that was out of the question. Raylan blinked behind a broken pillar and waited until the flames had passed. After that, he blinked right back to the demon and stabbed it in the knee. Each jump used up some of his Chaos Energy and left a dull ache in his bones. But the blows that should have killed him missed him, and after every miss, there was a short moment when the demon was open.
 
-The demon’s strike passed through where his head had been.
+He used all of them. The wounds were small, but they stayed open, as the Chaos Energy was eating into them from the inside. And whenever the demon's blood splashed on the stone, some Chaos Energy rose out of it as well. It was the same kind that was turning around his own core.
 
-Its eyes flared.
+*It is carrying it as well,* Raylan realized.
 
-Raylan’s sword lashed out.
+By now, he was breathing hard. His core was throbbing, and he could feel how the Chaos Energy scraped along his channels every time he used it. *I can't do this for very long,* he thought. *Fortunately, I don't have to.*
 
-Chaos-wreathed steel cut into the exposed side of the demon’s neck, not deep enough to decapitate, but enough to sever a portion of its armor and draw thick, smoking blood.
+He kept dodging and waited. Finally, the demon lost its patience. With black fire on its claws, it raised both arms at once and brought them down to crush him. Raylan blinked. When the claws hit the floor, he was already behind the demon, and his sword was already moving. He cut it open from the back of its head down to the middle of its shoulders and poured everything he had left into the wound.
 
-The demon staggered half a step, then straightened, hand rising to touch the wound.
+For a moment, nothing happened.
 
-"You borrow more than you understand," it said. "Tearing at rules with unshaped will."
+Then the cut began to glow from the inside. Cracks spread from it through the black armor, across the back and the arms and the chest. The demon turned its head. There was no fear in its eyes. It looked at him like somebody who had finally remembered a name.
 
-Raylan did not understand.
-
-He blinked again.
-
-Short-range displacement (blink) tugged at his senses. It felt unstable, like stepping onto a bridge that might decide at any moment that it preferred to be a river.
-
-He used it anyway.
-
-The demon attacked with renewed intensity now, no longer testing. Each missed strike shattered stone. Its claws gouged long furrows in the floor. Its mana flared brighter, the air around it thickening with oppressive heat.
-
-It opened its mouth and spewed dark flames in every direction.
-
-Raylan abandoned the idea of blocking fully.
-
-He shifted, blinked, and pivoted. Each displacement cost him Chaos Energy and left a faint ache along his bones. Each one, however, turned fatal blows into near-misses and near-misses into clean escapes.
-
-In the narrow window that followed each dodge, his sword struck.
-
-Cuts accumulated.
-
-Superficial wounds at first (lines across limbs, shallow stabs into joints) but Chaos Energy ate at them from within. The demon’s regenerative capabilities, whatever they were, did not have time to fully engage before the next injury layered on top.
-
-Then he realized something.
-
-The demon’s blood, splattering across stone and air, was releasing traces of Chaos Energy as well. The very residue it left behind carried the same jagged signature that now coiled in his own core.
-
-Breathing quicker now, Raylan felt that core throb with strain. Chaos Energy was not gentle fuel. It scraped along his channels even as it empowered his strikes.
-
-This is unsustainable in the long term, he thought. Fortunately, this is not meant to be a long-term engagement.
-
-He timed his next blink for when the demon overcommitted.
-
-It swung with both arms, claws laced with black fire, aiming to crush rather than slice. The blow would have reduced his torso to pulp if it landed.
-
-Raylan vanished.
-
-He reappeared behind the demon, already mid-swing.
-
-His blade carved a deep line from the base of its skull, across its neck, and down between its shoulders. Chaos-laced mana surged with the strike, sinking into the wound.
-
-For a heartbeat, nothing happened.
-
-Then the cut flared from within.
-
-Cracks spiderwebbed through the demon’s carapace, radiating out from the wound. The burning lines raced across its form, tracing its internal pathways. Its eyes widened, not with fear, but with a flicker of something like recognition.
-
-"Ah," it whispered. "So that is—"
+"Ah," it whispered. "So that is..."
 
 It exploded.
 
-Not in a burst of fire, but in a violent, outward rush of shredded flesh and armor. The force threw Raylan backward. He hit the stone hard, sliding along the floor, ears ringing.
+The force of it threw Raylan across the passage, where he hit the ground and slid until he came up against the wall. His ears were ringing. After a while, he managed to get up on one knee.
 
-He forced himself up onto one knee.
+Where the demon had stood, there was a black crater with a few smoking pieces of armor around it, and that was all. The Chaos Energy was still floating in the air like invisible smoke. Raylan took a deep breath, as he badly needed one, and the energy came in along with it. He had not meant to do that.
 
-The space where the demon had stood was now a crater of scorched stone and smoking fragments. No cohesive body remained. Only scattered remnants of demonic matter, and traces of Chaos Energy drifting like invisible smoke.
+He stayed where he was, while the sweat ran into the small cuts on his face. His core felt different from before, in a way that he could not have explained. The labyrinth around him was quiet again.
 
-He involuntarily drew that energy in with his next breath.
+---
 
-His chest heaved. Sweat ran down his face, stinging small cuts he had not noticed receiving.
+High up in the wall of the passage, there was a ledge, and something was crouching on it in the dark.
 
-His core felt… altered.
+The wooden doppelganger had not jumped into the hole. There were other ways into the labyrinth, if one was made of the right material. It was still wearing the shape of a student in a gray cloak, but the runes under its bark were glowing brightly.
 
-Above, the distant rumble of the surface battle continued. Down here, however, the labyrinth remained quiet for the moment, the noise muffled and distant.
+It had seen everything. The boy had drunk the Chaos Energy out of the air, he had blinked, and he had killed a demon of Rank 4.
 
-On an upper ledge, half-hidden in shadow, something watched.
+*Perfect,* it thought. *Simply perfect.*
 
-The wooden doppelganger had not followed directly through the same collapse, but there were other paths in the labyrinth. 
+It had been waiting for this moment for a very long time. And now the boy was kneeling down there all by himself, barely able to stand. The doppelganger pushed its hood back and got ready to climb down.
 
-Now it crouched, wooden flesh mimicking the appearance of a student’s cloak and limbs, rune-cores glowing softly beneath the surface.
+"You don't seem to be human," said somebody behind it.
 
-It had watched Raylan fight.
+It turned its head. The rest of its body stayed as it was.
 
-It had watched Raylan absorb Chaos Energy, blink, and destroy a Rank 4 demon in a manner that even now made the demonic residue in the air shiver.
+---
 
-Perfect, it thought.
+Valen had come down through a crack at the edge of the hole. It had taken him three columns and a good deal of sliding, which had left his cloak full of dust. Iris had found the ledge. She had also found out that somebody was already sitting on it.
 
-The moment it had been waiting for was here.
+Now he was rather glad that he had not simply jumped down to Raylan. Standing at the other end of the ledge with one hand on the wall, he tried to look as if he had all the time in the world.
 
-It shifted, preparing to descend.
+From behind, it had looked like a student. But the hood sat wrong on the shoulders, and the head had just turned a good deal further than a head should.
 
-"You do not seem to be human."
+"You have picked a good spot," he said. "You can see everything from here, and nothing can hit you. And you seem to know your way around very well. I suppose that you don't work alone."
 
-The voice came from behind.
+The doppelganger smiled. It was a very correct smile, as if it had learned it from a drawing.
 
-The doppelganger turned its head.
+"You are too kind," it said. "Most humans only scream 'monster' and start to throw spells at me. It is quite impossible to have a conversation with them."
 
-Valen stood at the edge of the ledge, a short distance away, one hand resting lightly on the stone wall. Dust clung to his cloak from his own descent. His expression was as calm as ever, eyes half-lidded as if observing a mild curiosity rather than a construct poised over the protagonist.
+"That would be a waste. You must have learned a lot by now. If I killed you without asking you anything first, I would never find out what it was."
 
-His gaze took in the doppelganger’s posture, the way its limbs tensed, the slight misalignment in how its hood sat on its shoulders.
+"That is assuming that you can kill me," said the doppelganger in a friendly voice. "Or were you planning to talk until I die of boredom?"
 
-"You chose a good vantage point," Valen said. "Close enough to watch, far enough to avoid stray blows."
+"I haven't decided yet," said Valen. He looked at the runes that were glowing under its skin, and then at its feet. "But I don't think that you are going to fight me. You are looking for a way out."
 
-He tilted his head slightly.
+"Perhaps I am simply eager to begin."
 
-"You are patient and have good knowledge of the area," he added. "There is definitely an organization behind you."
+"Then you would not keep all your weight on your back foot."
 
-The doppelganger’s lips curved in a too-studied smile.
+After looking down at its feet with interest, the doppelganger chuckled.
 
-"Flattering," it said. "Most humans simply scream ‘monster’ and throw spells."
+"How observant! I have studied humans for a long time, but nobody ever mentioned the feet," it said. "Since we are already talking, may I ask what gave me away first? It would help me a great deal."
 
-"That would be inefficient," Valen replied. "You have already gathered information. Killing you without asking anything first would be wasteful."
+"I would rather keep that to myself," said Valen politely. "You would only do it better the next time."
 
-"Assuming you can kill me," the construct said mildly. "Or do you plan to bore me to death with analysis?"
+"You are a sharp one, Ashford."
 
-Valen’s eyes flicked once to the runes faintly pulsing beneath the creature’s skin.
+Valen narrowed his eyes. He had not introduced himself.
 
-"Your posture gives you away," he said. "You are leaning forward. Ready to move, not to fight."
+"So you know my name," he said. "Then you have been at the Academy as well."
 
-"Or perhaps I am simply eager," it countered.
+"Oh, I know many things." Its false eyes were gleaming. "I know about Chaos Heirs and Chaos Crystals. I know about gazes that come from another dimension."
 
-"Eager things do not keep their weight on their back foot," Valen said. "You are planning escape routes, not attack angles."
+"I can imagine. You were watching a lot of the students up there. Why?"
 
-The doppelganger chuckled softly.
+"I was curious. And it was a good opportunity," said the doppelganger. "Some people are born to be harvested, you see."
 
-"Very well," it said. "Since you insist on talking, what gave me away first?"
+Hearing it say this in the same tone in which Mira talked about her beasts, Valen felt slightly sick.
 
-"Hmm... should I give the answer away?" Valen asked, rhetorically.
+"And have you found anybody?" he asked.
 
-"You are sharp, Ashford."
+"Would you like to know?" The doppelganger smiled again.
 
-Valen narrowed his eyes, just slightly.
+Valen glanced down at Raylan, who was still kneeling next to the crater and had no idea that they were there. That was enough of an answer. Under his cloak, he put his fingers on the Soul Crystal.
 
-"So you know my name," he said. "That narrows the list of possible handlers further."
+"Master, its mana does not fluctuate at all," said Iris in his mind. "I have only seen that with very old people. Please be careful."
 
-The doppelganger’s gaze gleamed.
+*I will,* thought Valen. *Let's find out as much as we can. And if it gets away, I want to know where it goes.*
 
-"Oh, I know many things," it said. "Chaos Heirs. Chaos Crystals. Multi-dimensional gazes."
+"I believe that I ought to stop you now," he said aloud.
 
-"I noticed," Valen said. "You were watching a lot many students. Why?"
+"How bold," said the doppelganger.
 
-"Curiosity," it answered. "And opportunity. Some are born to be harvested."
+It did not wait for him to begin. Bursting out of the stone under its feet, roots wrapped themselves around its legs and pulled it backward. At the same time, its right arm twisted itself into a long spear, which shot towards Valen's heart.
 
-"And your conclusion?"
+As Valen had been expecting something of the kind, his barrier was ready. It was made of several thin layers of compressed air, which pushed the spear to the side, so that it only tore his cloak at the shoulder. Splinters of wood flew past his face.
 
-The construct smiled.
+Without stepping back, he bent down and slammed his palm on the ground. Spikes of stone shot up from the ledge.
 
-"Do you want to know?"
+The doppelganger twisted out of the way. It bent at the waist, and then at the back, and then at a place where humans did not have any joints at all. Two of the spikes scraped along its side and tore off large pieces of wood. But none of them went through it.
 
-Valen’s fingers brushed against the Soul Crystal beneath his cloak. Iris stirred at the edge of his thoughts, attention sharpening.
+"That was close!" it said. Its voice sounded strained, but its eyes were shining, as though it was having a wonderful day. "You are more dangerous at close range than I expected. I will have to make a note of that."
 
-"Master," she murmured. "Its mana fluctuations are very stable. Like someone very old."
+"And you are a lot more flexible than you look," said Valen.
 
-"Expected," Valen replied. "We will peel away what we can and mark the rest."
+More roots came out of the wall behind the doppelganger, drilling holes into the stone. Together, they formed a path that led deeper into the labyrinth. It stepped onto it without turning around.
 
-Aloud, he said, "Now, I believe I ought to stop you."
+Looking at the roots, Valen remembered his old dining room. Roots very much like these had come through the floor there and knocked over the table, along with the rest of a very good cake. *So that was you,* he thought.
 
-"Bold," the doppelganger said.
+He put his fingertips on the stone, where the ends of the roots were disappearing.
 
-The doppelganger reacted instantly.
+"Chasing me through the roots will not work," said the doppelganger helpfully. "They run under half of the valley. Your mind would break before you had seen a tenth of them."
 
-Its body flowed backward, wooden flesh rippling as roots burst from the stone beneath its feet, wrapping around its legs and flinging it away from the ledge’s edge. At the same time, its right arm elongated, bark and bone twisting into a spear-like limb that stabbed toward Valen’s chest.
+Valen drew a series of runes. Thin lines of light ran out from his fingers into the stone and followed the roots. Wherever a root split in two, the light split as well. Soon there were hundreds of lines, and then thousands.
 
-Valen had already raised his hand.
+It was a tracing spell. The casting itself was easy enough, but it sent every branch, every angle and every distance back to the mage at the same time. On something this large, it was like trying to read a whole library in one second. For an ordinary mage, the doppelganger would have been quite right.
 
-A layered shield of compressed air snapped into existence in front of him, translucent and thin. The spear-limb struck it, diverting just enough that it scraped past his shoulder rather than piercing his heart.
+Fortunately, Valen did not have to read it by himself.
 
-Splinters of wood spun through the air.
+"I have it, Master!" said Iris. "I am turning all of the branches into a graph, and I will search it layer by layer. It is going to be a little noisy. Please just ignore it, and I will chew through it."
 
-Valen stepped in rather than stepping back.
+There was a faint rushing sound at the back of his head. That was all he noticed of it.
 
-He slammed his palm into the ground.
+"The ones on the left are dead ends," Iris went on after a few seconds. "The real path goes down, towards the center of the labyrinth. It did not make this up just now. Somebody planned this route a long time ago."
 
-Spikes of stone erupted from the ledge floor, thrusting upward toward the doppelganger’s twisting body. The construct twisted further, joints bending beyond human limits. Two spikes grazed its side, tearing chunks of flesh-like wood away, but none impaled it.
+"You are heading down," said Valen to the doppelganger, "to the center. Your roots are showing."
 
-"Close," the doppelganger said, voice tight with controlled strain.
+He was rather pleased with that one.
 
-Its expression did not match its words. Its eyes were bright, almost delighted.
+The doppelganger, who had already gone halfway along its path, stopped and tilted its head.
 
-"Analysis confirmed," it added. "You are more dangerous up close than I anticipated."
+"You should not be able to do that," it said slowly. "You are not even a proper Diviner. And your rank is... well, I don't want to be rude, but it is rather low."
 
-"You are more flexible than most targets," Valen said.
+"You still have a few things to learn about humans, then."
 
-Roots burst from the wall behind the construct, forming a lattice it could retreat along. They writhed like living serpents, piercing stone, opening pathways deeper into the labyrinth.
+"Is that so?" The wooden face moved, until it had something like a grin on it. "How delightful. Then try to keep up with me, Ashford."
 
-It stepped back onto them.
+It sank into the roots. Its body came apart into strips of bark and drops of sap, which ran along the wood and were gone. Following that, the roots pulled themselves back into the wall and left only a few shallow grooves in the stone.
 
-Valen’s eyes narrowed.
+Valen stood up slowly. The lines were still flickering in front of his eyes, and he could tell that Iris was working very hard.
 
-He extended his hand, fingertips brushing the stone beneath the receding roots.
+"I can still follow it, but only partly," she said. "There are so many branches, Master, and it keeps making new ones to confuse me. Some of them don't lead anywhere at all."
 
-"Trying to chase me through the roots will not work," the doppelganger said. "This network covers half the valley. Your mind would break before you mapped a tenth of—"
+"Can you tell which ones are real?"
 
-Valen formed a series of runes.
+"Yes, but it will take me some time. It is like untangling a ball of yarn while somebody else is still winding it up. But we have one advantage."
 
-Lines of faint light spread from his touch, vanishing into the stone and the root. They branched and branched again, tracing the paths the root network had carved into the labyrinth.
+"Which one?"
 
-A search pattern.
+"It thinks in roots," said Iris proudly, "and we think in graphs."
 
-It should have overwhelmed him.
+Valen had to smile. His old professor would have been very happy to hear that.
 
-Even a basic wide-area tracing spell generated streams of geometric data (intersections, angles, distances), enough to bury an ordinary mage’s senses in tangled information.
+"Then please keep following it," he said. "And mark every path that comes close to the surface."
 
-Valen’s expression did not change.
+"Understood, Master!"
 
-Behind his calm eyes, Iris moved.
+When he glanced over the edge once more, Raylan was still kneeling on the floor among the remains of the demon. But he was moving, and he did not seem to be badly hurt.
 
-"Input received," she said. "Converting spatial branches to a weighted graph. Initiating layered search. You may ignore the noise, Master. I will chew through it."
+*He killed a Rank 4 all by himself,* thought Valen. *And I was worried about him.*
 
-The flood of data that should have crashed down on his mind instead hit a barrier, then funneled sideways, drawn into the vast processing capacity of Iris.
+---
 
-"Left branches are dead ends," Iris reported. "The primary escape path is descending, angling toward the central node of the labyrinth. It is following a designed route, not improvising."
+Leaning on his sword, Raylan got back on his feet.
 
-"Your roots are showing," Valen said mildly with a smirk.
+A moment ago, he had heard some noise from above. But when he looked up, there was only dust. Stones were still falling here and there, so he thought no more of it.
 
-The doppelganger paused halfway along the receding root path, head tilting.
+The Chaos Energy in the air was still brushing against his skin, which made his teeth itch. Whether he wanted it or not, his core kept taking in small sips of it. He did not try to take any more. It had come when he called it, and that was enough for one day.
 
-"It should not be possible for you to track this cleanly," it said. "You are not a pure Diviner. And your rank is… low."
+He looked around. In both directions, the passage went on until it disappeared in the dark. The faded lines on the walls were signs in a language that he could not read. The air smelled as if nobody had breathed it for a very long time.
 
-"Naive," Valen said.
+There was hardly anything left to hear of the battle, as there was a lot of stone between him and his friends.
 
-The doppelganger’s wooden face shifted, an approximation of a grin.
+A part of him wanted to stay. This was the labyrinth, after all, and he had come to Dawn Forest to explore it. But he was probably not alone down here, and everything that lived in these tunnels must have heard him by now.
 
-"Is that so?" it said. "Try to keep up."
+"This is not my dungeon yet," he muttered.
 
-It sank into the roots.
+So he went back to the shaft through which he had fallen. Gathering his mana in his legs, only his own this time and no Chaos Energy, he took a run and jumped. From one foothold, he jumped to a ledge, and then to a crooked slab that was sticking out of the wall. There, his foot slipped. He just managed to push his fingers into a crack and hung there for a while with his heart beating very fast.
 
-The wood swallowed it in an instant, its body dissolving into strands of bark and sap that vanished along the twisting network. The roots themselves pulled back, retracting into the stone and leaving behind only faint grooves.
+It would have been so easy to blink. He could have been halfway up in an instant, and then at the top. But the first time, his blood had remembered it for him, because he was about to die. Now he was only tired and had no real idea what he was doing. If he got it wrong, he might come out in the middle of the stone.
 
-Valen straightened slowly.
+So he climbed, one hand after the other. The dust got into his throat, and the rock scraped the skin off his palms. It took a long time.
 
-Light patterns continued to flicker at the edge of his perception: lines representing possible paths, nodes, branch points. Iris’s presence glowed brighter in his mind, threads of attention stretching in multiple directions at once.
+Finally, there was gray light above him, with shadows moving in it. He could hear the battle again. There was shouting and roaring, and the ground shook under the heavy steps of the forest spirits.
 
-"I can maintain partial trace," she said. "But the network is complex, and it is actively obfuscating. Some branches are decoys. It is trying to drown us in false routes."
+Raylan pulled himself over the edge and rolled onto the grass. Lying on his back, he looked at the sky. It was still full of cracks, and the eye was still there.
 
-"Can you differentiate?"
+He turned his head. The battlefield had changed. The grass was slippery with blood, and dead Blights and demons were lying everywhere. The adventurers and the students were fighting in small groups now, with the forest spirits walking between them.
 
-"Given time," Iris answered. "It is like unweaving a tapestry while someone is still weaving new threads. But we have one advantage."
+Nobody had noticed that he was back. That was fine with him, as he would not have known what to tell them.
 
-"Being?"
-
-"It thinks in roots", she said. "We think in graphs."
-
-Valen’s lips quirked faintly.
-
-"Continue tracking," he said. "Mark any route that approaches the surface."
-
-"Understood, Master."
-
-He glanced down into the cavern where Raylan still knelt amid the wreckage.
-
-Raylan slowly pushed himself to his feet.
-
-The lingering Chaos Energy in the air still brushed against his skin, a constant, low-grade hum that made his teeth itch. His core drank it in in small threads, even when he did not deliberately draw.
-
-He did not try to push more.
-
-He had just proved that the power would answer when he called. That was enough for now.
-
-He looked around.
-
-The labyrinth passage stretched in both directions, vanishing into shadow. The walls bore patterns half-eroded by time: a language he could not read, symbols worn down by centuries of pressure.
-
-The air felt old.
-
-Above, the distant rumble of battle had faded even further. Stone and earth lay between him and the surface. Between him and his allies.
-
-He could stay. He could search for other paths, explore the labyrinth.
-
-Or he could leave, before whatever else dwelled down here noticed fresh prey.
-
-Raylan tightened his grip on his sword.
-
-"This is not my dungeon yet," he muttered under his breath.
-
-He turned toward the direction where the collapsed ground seemed closest: the shaft through which he had fallen. Loose debris still settled there, dust drifting like thin mist.
-
-He gathered mana into his legs, not Chaos this time, just his own refined reserves. He dashed forward, using footholds in the rough stone, leaping from shattered outcrop to jutting slab.
-
-Once, his foot slipped.
-
-He caught himself, fingers biting into a crack in the wall.
-
-The memory of blinking tugged at him.
-
-It would be simple to use it now: to fold space and reappear halfway up, then again, and again, until he reached the surface.
-
-He did not.
-
-Blink had answered under mortal threat when his blood remembered for him. Down here, alone and not yet dying, his control was still uncertain. A misstep with that technique could end with him embedded in stone.
-
-He climbed.
-
-Hand over hand, foot over foot, he forced his way upward through the fracture. Dust filled his throat. Stone scraped his palms raw.
-
-Eventually, light appeared above: a thin grey glow, broken by moving shapes.
-
-The sounds of battle returned, louder now.
-
-Shouts. Roars. The heavy tread of forest spirits. The shriek of demons.
-
-Raylan dragged himself over the edge of the fractured ground and rolled onto solid earth.
-
-The sky was still cracked.
-
-The eye still watched.
-
-The battlefield had shifted while he was below. Forest spirits strode across blood-slick grass. Adventurers and Academy students fought in tight clusters. Demons and Blights lay strewn in pieces.
-
-No one had noticed his reemergence yet.
-
-Good.
-
-He took a slow breath, forcing his heartbeat back under control.
-
-Then he pushed himself upright and moved to rejoin the battle, not as a hunted target in a maze, but as one more blade in the storm.
+After catching his breath, he wiped his bloody hands on his trousers, picked up his sword, and went to look for Elara and Marcus.

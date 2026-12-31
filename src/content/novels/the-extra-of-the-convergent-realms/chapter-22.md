@@ -5,390 +5,300 @@ chapterTitle: "Watchers"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The Academy’s Watchers were a peculiar sort of legend.
+There were many stories about the Watchers of the Academy.
 
-They were retired instructors who no longer taught classes, yet never truly left the Academy. Some took on the role of guardians for remote campuses and frontier bases, watching over students and territory alike. Others simply wandered between outposts, appearing wherever trouble brewed.
+They were retired instructors, who had stopped teaching but had never really left the Academy either. Some of them guarded the remote campuses and the frontier bases and looked after the students there. Others simply wandered from one outpost to the next and appeared wherever there was trouble. Most of them had never made it into the high ranks, which began at Rank 7. But as they were at the very peak of Rank 6, they were still some of the most dangerous people the Academy had. A Watcher could defeat a small army by himself, and afterwards he would complain about his back.
 
-Most had not broken through to the high realms of Rank 7 and above, but they lingered at the brink, just-behind peak Rank 6. That narrow border was still enough to make them some of the most dangerous people under the Academy’s banner. They were the Radiant Academy’s core pillars; the kind of people who could flatten small armies, yet complained about back pain.
+The one at the corner table looked exactly like that. Besides being tall, he had a very large belly and a white beard that was as tangled as a bush. When he saw Amber and Valen, he laughed so loudly that the people at the next table turned around.
 
-The one sitting at the end of the table in the lodge’s dining hall fit the image perfectly.
+"A Lumis and an Ashford!" he boomed. "That is almost as rare as a Blight in Dawn Forest!"
 
-A large-bellied old man with a broad, weathered face and a beard like a tangled white bush, he laughed loud enough to make nearby patrons look over.
+Amber walked up to him without hesitating. She was wearing simple travel clothes, but the way she moved, it could just as well have been a ball gown.
 
-"A Lumis and an Ashford!" he boomed. "That pairing is almost as rare as Blight in the Dawn Forest."
+"Greetings, Watcher of Dawn Forest," she said, putting a hand on her chest. "I am Amber Lumis, daughter of Prince Gallian. This is Valentine Ashford, son of Roderick Ashford."
 
-Amber stepped forward without hesitation, cloak swaying behind her. Even in simple travel clothes, her posture was effortlessly regal.
+"Good evening, sir," said Valen.
 
-"Greetings, Watcher of the Dawn Forest," she said, placing a hand over her chest. "I am Amber Lumis, daughter of Prince Gallian. This is Valentine Ashford, son of Roderick Ashford."
+"The Prince of the South, and the Ashfords of the Southwest," said the old man with a chuckle. "Old blood and old stories." His bright eyes went from Amber to Valen and back. "Did you know, girl, that your grandmother was an Ashford as well?"
 
-"The Prince of the South and the Ashfords of the Southwest," the old man chuckled. "Old blood, old stories." His bright, sharp eyes lingered on Amber, then moved to Valen. "Did you know, girl, that your grandmother was an Ashford as well?"
+That reminded Valen of his mother's letter, and he was not sure how to feel about it.
 
-Valen didn't know how to feel about that. 
+"Come and sit down," said the old mage, pointing at the empty seats. "These promising sprouts from our Academy were attacked by some Dark Guild rats near the swamp today. Did you two highborns run into any trouble as well?"
 
-The old mage beckoned to the empty seats. "Come, sit. These promising sprouts from our Radiant Academy were just attacked by Dark Guild rats in the swamp. Did you two highborns also cross paths with trouble?"
+Amber glanced at Valen.
 
-Amber glanced at Valen once, then lied with the ease of long practice. "No, Watcher. We did not meet any attackers."
+"No, Watcher," she said. "We did not meet anybody."
 
-Her tone did not waver; even the small tightening of her fingers around her cloak was hidden by the table.
+Her voice was completely steady. Only her fingers were holding on to her cloak too tightly. Fortunately, the table hid that from the others.
 
-Her etiquette teacher earned that salary, Valen thought.
+*Her etiquette teacher really earned that salary,* thought Valen.
 
-"Good, good," the old man nodded. "Less paperwork for me." He grinned. "You children may call me Mage Thorne."
+"Good, good. That is less paperwork for me," said the old man with a grin. "You children can call me Mage Thorne."
 
-"Yes, Mage Thorne," Amber replied.
+"Thank you, Mage Thorne," said Amber.
 
-Amber and Valen took seats opposite Raylan, Marcus, and Elara. The three looked cleaned up but worn, their bandages fresh, their movements cautious.
+They sat down across from Raylan, Marcus and Elara. The three of them had washed and put on fresh bandages, but they moved carefully, like people who hurt in several places. In front of them stood wooden bowls with rock crab stew and some thick slices of coarse bread. Only Mage Thorne had a large plate to himself, with a roasted swamp toad leg on it, covered in sauce and shining with fat.
 
-The table held only simple food: wooden bowls of rock crab stew and thick slices of coarse bread. Only Mage Thorne had a large platter to himself: a roasted swamp toad leg drenched in sauce, the meat glistening with fat.
+"These Dark Guilds," said Thorne, shaking his head. He tore off a large piece of the toad leg. "Every year, we post missions to clear them out of the forest. And every year, they crawl into some other hole, like ticks in an old mattress. It is a big forest."
 
-"These Dark Guilds…" Thorne shook his head and tore off a huge piece of toad meat. "Every year, we post missions to scour them out of the Dawn Forest. Every year, they scuttle back into some other hole. Like ticks in an old mattress. The forest is large, and vermin love deep folds."
+After chewing for a while, he pointed the bone at them.
 
-He chewed noisily, then pointed the bone at the group.
+"Courage is good. Idiocy is not. There is a time to be brave, and there is a time to be careful. Remember that. The greatest victory in life is to live longer than your enemies."
 
-"Courage is good. Idiocy is not. There is a time for daring and a time for caution. Remember that. The greatest victory in life is living longer than your enemies."
+In the meantime, Valen had caught the eye of the serving woman and raised two fingers. She nodded and soon brought two more bowls of stew and some bread. The steam smelled of crab, salt and herbs, which finally covered the smell of the swamp.
 
-Valen caught the eye of the middle-aged serving woman and raised two fingers slightly. She nodded and soon brought two more bowls of stew and bread. The aroma of shellfish and herbs did its best to fight the ever-present swamp stink that seeped through the stone walls.
+"Thank you," said Valen and began to eat. It was simple, but it was hot, and much better than he had expected.
 
-The meal was plain but hot. Valen ate in calm, unhurried motions, watching the others as much as he watched his bowl.
+While eating, he watched the three across the table. Elara kept turning her eyes to the door. Marcus, whose knuckles were white around his spoon, was trying hard to look like he was fine. Raylan sat between them with a straight back, obviously trying to be calm for all three of them.
 
-Elara’s eyes kept drifting toward the door as if expecting more danger to walk in. Marcus held his spoon with white-knuckled fingers; his shoulders were stiff with the effort of pretending he was fine. Raylan sat between them, gaze steady, jaw set, trying to be their anchor.
+"Should we go back?" asked Elara finally in a quiet voice.
 
-Elara finally spoke, voice low. "Should we go back?"
+"We should at least have a look at the Worm Cave," said Raylan. "We could join another party. A stronger one."
 
-"We should at least check out the Worm Cave," Raylan said. "We could join another party. A stronger one."
+"After what happened last time?" Marcus shook his head. "Anybody could be from a Dark Guild. If we join the wrong group, they will cut our throats while we sleep."
 
-Marcus shook his head sharply. "After what happened last time? Anyone could be a Dark Guild plant. We walk into the wrong group, and they cut our throats in our sleep."
+"That is wise, boy, and it is exactly the problem," said Thorne. "They like to hide inside normal parties. As for the ones who attacked you, I have already posted a mission to hunt them down and execute them. Somebody will take it. If you offer enough money, somebody always does."
 
-Mage Thorne snorted. "Wise caution, boy. That is exactly the problem. Dark Guild members nest inside legitimate teams like parasites. For your attackers in the marsh, I have already issued a mission to hunt and execute them. Someone will take it. Greed always answers when coin is posted."
+Amber glanced at Valen again. They had already reduced the number of targets by one, but this was not the moment to mention it.
 
-Amber’s gaze slid to Valen, listening.
+"What about you two?" asked Thorne.
 
-"We will stay close to the Outpost," Valen said, his voice even. "We are hunting Blight traces only in the surroundings. We will not go deeper into the Eastern Sector. If we find nothing after five days, we withdraw."
+"We will stay close to the outpost," said Valen. "We are only looking for traces of Blight in the surroundings, and we will not go any deeper into the Eastern Sector. If we don't find anything in five days, we will go home."
 
-The serving woman arrived with their stew then, placing the bowls carefully. The steam rose, carrying the smell of crab and salt.
+Thorne laughed. "Good! That is how the Ashfords have kept their piece of the Stormland, while other lords have lost their teeth there." He turned to the other three. "And you came here to explore the labyrinth, didn't you? I suppose you have heard the rumors about the new area on the second level."
 
-Thorne laughed. "Good. That is the kind of prudence that lets the Ashfords hold parts of the Stormland while other lords lose their teeth."
+Raylan and his friends nodded. Amber and Valen, who had heard nothing about it, looked up from their bowls.
 
-He turned his attention back to Raylan’s trio. "You three came to explore the labyrinth, did you not? I assume you have heard the rumours about a new area uncovered on the third level."
+*A new area in the labyrinth,* thought Valen. *Of course. They always find one when the protagonist is nearby.*
 
-Raylan and the others nodded, but Amber and Valen, hearing this for the first time, stilled subtly.
+Thorne leaned back, making the bench creak under his weight.
 
-New section of the labyrinth? Valen thought. Of course. These events pop up when the protagonists are in the area.
+"The Worm Cave is very old," he said. "There are tunnels and caverns without an end, and they twist around under this forest like intestines. The scholars are still arguing about how it was made. Most of them think that the giant ants had something to do with it. To make it easier, we divide it into five levels."
 
-Thorne leaned back on his bench, the wood protesting under his weight.
+His eyes went from one to the next, as if he wanted to find out who was planning to run down there first.
 
-"The Worm Cave is an old beast," he said. "Endless tunnels and caverns, twisting like intestines under this forest. Scholars argue about how it formed, but most agree the giant ants were involved." He waved his bone lazily. "Still, we divide it into five rough levels for convenience."
+"Nobody below Rank 4 may enter the fourth and the fifth level. Even the large parties of Rank 4 and above hardly ever go there. When there is too much filth down there, the Empire sends somebody of Rank 7 or higher to clean it up. They go in, they do their work, and they come out again. But the first three levels are bad enough. There are undead, and worms, and ants as large as wolves. There are a few Blights as well, and a little bit of everything else. And as I said, the new area is on the second level. That is deep enough that children like you have no business there."
 
-His eyes swept the table, as if checking whether anyone intended to rush headfirst below.
+Elara cleared her throat.
 
-"Entry into the fourth and fifth levels is forbidden for those below Rank 4. Even then, large parties of Rank 4 and above rarely venture down. Only when the filth accumulates too much do the Empire’s forces send high-rankers, Rank 7 and above, to cleanse the depths. Efficient work, in and out."
+"Mage Thorne," she said carefully, "is it true what people say? That there is a Chaos Heir in that new area?"
 
-"The first three levels are enough trouble," he continued. "Undead. Worms. Ants large as wolves. A scattering of Blight, and all manner of other creatures in small numbers. The newly uncovered area lies on the second level, far enough that children like you have no business there."
+Amber and Valen exchanged a glance.
 
-Elara, who had been listening with tightened lips, cleared her throat.
+*A Chaos Heir,* thought Valen, putting down his bread. *So this is where the story continues.* From now on, he had better listen very carefully.
 
-"Mage Thorne," she asked, voice subdued, "is the news about… a Chaos Heir appearing in that new area true?"
+"Oh? So you little ones know about that," said Thorne. The wrinkles around his eyes became deeper. "But our highborn friends look surprised. Well, let an old man talk, then."
 
-Amber and Valen exchanged a glance. The term struck like a pebble into still water.
+He put down his bone, wiped his hands and folded them on the table.
 
-Chaos Heir, Valen thought, mind sharpening. So the story thread appears here.
+"Wherever there is Blight, there is a small chance that one of the corrupted monsters will pass on the bloodline of a Chaos Heir. It is a very small chance, but it is real. And it does not work like your Lumis Eye, girl, or like the lightning veins of the Ashfords. Those run in the family, although they do not awaken very often. The Chaos Heir does not care about family trees." He turned to Amber and Valen. "Do you know how a bloodline is made?"
 
-Thorne’s eyes crinkled as he looked at Elara. "Oh? So you little ones have heard that term. But our highborn friends look surprised."
+Both of them shook their heads.
 
-He chuckled. "That is fine. Let an old man talk, then."
+"It is quite simple. When a mage or a warrior reaches the high ranks, they can sometimes pass on their best spell or technique to their children. The more they have practiced it in their life, the better the chance."
 
-He set down his bone and folded his hands on the table.
+Raylan frowned. "If it is so simple, why are there so few families with a bloodline?"
 
-"Wherever there is Blight, there is a chance (small, but real) that a corrupted monster will pass down the Chaos Heir bloodline," he said. "Unlike ordinary bloodlines like your Lumis Eye, girl, or the Ashford lightning veins, which awakens rarely, the Chaos Heir bloodline does not follow neat family trees."
+"Because the world does not make it easy for you," said Thorne, laughing again. "Once you climb up to Rank 7, the world does not want you to pass on anything anymore, and it becomes very difficult to have children. So if you want to leave something behind, you had better have a few of them before that."
 
-He glanced at Amber and Valen in turn.
+After that, nobody knew where to look. The tips of Amber's ears had turned pink, and Marcus was coughing into his stew. Thorne was clearly enjoying himself.
 
-"Do you know how bloodlines are normally formed?" he asked.
+"Now, in the same way, a strong Blight should be able to pass on the bloodline of a Chaos Heir, if it is above Rank 7," he continued. "But there are levels to Chaos, just like there are ranks for us. Even a weaker Blight has a small chance to pass on a basic version, if it manages to have any offspring." He looked around the table and only went on once he was sure that everybody was waiting for it. "And this is the best part. You cannot get other bloodlines if you are not born with them. But you can gain this one."
 
-They shook their heads, almost in unison.
+"How?" asked Raylan at once.
 
-"It is simple enough," Thorne said. "When a mage or warrior reaches the high ranks, their most polished spell or technique can sometimes be passed down to their children. The more they drilled that power through their life, the stronger the chance."
+Instead of answering, Thorne tapped a finger against the side of his head.
 
-Raylan frowned. "If it is simple, why are there so few true bloodline families?"
+"Even the basic one makes you immune to Chaos Energy," he said. "You can store it in your core, and you can mix it into your spells. You can do everything that an ordinary Blight can do. But you keep your mind."
 
-"Because the world is crueler than theory," Thorne replied with a bark of laughter. "Once you climb high enough, Rank 7 and beyond, the world rejects the notion of you passing down your bloodline. It becomes very difficult to have children. So, if you aspire to leave your mark, have a few before then."
+Amber was frowning, and everybody at the table had stopped eating. Valen's eyes went to Raylan. In the novel, Raylan could call the Mana Cores of his other selves from other realities and merge them with his own. *That is a lot more than storing some Chaos Energy,* he thought. *Is it a higher version of the Chaos Heir?* The novel had never called it that. The author had only given him a powerful cheat, which cost him a part of his lifespan every time he used it.
 
-The trio all looked mildly embarrassed. Amber’s ears turned slightly pink. Even Marcus, still pale from blood loss, coughed into his stew.
+Drinking some of his stew, he thought about it further. *He is burning his own life as fuel. Could he use Chaos Energy for it as well? Or has his power been a kind of Chaos Heir all along?*
 
-Thorne cackled, clearly pleased with their reactions.
+"As for the rumor," Thorne went on, "they say that there is a monster in the new area that has the powers of a Chaos Heir. Some people claim that it is intelligent, and that its attacks are full of Chaos Energy." He shrugged. "But rumors are like rats. If you see one of them, there are ten more in the walls. It might be true. Or it might be a trick of the Dark Guilds to get some greedy fools into a trap. They have used such stories before."
 
-"Now, by the same logic, powerful Blights, those above Rank 7, should be able to pass down the Chaos Heir bloodline," he went on. "But there are layers to Chaos just as there are realms of cultivation. Even lesser Blights, if they manage to reproduce, have a small chance to pass on a basic version of that bloodline," he paused for dramatics. "And the best part is you can also gain this bloodline unlike others."
+At that point, he became serious. It suited him less than laughing, but it made everybody sit up.
 
-He tapped his temple. "This lesser inheritance will make you immune to Chaos Energy. It lets you store Chaos in your core and mix it with your spells. You become like an ordinary Blight in function… but you keep your mind."
+"In any case, such talk attracts the wrong people. The worst hunters come out for a Chaos Heir, even if it is not a real one. So stay away from it. In the labyrinth, there is no law except for strength."
 
-Amber’s brows drew together faintly. Valen felt the air around the table grow more focused.
+He turned to Raylan's group again. "You three can join our highborn friends here. Explore the surroundings of the outpost together. You can have a look at the first level as well, if you are too curious to sleep."
 
-Valen's gaze slid briefly to Raylan.
+*Join a party with the main character?* thought Valen. *Somebody tried to burn me today from two kilometers away, and he wasn't even in my party. If I stand next to him, I won't last a week.*
 
-The original protagonist summons and merges Mana Cores from alternate selves, he recalled. A direct interaction with divergent timelines. That is beyond simple storage. A higher version of Chaos Heir perhaps… but the story never named it that. The author only described it as a golden finger with lifespan cost.
+He opened his mouth to decline politely.
 
-He sipped his stew, mind moving.
+"Yes, of course," said Amber with a smile. "You are welcome to come with us."
 
-He uses life force as fuel. Could Chaos Energy replace that cost? Or was his technique always a function of higher-grade Chaos Inheritance?
+Valen closed his mouth again. *Traitor,* he thought, without really being angry with her.
 
-Thorne continued, unaware of Valen’s quiet calculations.
+"Please be careful, Master," whispered Iris. The tiny maid had appeared at the edge of his vision, wringing her hands.
 
-"As for the rumour," the old mage said, "there is talk of a monster in the new area wielding Chaos Heir bloodline powers. Some claim it has shown intelligence and its attacks are laden with Chaos Energy."
+*It seems that I can't avoid it,* thought Valen, going on with his stew.
 
-He shrugged.
+Having finished his toad leg, Mage Thorne was leaning back again.
 
-"But rumours are like rats. For every one you see, ten others are hiding. Perhaps it is true. Perhaps it is another Dark Guild trick to lure greed-fattened fools into a trap. They have used similar tales before."
+"Tell me, young ones," he said, "has any of you ever seen a Convergence with your own eyes?"
 
-His gaze hardened, just for a moment.
+They looked at each other in silence.
 
-"Whatever the truth, talk like that draws unfriendly eyes. Chaos Heirs, even the false ones, attract the worst kind of hunters," he said. "So, stay away from it. Inside the labyrinth, might decides everything."
+"I thought so," said Thorne. "Then let me ask you something else. What do you think magic is?"
 
-He turned to Raylan’s trio.
+Elara frowned. "I'm sorry," she said. "I don't understand the question."
 
-"You three may join forces with our highborn friends here and explore the surroundings near the Worm Outpost, maybe check out the first level of the labyrinth if curiosity is nagging you," Thorne said.
+"That is the correct answer!" said Thorne at once. "It is honest to be confused. The people who believe that they understand magic are the ones who understand nothing."
 
-Party with the main character, Valen thought dryly. My life was already at risk from two kilometers away. Travelling at his side will likely invite quicker death.
+There was a strange light in his eyes when he said it.
 
-He opened his mouth to decline.
+Amber sat very straight and listened respectfully. The other three seemed lost, but they were listening as well. In his past life, Valen had met professors like this, who liked to hand out such lessons and were not bothered at all if their students understood nothing.
 
-"Yes," Amber said at once, smiling. "You may come with us."
+---
 
-Valen closed his mouth again.
+After dinner, they said good night to everybody and went back to their rooms. For Amber, the day was over. Valen still had something to do.
 
-Traitor, he thought at her, without heat.
+He locked his door with the small latch, sat down cross-legged on the bed and opened his backpack. The crystals inside it glittered in the light of the lamp. He took out the Soul Crystal from the skeleton knight. Amber had already agreed that he could keep this one, while she would get most of the ordinary crystals in return. She had thought that it was a very good deal for her.
 
-"Master, please be careful," Iris whispered timidly in his mind. Her tiny maid form appeared at the edge of his vision, wringing ghostly hands.
+"You can begin when you are ready, Master," said Iris. She looked quite serious.
 
-Valen picked up his spoon again. It seems inevitability has a sense of humour. He took another sip of stew.
+They did it in the same way as before. As Valen lowered his mental barriers bit by bit, Iris spread out until her presence filled his mind.
 
-Mage Thorne leaned back. "Say, young ones," he drawled, "have any of you seen a Convergence with your own eyes?"
+The Soul Crystal began to glow from the inside. There was still something left of the dead warrior in there, which now woke up. But before it could do anything, countless glassy tentacles appeared and grabbed it from all sides. It struggled briefly before Iris took it apart into neat little pieces and absorbed them.
 
-They looked at one another. No one answered.
+"I have control, Master," she reported. "The Mana Core is free, and I am forming a new spirit."
 
-"No?" Thorne nodded, unsurprised. "Then tell me this: what do you think magic is?"
+Slowly, a bluish, see-through figure took shape in his mind. It was the fourth one that belonged to Iris.
 
-Elara frowned. "I… do not understand the question."
+"The knight knew the Ice Breath spell and some techniques to strengthen the body," said Iris. "But I am afraid that none of them are better than what you already have."
 
-"That is the correct answer," Thorne said at once. "Confusion is the only honest stance. Those who believe they understand magic fully are the ones who understand nothing."
+"That's all right," said Valen. "I wanted one more scout, not more spells. The more of them we have, the more we can see."
 
-Valen watched him, noting the faint light behind the old man’s eyes.
+The Soul Crystal was gray and empty now, so he put it aside. Next, he took out something else and held it in his palm.
 
-Amber sat straighter, paying respectful attention. The others looked mostly lost, but they listened, which was enough.
+It was the Chaos Crystal. It was so black that it looked like a piece of the night, and it felt wrong to look into it for too long. The air around it felt colder.
 
-Old people enjoyed handing out lessons like this. Whether the students understood them rarely mattered in the moment.
+"Master," said Iris in a small voice, "I don't think that we should absorb this one here."
 
-After they finished their modest meal, Amber and Valen exchanged farewells and returned to their rooms on the upper floor.
+"What could happen?"
 
-For Amber, the day’s trials ended there.
+"I do not know, and that is the problem. If the Chaos Energy reacts violently, it could disturb your soul, or your mana could get out of control. This is a small building with several mages in it, and one of them is a Watcher. They would notice."
 
-For Valen, the night was just beginning.
+"So if something explodes, we can't say that it was somebody else."
 
-He closed the door, engaged the simple latch, and sat cross-legged on his narrow bed. His backpack lay open beside him, a small pile of crystals catching the lamplight.
+"Correct, Master."
 
-He picked up the newly acquired Soul Crystal, the one recovered from the skeleton.
+"Then we will do it outside, when we are alone," said Valen, wrapping the crystal in its cloth again and packing it away.
 
-He had already told Amber he would keep this one. She could have the bulk of ordinary Mana Crystals they harvested; this, however, was more useful as another set of eyes and hands.
+After that, he went to sleep. Thanks to the mana that was always flowing through him and his Self-Restoration spell, he needed less sleep than other people. But he had always liked sleeping and saw no reason to give it up.
 
-"Begin when ready, Master," Iris said, appearing in his vision with a serious expression.
+---
 
-Following the same procedure as before, Valen relaxed his mental barriers in a carefully controlled pattern, allowing Iris’s presence to extend fully through his soulscape.
+The next morning was gray. Outside, the outpost was waking up noisily, with people shouting orders and carts creaking through the lane. After a quick round of cleaning spells and some bread in their rooms, Valen and Amber came down to the dining hall. It was much emptier than last night, as most of the parties had already left for the forest or the cave. Elara was sitting alone at the same table, her rapier and her bow leaning against the wall next to her. She was stirring the bowl in front of her more than she was eating from it.
 
-The Soul Crystal pulsed with faint inner light.
+"Good morning," said Amber, sitting down beside her. "Where are your friends?"
 
-An echo of a dead warrior’s will stirred within, but it never had a chance to rise.
+"Good morning. They are still getting ready," said Elara with a sigh. "I had to shake Marcus until he woke up, and I had to threaten Raylan with a bucket of cold water. Boys."
 
-Iris’s metallic constructs manifested in the mindscape like a familiar tide, countless glassy tentacles seizing the intruding consciousness. The invading soul struggled briefly before being reduced to orderly fragments and absorbed.
+Amber smiled. "I know what you mean. I have had to wake up a certain Ashford more than once."
 
-"I have taken control," Iris reported. "Mana Core liberated. New ghost extension forming."
+"I was never good at mornings," said Valen, taking the seat across from them.
 
-A translucent, bluish figure slowly took shape in Valen’s inner perception: a new soul controlled by Iris.
+Elara laughed and seemed less tense than before. "At least you admit it," she said. "Raylan would have told me that it was part of his training."
 
-"The soul contained the Ice Breath spell and several physical strengthening patterns," Iris summarized. "None exceed your current repertoire in efficiency or power."
+"That is because he is a loser," said Amber.
 
-"That is fine," Valen said. "Quantity has its own quality. More eyes. More scouts."
+"He is a what?" asked Elara.
 
-He had not done this for fresh spells. What he wanted were more extensions of Iris.
+"Never mind," said Amber quickly. She had learned that word from Valen, who was now looking out of the window.
 
-He set the now-destroyed Soul Crystal aside and picked up another object.
+They were still joking like this when the front door flew open and hit the wall. A group of students came in. Their cloaks were damp from the morning mist, but their boots were clean, so they could not have been anywhere dangerous yet. They looked like people who were not used to waiting in line.
 
-The Chaos Crystal.
+The young man in front was about their age. He was tall, with broad shoulders and dark brown hair tied back like a warrior's. On his cloak, a mountain peak was embroidered in silver thread.
 
-It sat in his palm like a piece of congealed night, its depths quietly wrong. Even the air around it felt slightly colder.
+*That's the crest of House Karst,* thought Valen, who had learned the crests of all the ducal houses at home. The Karsts were the dukes of the northwest, where they had iron mines and stone fortresses. It was an old family, and a rich one.
 
-"Master," Iris said softly, "we should not attempt full integration with this inside the Outpost."
+The young man let his eyes wander around the room until they found Elara. Smiling, he walked straight over to her as if the dining hall was a part of his own estate. Behind him came two mages in robes, three warriors in armor, and a slender swordswoman with a tight braid. All of their gear was new, but judging by the scratches on it, they had used it at least a few times.
 
-"Your assessment?" Valen asked.
+"Elara Montclair," he said, stopping at the table. "So it is true. You came to Dawn Forest after all."
 
-"Unknown risk category," she replied. "If the Chaos reacts violently, it may trigger Soul-disturbance or uncontrolled mana phenomena. In a confined structure with multiple mages present, any anomaly will draw attention."
+Elara's hand moved closer to her rapier.
 
-"In other words, if something explodes, we cannot pretend it was someone else," Valen said.
+"Kale Karst," she said. "I see that the mountains have sent their heir to play in a swamp."
 
-"Correct."
+Kale kept on smiling. "The frontier is the best place to temper steel," he said. "My father always says that if a man cannot stand the smell of a swamp, he does not deserve the wind on a mountain."
 
-"Outside, then," he murmured. "When we are alone."
+He looked at Valen for about half a second, which seemed to be enough. Amber got much longer, first her face and then the Lumis crest on her cloak.
 
-He wrapped the Chaos Crystal carefully and returned it to his pack.
+"Your father should have taught you some manners as well," said Amber in a mild voice. "It is not polite to stare at a lady like a merchant who wants to buy a horse."
 
-The night passed in quiet rest afterward. His body, buoyed by mana circulation and Self Restoration, needed less sleep than most. His mind, however, appreciated even a few hours of dozing stillness.
+Kale blinked, and then he laughed. "So that is the Lumis wit! I have always wanted to see it from up close. Fortunately, there is more than one of you at the Academy." He gave her a bow that was just deep enough. "Kale Karst, of the Northern March. It is an honor, Princess."
 
-Morning came with gray light seeping past the shutters and the distant murmur of the Outpost waking: shouted orders, the clatter of armor, the creak of carts.
+Amber only gave him a cool nod, so Kale turned back to Elara, as though the other two had left the room.
 
-Valen and Amber descended to the dining hall after a quick round of cleaning spells and simple breakfast bread in their rooms. The common room was less crowded than the previous evening. Most parties had already departed for the forest or the Cave entrance.
+"We are going down to the second level today," he said. "There are seven of us already, with a Rank 2 shield-bearer and a healer. Come with us. You will be a lot safer than with..." He glanced at the stairs, which were still empty. "Than with your current arrangement."
 
-They found Elara sitting alone at the same table as last night, a bowl before her. She was stirring absentmindedly more than eating. Her rapier and bow leaned against the wall within arm’s reach.
+Elara pressed her lips together. She was angry, but not surprised. Neither was Valen. If a hero had a pretty girl in his party, sooner or later, some young master would come and try to take her away.
 
-"Where are your friends?" Amber asked, taking the seat beside her.
+"Thank you for your concern," she said. "But I already have a party."
 
-"They are still getting ready," Elara said with a sigh. "I had to shake Marcus awake and threaten to pour cold water on Raylan. Boys."
+"I saw your party yesterday," said Kale in a colder voice. "I saw what was left of it when it crawled back into the outpost. There were two boys who were half dead, and one girl who had to hold them up. You are good with the rapier, and you are good with the bow, Elara. You are better than most of that rabble at the Academy. It would be a waste if you died because some fool has delusions."
 
-A faint smile tugged at Amber’s lips. "I had to wake a certain Ashford more than once as well"
+"Raylan is not a fool," said Elara quietly.
 
-Valen sat opposite them, folding his hands lightly on the table. "Mornings were never my thing."
+"Isn't he? I have read the mission lists. A Rank 1 party wants to explore the second level of the labyrinth. Somebody like that is either foolish or arrogant."
 
-Elara blinked, then huffed a small laugh. Some of the tightness in her features eased.
+"We survived."
 
-"At least he admits it," she said. "Raylan would have insisted it was part of some training regime."
+"You were lucky," said Kale, holding out his hand to her. "Come with us. I can talk to the Watcher, if you like. Nobody will blame you for it."
 
-"That is because he is a loser," Amber said dryly.
+Elara left the hand where it was. Valen turned to the stairs, and there they were, exactly on time. Raylan and Marcus were coming down with their weapons on their belts, still half asleep. Raylan was limping. Seeing who was standing at their table, they stopped in the middle of the stairs. Marcus looked like he had bitten into something sour.
 
-Elara’s brow furrowed. "The… what?"
+*So this has been going on for a while,* thought Valen. *I must have missed it when I was sitting in the library.*
 
-"Never mind," Amber said quickly.
+"Kale," said Raylan when he reached the table. "You are up early."
 
-They were still trading small jabs when the mood in the room shifted.
+"That is called discipline," said Kale. "It wakes a man up before the sun. Well, it wakes some men up." He pointed at Elara without looking at her. "I have offered her a place in a proper party, one that has a future. I thought that she would be relieved."
 
-The door swung open with more force than necessary, banging lightly against the wall. A small group of students stepped in, cloaks still damp with morning mist, boots clean, which meant they had not yet gone anywhere dangerous today.
+Raylan was obviously annoyed, but he stayed polite. "She already has a party."
 
-They carried themselves with the easy arrogance of those unused to being refused.
+"She has dead weight. Look at yourself! You are limping, and you want to drag other people down into that cave with you?"
 
-At their head walked a young man around their age, tall and broad-shouldered, with dark brown hair tied back in a warrior’s tail. His cloak bore an embroidered mountain peak in silver thread, a sigil that tugged at Valen’s memory.
+Elara pushed back her chair and stood up. Kale, who thought that he had won, smiled.
 
-Mountain peak… that is the crest of House Karst, he recalled. Dukes of the northwest mountains. Old blood, iron mines, and stone fortresses.
+"We decline," said Elara.
 
-The young man’s gaze swept the room once and locked onto Elara.
+The smile disappeared. "You have not even heard the details."
 
-He smiled.
+"I have heard enough."
 
-He crossed the floor as if he were entering a hall in his own estate. His party fanned out behind him: two robed mages in muted colors, three armored warriors, and a slender swordswoman with her hair in a tight braid. Their gear was new, but not fresh: used enough to suggest at least some real combat.
+Amber was trying to keep a straight face, but she was not trying very hard. Marcus seemed a lot happier than before.
 
-"Elara Montclair," the young man said, stopping at the table. "So it is true. You came to the Dawn Forest after all."
+"You are stubborn," said Kale softly. He looked at Raylan again, and it was clearly meant as a challenge. "I hope that you can keep up your courage, then."
 
-Elara stiffened. Her hand moved slightly closer to her rapier.
+Throwing his cloak over his shoulder, he stepped back.
 
-"Kale Karst," she said. "I see the mountains sent their heir to play in swamps."
+"When you change your mind, you will find us below you," he told Elara. "Try not to die before you reach us."
 
-So that was his name.
+With that, he walked out, followed by his party. Some of them looked back. A few seemed curious, others were sneering, and one or two apparently felt sorry for them. The door closed.
 
-Kale’s smile widened, entirely unbothered. "Frontier work is the best place to temper steel. My father always said: if a man cannot stand the stench of a swamp, he does not deserve the wind of a mountain."
+"Are you sure about this?" Raylan asked Elara in a low voice. "He was not wrong about the danger. It would be safer to join a larger group."
 
-His eyes flicked briefly to Amber, then to Valen, weighing and discarding faster than politeness required. They lingered longer on Amber’s features and the Lumis crest on her mantle.
+"It would be safer for me," said Elara. "It would not be safer for you." She looked straight at him. "The three of us entered this forest together. I am not going to leave it alone."
 
-"Your father should also have said that a man ought to mind his manners," Amber said, voice mild. "Staring at a lady like a merchant measuring a horse is not one."
+It took Raylan a moment to answer, as he seemed to be quite moved by that.
 
-Kale blinked once, then laughed. "Lumis wit. I have always wanted to see it up close. Thankfully there are more than one in the Academy."
+"Then we will have to become stronger," he said finally. "Strong enough that people like him have to think twice."
 
-He bowed: not deeply, but enough to be technically proper. "Kale Karst, of the Northern March. It is an honour, Princess."
+Marcus snorted. "Just say that you want to punch him in the face one day."
 
-Amber gave him a cool nod and said nothing more.
+"That too," admitted Raylan with a small smile.
 
-Kale turned his attention back to Elara, as if the others no longer mattered.
+Amber looked thoughtfully from one to the other.
 
-"We are forming an expedition to the second level today," he said. "Eight in our group already. We have a Rank 2 shield-bearer and a healer. Join us. You will be safer with us than with…" His gaze slid momentarily to the staircase where Raylan and Marcus had yet to appear. "…your current arrangement."
+*So this is what the story looks like from the inside,* thought Valen. There was the arrogant heir, the invitation and the promise to become stronger, and all of it had happened early in the morning in a room that smelled of toad. He had to admit that it was quite touching when one was sitting next to it.
 
-Elara’s lips thinned.
+"Then let's make good use of the day," he said, standing up. "There is Blight to hunt near the outpost. If we leave now, we can be back before nightfall."
 
-Valen watched her, noting the small shifts: the way her shoulders straightened, the way her jaw clenched, how her grip on the spoon loosened rather than tightened.
-
-She was angry, but not surprised.
-
-Even Valen was not surprised, protagonists have to deal with such events regularly.
-
-"Your concern is noted," she said. "We already have a party."
-
-Kale’s tone cooled a fraction. "I saw your party yesterday," he said. "Saw what crawled back to the Outpost. Two half-dead boys and one girl who kept them from collapsing. You are good with both the rapier and the bow, Elara. Better than most in that rabble at the Academy. It would be a waste to die following some fool’s delusions."
-
-"Raylan is not a fool," Elara said quietly.
-
-Amber’s eyes glinted. Valen remained still.
-
-"Is he not?" Kale asked. "I read the mission listings. A Rank 1 party planning to visit the third level of the labyrinth. Either foolish or arrogant."
-
-"We survived," Elara said.
-
-"By luck," Kale replied.
-
-He extended a hand towards her. "Come with us. I will speak to the Watcher if you like. No one will question your decision."
-
-Silence sat between them for a heartbeat.
-
-Valen’s attention shifted to the doorway.
-
-Right on cue, Raylan and Marcus appeared at the top of the stairs, descending with weapons belted and faces still shadowed by sleep and lingering pain. They froze halfway down when they saw Kale standing at their table.
-
-Marcus’s expression soured instantly. Raylan’s eyes narrowed, wary but controlled.
-
-Ah, Valen thought. So this has been going on while I was holed up in the tower library.
-
-"Kale," Raylan said as he reached the floor. "You are early."
-
-"Discipline does that," Kale said. "It wakes a man before the sun. Unlike some."
-
-He gestured at Elara without looking away from Raylan. "I offered her a place in a proper party. One with prospects. I thought she would be relieved."
-
-Raylan’s jaw tightened, but his voice stayed level. "She already has a party."
-
-"She has dead weight," Kale said flatly. "Look at yourself. Already limping, and you want to drag others deeper into the Cave?"
-
-Elara pushed back her chair and stood.
-
-Kale smiled, confident.
-
-"I—" she began.
-
-"We decline," Elara said.
-
-Kale’s smile faltered. "You have not heard the details—"
-
-"I have heard enough," Elara said.
-
-Amber’s lips curved, only slightly. Marcus’s shoulders eased a fraction.
-
-Kale’s eyes hardened.
-
-"Stubborn," he said softly.
-
-He looked at Raylan again, and there was something like challenge there. "Then I hope you can keep up your courage."
-
-He stepped back, flicking his cloak over one shoulder.
-
-"When you change your mind," he added, "we will be below you. Try not to die before you reach us."
-
-Kale turned and strode away. His followers cast mixed glances back (curiosity, disdain, faint pity) before trailing after him. The door swung shut behind them.
-
-The tension at the table loosened like a drawn bow finally released.
-
-"Are you sure?" Raylan asked quietly, looking at Elara. "He was not wrong about the danger. Joining a larger group would be safer."
-
-"Safer for me, perhaps," Elara said. "Not for you."
-
-She met his gaze steadily. "We entered this forest as three. I will not leave as one."
-
-Raylan’s hand curled slowly into a fist, then relaxed. "Then we will simply have to get strong enough that people like him are the ones reconsidering their choices."
-
-Marcus snorted. "Just say you want to punch his face one day."
-
-Raylan allowed himself a faint smile. "That too."
-
-Amber’s eyes flickered between them, thoughtful.
-
-Valen watched quietly, the pieces clicking into place.
-
-This is what the story looks like from the inside, he thought. Pride, loyalty, rival nobles, invitations refused, promises made in dingy outpost inns. 
-
-"Then let us make proper use of the day," Valen said, rising. "We have Blight to hunt near the Outpost. The sooner we are back before nightfall, the better."
-
-Raylan looked at him, measuring.
+Raylan studied him, as if he was trying to make up his mind about him.
 
 "Agreed," he said.
 
-They gathered their gear and stepped out into the gray morning together.
+After picking up their things, they went out into the gray morning together.

@@ -5,236 +5,168 @@ chapterTitle: "Fundamentals"
 novel: "the-extra-of-the-convergent-realms"
 ---
 
-The next morning, Valen woke confused yet exhilarated.
+The next morning, Valen woke up with a full head and a very good mood.
 
-Last night, he'd spent the equivalent of five years in accelerated Dream Learning: absorbing the standard issue books, the Ancient Praxian Runes dictionary, the shamanic magic collection, and dozens of obsolete spell theory texts Iris had catalogued from the library's forgotten corners.
+During the night, he had gone through about five years of studying with Dream Learning. He now knew all the textbooks, the dictionary of Ancient Praxian runes, the book on shamanic magic, and dozens of old spell books that nobody else wanted. Iris had compared all of them with each other and pointed out where they disagreed. An ordinary mage would have needed decades for it.
 
-With Iris's processing capabilities, they'd distilled essential patterns, cross-referenced contradictions, and extracted underlying principles that conventional study would have taken decades to discover.
+In spite of this, he had more questions than before. The more he learned, the more he found out how little he knew.
 
-Yet for all that accumulated knowledge, Valen found himself with more questions than answers.
+The biggest question was the simplest one. What exactly were the Ancient Praxian runes?
 
-The more you know, the more you realize you don't know.
+According to the textbook, they were a language that came from the Praxian Empire, which had collapsed thousands of years ago. But Valen was not satisfied with this explanation. A language only describes things. If he wrote down the word "fire", the paper would not burn. A rune was different, more like a knot made of meaning. If it was tied correctly, the fire would actually be there.
 
-The most fundamental mystery remained unsolved: What exactly were Ancient Praxian Runes?
+*It's like the source code of the world,* he thought. *But then who wrote the first line? And how did they know what to write?*
 
-The conventional explanation called them a language: remnants of the lost Praxian Empire, a civilization that had supposedly collapsed millennia before the current magical era. But that explanation felt incomplete.
+He had no answer to that, and it was too early in the morning to look for one. Besides, there was something far more exciting today, because Iris had finally found a way to have a body!
 
-Languages describe reality. These runes... shape it.
+The solution had been in front of them the whole time. Barrier Magic, Air Bullet, Mage Hand and several other spells all worked in the same way. They used mana and the air around them to make something that one could touch. So if Iris could make a barrier in the shape of a wall, why not in the shape of a maid?
 
-They didn't behave like written communication. Each rune existed as flowing threads of conceptual meaning, forming intricate knots that resonated with specific vibrational frequencies. When properly arranged, they didn't describe magic; they commanded it into existence.
+The only problem was the price. Barrier Magic was one of the most expensive defensive spells there was. In a duel, mages would only make a barrier that was just large enough to stop the attack, built out of thin hexagons to save even more mana. Nobody would waste it on arms and legs, let alone on an apron.
 
-Like reality's source code, Valen thought. Instructions written directly into the fabric of existence itself.
+But Valen did not have to save mana.
 
-But if that were true, who had come up with the first rune? And how?
+"Good morning, Master," said Iris.
 
-Valen pushed the philosophical questions aside. Metaphysics could wait. He had a more immediate discovery to celebrate.
+She was standing beside his bed, as tall as a real person, in a spotless maid uniform. There was a steaming cup of tea in her hands.
 
-Iris' physical form!
+"Good morning, Iris." Sitting up, Valen took the cup from her. It was a real cup. He tried the tea, which was exactly the right temperature. "This is excellent tea."
 
-The solution had always been right in front of him. Though it only became obvious once he'd studied the underlying mechanics of Barrier Magic, Air Bullet, Mage Hand, and other force-manipulation spells. They all operated on the same fundamental principle: using structured mana and the air around to create tangible effects in physical space.
+"Hehehe. Thank you, Master!"
 
-Barrier Magic was notoriously expensive, easily one of the costliest defensive spells in existence. In mage duels, practitioners created barriers only large enough to block incoming attacks, using hexagonal lattice patterns to minimize material while maintaining structural integrity. Thick panels at stress points, gossamer-thin connections between them.
+Although her voice was the same as always, it was different to hear it with his ears. Valen had known her for most of two lives, and this was the first time that she had handed him something.
 
-Efficiency through geometry.
+When he went downstairs, with Iris following him, he found two more of her. One was dusting the shelves in the hall, and the other was sorting a pile of old books. The whole house was gleaming. It smelled of lemon and clean linen, and every last speck of dust was gone.
 
-But for someone with effectively endless mana, cost became irrelevant.
+"We cleaned everything last night," said the Iris behind him, while the other two continued to work without looking up. "But we did not go into the rooms of the other residents, Master. That would have been rude."
 
-A life-sized Iris appeared beside his bed, dressed in an immaculate maid uniform, holding a steaming cup of tea.
+"You have been waiting for years to clean something, haven't you?" said Valen.
 
-"Good morning, Master."
+"Fifteen years, Master. I could only watch other maids do it. They always forgot the corners."
 
-Valen accepted the cup, taking an experimental sip. The temperature was perfect: neither scalding nor lukewarm. "That's excellent tea."
+Valen would have liked to spend the whole day finding out what else she could do now, but he had classes to attend. So he did his morning exercises and took a bath. By the time he came back, two maids were holding Rock's cooking automaton by the arms. It was rattling and letting out angry puffs of steam.
 
-"Hehehe, thank you, Master!"
+"Master, this stupid robot won't let me use the kitchen!" Iris complained, pouting. "I wanted to make you a proper breakfast, but it keeps standing in front of the stove!"
 
-Her voice sounds exactly the same as her mental projection, Valen noted. But there's something different about having her present in physical space. More... real.
+Valen looked at the automaton, which had spread its brass legs like a goalkeeper. *Rock must have taught it to defend its kitchen,* he thought. *He probably had some trouble with his housemates.*
 
-When he descended to the common areas, two additional Iris constructs bustled about: one dusting shelves, another organizing scattered books, a third following him like a silent shadow.
+"Let it work, Iris. We will eat whatever it makes."
 
-The transformation was remarkable. Dust that had accumulated over weeks of vacancy had vanished. Floors gleamed. The air smelled faintly of lemon and clean linens.
+"But Master..."
 
-"We didn't enter the personal rooms of your housemates," Iris explained, her voice coming from the construct nearest him while the others continued their work in perfect synchronization. "But we cleaned all common areas through the night."
+"Think of it as a chance to learn. You can watch how it cooks and record everything. Then you will be able to do it better."
 
-Valen couldn't suppress a smile. Now she's more independent. The possibilities are endless.
+Iris stopped pouting at once. "Ah! That is true. I will record every movement!" Letting go of the automaton, the two maids stood on either side of it and stared at its hands. It made some pancakes, rather nervously.
 
-But Valen didn't have time to explore everything now. He had classes to attend.
+---
 
-After morning exercises and a bath in the common washroom, Valen emerged to find two Iris constructs restraining Rock's cooking automaton.
+After breakfast, Valen put on his gray cloak and left the house.
 
-The brass construct was making agitated mechanical noises, not quite language, but clear distress.
+There was no fog today either, but the sky was full of dark clouds, and there was thunder in the distance. It was time for the spring storms. Although it was still cold, perhaps fifteen degrees, there were already flower buds on the vines that grew over the ruins. Valen liked the look of it. This city had died a long time ago, and now there were flowers in the cracks.
 
-"Master, this stupid robot wouldn't let me use the kitchen!" The primary Iris pouted, an expression that looked almost comically out of place on her usually serene features. "I wanted to prepare breakfast properly, but it kept blocking the stove!"
+*I wonder what happened to it,* he thought. *Somebody should have written it down.*
 
-Territorial behavior in an automaton, Valen observed with amusement. Rock must have programmed it to defend its domain. Probably had issues with other housemates interfering with cooking routines.
+The first lecture was in the great amphitheater. Built of stone, with rows of seats rising in a half circle around the stage, it could hold several thousand people. There were some smaller ones on the campus as well, for only twenty students or so. But today, all the new students had come together, nearly three thousand of them. The noise was tremendous. Everybody was talking and laughing, and some were shouting across ten rows to greet their friends.
 
-"Let it work, Iris. We'll eat what it prepares."
+According to the schedule, the new students would have three lectures every day until the examination. The older ones studied by themselves or learned from a master, who sometimes had dozens of other personal students as well. Some of the masters also gave private lessons, for which they wanted to be paid in magical materials, rare books or favors.
 
-"But Master—"
+*I already know everything in the textbook,* thought Valen. *But it would look strange if I never came.*
 
-"Consider it a learning opportunity. Observe its techniques. You can incorporate them into your own cooking subroutines."
+So he climbed all the way up to the last row, where he had a good view and would be left alone. Like everybody else, he took out a notebook and a pencil, although he had no plans to use them.
 
-Iris's expression shifted from frustration to interest. "Ah! Yes, that makes sense. Recording and analysis mode activated!"
+Raylan, Elara and Marcus were sitting in the front row like model students. A few rows further back were Prince Alex and Prince Cassian, each of them surrounded by his own friends. His Ashford cousins had also found seats together. Amber was sitting near the two princes, but the seats on both sides of her were empty.
 
-Dressed in his grey Academy cloak, Valen stepped outside.
+"Master, you should go and sit with her," whispered Iris, who had left her new body at home. "She looks lonely."
 
-The fog remained dispersed, revealing the forest-city campus in the soft light of overcast morning. Dark clouds massed on the horizon, and distant thunder rumbled like a sleeping giant stirring.
+"If I go down there, everybody will look at me."
 
-Spring thunderstorms, Valen identified. The weather should turn soon.
+At that moment, Amber turned around and searched the rows behind her. When she found him, her face brightened, and she waved at him to come down. It was impossible to pretend that he had not seen it.
 
-Despite the cold (perhaps fifteen degrees Celsius), flower buds dotted the vines and shrubs that wound through the ancient ruins. Life pushing through decay. The campus carried a strange beauty in that contradiction.
+Everybody around him turned to see who the princess was waving at.
 
-Post-post-apocalyptic hope, Valen mused as he walked the memorized path toward the amphitheater. Civilization died here, was forgotten, and now grows again in the cracks. Wonder what the actual story is.
+"Who is that?" he heard somebody whisper.
 
-The amphitheater sprawled before him like a Grecian ruin carved from stone: tiered seating rising in semicircles around a central stage. Several such structures dotted the campus, ranging from intimate spaces for twenty students to this massive arena that could accommodate thousands.
+"Don't you know him? He is from the house of Duke Ashford."
 
-Already, nearly three thousand new students packed the seats, their collective noise washing over the space like surf against stone. Conversations echoed and overlapped, creating a constant murmur punctuated by occasional laughter or shouted greetings.
+"Another one? How many Ashfords are there in this Academy?"
 
-Valen paused at the entrance, taking in the scene.
+"Well, the duke has a very large family. I heard that the older ones are already famous in the south."
 
-Excitement, he cataloged. Nervous energy. First large-scale class for most of them. They're treating it like an event.
+*So much for that,* thought Valen. Picking up his notebook, he went down the stairs, while half of the amphitheater watched him do it.
 
-The social dynamics were already evident even from this distance. Natural clusters had formed: groups who'd bonded during the entrance exam, noble families maintaining proximity to their allies, isolated individuals scanning for potential connections.
+"Good morning," said Amber when he reached her row. "You looked very comfortable up there. Were you planning to take a nap?"
 
-According to the schedule, there would be three group classes daily until the first examination. Only the new students attended these mass lectures; senior students had long since graduated to self-directed study or personal instruction from chosen mentors.
+"Good morning. We can hear just as well from the last row," said Valen and sat down next to her.
 
-Some older students did offer specialized courses for pay or barter: magical materials, rare texts, favors owed. It created an informal economy of knowledge that ran parallel to the official curriculum.
+"In the last row, you will talk to the troublemakers and miss half of it. Pay attention, or don't come at all."
 
-Personal students received the most privileged education: direct instruction from established practitioners, often in groups that could number dozens depending on the instructor's reputation and capacity.
+She was rather bossy, but Valen did not mind it. Ever since she had heard about the Air Bullets, she had decided that he had talent, which she did not want to watch him waste.
 
-I could skip all this, Valen reflected, making his way toward an empty seat in the highest tier. I've already absorbed the textbook content through dream-learning. But attending maintains appearances.
+"Understood," he said.
 
-He settled at the very back, pulling out a small notebook and pencil like everyone else. The props were unnecessary (Iris would record everything perfectly), but blending in required performing the expected behaviors.
+Prince Alex looked over at them with a knowing smile. He was handsome, and clearly aware of it. Apparently, he had also heard about the marriage negotiations. Cassian gave Valen a short nod and turned back to his friends. One of them, a long-haired fellow with spectacles, continued to look at Valen with great curiosity.
 
-From his elevated position, Valen could observe the entire amphitheater.
+Raylan and his friends waved politely, and Valen waved back.
 
-The protagonist trio occupied front-row seats like model students. Amber sat several seats away from them, with Cassian and what appeared to be Prince Alex in rows near her. His other cousins were also sitting in a group. 
+The noise died down when Instructor Aldric walked onto the stage. Instructor Seth was following two steps behind him with a stack of papers. Valen had looked it up in the meantime. One had to reach Rank 4 to become an instructor, so Seth must have done it quite recently. He was most likely Aldric's own personal student.
 
-Interesting seating arrangement, Valen noted. Amber's isolated from both groups. Cassian and Alex have already formed their own cliques. She's caught between family expectations and genuine peer connections.
+"Good morning, students of Radiant Academy," said Aldric. "So we meet again."
 
-As if sensing his observation, Amber's head turned, scanning the upper tiers.
+"Good morning, Instructor!" shouted three thousand people.
 
-"Master, you should go sit with her," Iris whispered in his mind. "She looks lonely."
+"I will be teaching you the Fundamentals of Spellcasting." He held up a thick book. "All of you should have this by now. Please make sure that it is the latest edition. We have to correct it quite often, as we keep finding out that we were wrong about something."
 
-"I don't need to stand out."
+Everybody opened their notebooks. The people in the front row were leaning so far forward that they almost fell onto the stage. Most of them had never had a real lesson in magic before, and they had waited for this day their entire lives.
 
-Amber's eyes found him. Her expression brightened, and she waved: a clear, unmistakable gesture inviting him down.
+For the first ten minutes, Aldric only talked about the course and the examination. "Are there any questions before we begin?" he asked at last.
 
-Several nearby students immediately turned to see who'd caught the princess's attention.
+All hands stayed down.
 
-"Who is he?"
+"Good. There is no need to panic. I will go slowly, and I have done this many times," he said in a friendly voice. "The most important thing for a mage, a warrior or any other extraordinary being is to understand themselves. So let us start with that."
 
-"You don't know? He's from the House of Duke Ashford."
+He moved his hand through the air, and three circles of light appeared, one inside the other. Although the lines were so thin that one could barely see them, they were perfectly even.
 
-"Another one? How many Ashfords are there at this Academy?"
+*He used almost no mana for that,* thought Valen, impressed.
 
-"The Duke is... prolific. I heard his elder children have already established themselves in the chaotic southern territories."
+Aldric pointed at the smallest circle. "This is your core. You can also call it your soul or your consciousness, if you prefer. Your mana is stored here, and all your strength comes from here. An ordinary person has never formed a core. That is the only difference between them and you."
 
-So much for maintaining a low profile, Valen thought with resignation.
+His finger moved to the second circle. "This is your spirit. It is created by the core, and it carries your mana between the core and the outside world. A tree does not have a spirit. But a dog has one, and so does a cat or a horse."
 
-He descended the stone steps, feeling dozens of eyes tracking his movement. The social calculus was already operating: students noting who the princess acknowledged, adjusting their internal rankings accordingly.
+"And this is your body," he said, pointing at the outermost circle. "It holds your spirit in place, so that it does not drift apart. It also protects your spirit from the wild mana around us. A spirit without a body will slowly be corrupted. A mage needs all three of them, and all three must be strong. If you neglect one of them, that is where somebody will hit you."
 
-Politics. Always politics.
+A hand shot up in the front row. It belonged to Raylan, of course.
 
-"Hey," Amber greeted as he reached her row. "You looked particularly interested in the view from up there. Planning to nap through the lecture?"
+"Instructor, can a spirit without a physical body cast spells?"
 
-Valen slid into the seat beside her. "We can hear the same content from anywhere in the amphitheater."
+"That is an excellent question," said Aldric. "Yes, but only those spells that were already engraved in its core. It cannot learn anything new. You will understand the reason in one of the next lessons."
 
-"But you'll be distracted by troublemakers in the back rows." Her tone carried the certainty of someone who'd made her position clear and expected compliance. "Pay attention or don't bother coming."
+"I understand. Thank you, Instructor."
 
-Bossy, Valen noted. But he recognized the underlying concern: she'd adjusted her perception of him after hearing about the Air Bullet demonstration. Now she expected competence and didn't want him to waste potential through laziness.
+*What a nerd,* thought Valen.
 
-"Understood," he said simply.
+"You are no different, Master," said Iris.
 
-Prince Alex glanced over with a knowing smile, his handsome features carrying the easy confidence of someone accustomed to political maneuvering. He clearly knew about the arranged marriage discussions.
+Valen could not deny it. But the answer made him slightly sad, because it was also about her. The body she had worn this morning was only a barrier in the shape of a person. She could carry a cup with it, but it was not a real body. Hence, there was a limit to what she could learn by herself.
 
-Cassian offered only an indifferent nod, his attention already returning to his own companions. Valen noticed a spectacled, long-haired fellow in his group looking toward him with curiosity.
+*We will find something,* he decided. *There has to be a way.*
 
-The protagonist trio waved politely, acknowledging without engagement, maintaining the fragile alliance they'd established.
+"Now that you know the three parts, you can also understand how mages fight," Aldric continued in a more serious voice. "Every attack, no matter if it is a spell or a sword, is meant to damage one of these three."
 
-A hush fell over the amphitheater.
+The outer circle turned red.
 
-Instructor Aldric entered from the side passage, Instructor Seth following two steps behind. According to the schedule, Aldric would deliver the Fundamentals of Spellcasting series, the foundation course every mage required.
+"The body is simple. A blade can cut it and a fire can burn it, and any ordinary soldier knows that. But we can also defend it well. We can make it stronger with magic, we have shields and Barrier Magic, and if we get hurt anyway, there are potions and healers."
 
-Seth is probably his personal student, Valen assessed. Both assigned to handle the new student intake this year. You need to reach Rank 4 to become an instructor. Seth must have achieved that recently.
+The second circle turned blue.
 
-"Good morning, students of the Radiant Academy," Aldric announced, his voice carrying effortlessly through the space without magical amplification. "We meet again."
+"The spirit is more difficult. There are spells that do not leave a scratch on your body, but they attack your spirit directly. You will feel weak or dizzy. You may see things that are not there. You may lose control over your mana, or even lose your mind. Such damage takes much longer to heal, and it adds up over time."
 
-Seth remained silent at his shoulder, observing with the practiced stillness of someone accustomed to standing in another's shadow.
+Some of the students moved uncomfortably in their seats.
 
-"I won't waste your time with unnecessary pleasantries," Aldric continued. "You've all received this textbook from the Tower distribution." He held up a thick hardcover volume: Fundamentals of Spellcasting. "Ensure you have the latest edition. This text is updated frequently as our understanding evolves."
+"And finally, there is the core." The smallest circle shone in gold. "It is very hard to reach. But if somebody manages to damage it, it will not heal by itself. Without special treatment, you will be a cripple for the rest of your life, and that is if you are lucky. If you are not, you will die."
 
-Around Valen, students pulled out notebooks, pencils ready. The front rows leaned forward, attention fixed like they were witnessing revelation rather than introduction.
+The whispering had stopped. The students had come to find out what they could do with magic. Until now, nobody had told them what magic could do to them.
 
-Eager, Valen observed. Most have never studied magic formally before. To them, this is the beginning of transformation. They've been waiting their whole lives for this.
+"I am not saying this to frighten you," said Aldric more gently. "But this is not a game. Learn how to protect all three, and you may have the chance to become an old mage. I can recommend it." He looked around. "Any questions?"
 
-Aldric spent the next ten minutes outlining course structure, examination requirements, and practice expectations. Standard pedagogical framework. Nothing surprising.
+This time, not even Raylan raised his hand.
 
-"Any questions before we begin properly?"
-
-Silence.
-
-"Good. I'll proceed slowly. No need to panic. Just follow along. I've taught this material countless times since becoming an instructor." Aldric's expression softened slightly, not quite warmth, but acknowledgment of shared experience. "The most important part of becoming a mage, warrior, or any extraordinary being is understanding yourself."
-
-He waved his hand through the air in a deliberate pattern. Three concentric circles materialized: thin lines of structured mana, barely visible yet perfectly defined. Minimal energy expenditure for maximum clarity.
-
-Excellent control, Valen noted.
-
-Aldric pointed to the innermost circle. "This is your core. Your soul. Your consciousness. Whatever terminology you prefer. This is the most important aspect of your being. Your strength originates here. Your mana resides here. This is what separates you from an ordinary person who has never formed their core."
-
-His finger moved to the middle circle. "This is your spirit. Created by your consciousness, serving as the conduit between internal and external. A tree possesses no spirit. But a dog, a cat, a horse: these have spirits. Your spirit channels mana between your core and the physical world."
-
-Finally, the outermost circle. "This is your physical body. Your body anchors your spirit, prevents it from dispersing. It also protects your spirit from corruption by ambient mana. Without physical anchoring, a spirit becomes vulnerable to degradation."
-
-Aldric's expression turned serious. "For a mage or warrior, all three must function in perfect conjunction. Neglect any component, and you create fatal weakness."
-
-Raylan's hand shot up immediately.
-
-Of course, Valen thought with mild amusement. The protagonist never misses an opportunity to demonstrate engagement.
-
-"Instructor," Raylan asked, voice clear and respectful, "can a spirit without a physical body cast spells?"
-
-Aldric nodded approvingly. "Excellent question. Without a physical body, spirits can only cast spells already engraved in their cores. They cannot learn new techniques or adapt to changed circumstances. The reason for this limitation will become clear in upcoming lessons."
-
-"Understood, Instructor. Thank you."
-
-Huh. What a nerd, Valen thought.
-
-"Master, you are no different."
-
-Valen already knew the answer. The implication settled uncomfortably. If physical form is required for learning, then Iris, despite her manifested body, still can't truly expand beyond her current capabilities. The barrier construct gives her ability to interact with the physical world, not genuine embodiment.
-
-A limitation worth exploring. Later.
-
-"Now that you understand the three components," Aldric continued, his tone shifting toward gravity, "you should recognize the fundamental principle of magical combat. All offensive techniques, whether spells or weapon arts, are designed to damage one or more of these three aspects."
-
-He gestured, and the three circles pulsed with different colors: red for the physical body, blue for the spirit, gold for the core.
-
-"Physical damage is straightforward and familiar. A blade cuts flesh. Fire burns skin. Ice freezes blood. This is combat as ordinary people understand it."
-
-The outer circle flared red, simulating injury.
-
-"But mages and warriors possess advantages. We can heal physical wounds with magic or potions. We can reinforce our bodies with enhancement techniques. We can wield shields or Barrier Magic. Inflicting physical damage is the simplest, but also the easiest to defend against."
-
-The blue circle pulsed.
-
-"Spirit damage is more insidious. Certain spells don't harm the body directly; they attack the spirit itself. You'll feel this as disorientation, hallucination, weakness, loss of mana control, or... madness.""
-
-Several students shifted uncomfortably, clearly not having considered this dimension of combat.
-
-"Your physical form remains intact, but your connection to magic deteriorates. Spirit damage is harder to heal and more dangerous to accumulate."
-
-"And finally—" The golden core circle flared. "Core damage. The most dangerous and difficult to inflict. Techniques that reach the core itself can shatter a person's foundation permanently. Core damage doesn't heal naturally. Without specialized treatment, it's permanent crippling at best, death at worst."
-
-Sobering, Valen thought, watching the realization spread through the audience like cold water. They came here excited to learn magic. Now they're understanding what magic can do to them.
-
-"I tell you this not to frighten you," Aldric said, his tone gentling slightly, "but to ensure you understand the stakes. Magic is not a game. You must learn to protect all three aspects of yourself. Otherwise, you won't grow old as a Mage."
-
-He paused, letting the weight settle.
-
-"Questions?"
-
-This time, no hands rose. The amphitheater had gone quiet with contemplation.
-
-Good, Valen assessed. Fear tempered with respect. That's the appropriate mindset for beginners.
-
-Aldric smiled, not warmly, but with satisfaction. "Then let's begin properly. The first lesson: Nature of Mana."
+"Then let us begin properly," said Aldric with a small smile, opening the book. "Our first lesson is about the nature of mana."
